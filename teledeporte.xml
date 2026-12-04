@@ -1,286 +1,371 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="teledeporte-pdf">
-  <channel id="teledepo.es">
-    <display-name lang="es">Teledeporte</display-name>
+<tv generator-info-name="ChatGPT XMLTV generator" source-info-name="Teledeporte schedule">
+  <channel id="teledepo">
+    <display-name>Teledeporte</display-name>
+    <icon src="https://www.rtve.es/"/>
   </channel>
-  <programme start="20261128060500 +0100" stop="20261128061500 +0100" channel="teledepo.es">
-    <title lang="es">JUDO CAMPEONATO DE ESPAÑA DE KENDO RESUMEN</title>
-    <desc lang="es">JUDO CAMPEONATO DE ESPAÑA DE KENDO RESUMEN</desc>
-    <category lang="es">Judo</category>
-  </programme>
-  <programme start="20261128061500 +0100" stop="20261128062000 +0100" channel="teledepo.es">
-    <title lang="es">TRIATLÓN PROGRAMA ‘PROMESAS PARALÍMPICAS’</title>
-    <desc lang="es">TRIATLÓN PROGRAMA ‘PROMESAS PARALÍMPICAS’</desc>
-    <category lang="es">Triatlón</category>
-  </programme>
-  <programme start="20261128062000 +0100" stop="20261128080500 +0100" channel="teledepo.es">
-    <title lang="es">BALONCESTO LIGA U-22 10ª JORNADA BARÇA ATLÈTIC – BURGOS GRUPO DE SANTIAGO DESDE BARCELONA</title>
-    <desc lang="es">BALONCESTO LIGA U-22 10ª JORNADA BARÇA ATLÈTIC – BURGOS GRUPO DE SANTIAGO DESDE BARCELONA</desc>
-    <category lang="es">Baloncesto</category>
-  </programme>
-  <programme start="20261128080500 +0100" stop="20261128092000 +0100" channel="teledepo.es">
-    <title lang="es">BALONMANO LIGA ASOBAL 11ª JORNADA BATHCO BM TORRELAVEGA – IRUDEK BIDASOA IRÚN DESDE TORRELAVEGA (CANTABRIA)</title>
-    <desc lang="es">BALONMANO LIGA ASOBAL 11ª JORNADA BATHCO BM TORRELAVEGA – IRUDEK BIDASOA IRÚN DESDE TORRELAVEGA (CANTABRIA)</desc>
-    <category lang="es">Balonmano</category>
-  </programme>
-  <programme start="20261128092000 +0100" stop="20261128102500 +0100" channel="teledepo.es">
-    <title lang="es">CICLOCROSS COPA DEL MUNDO PRUEBA ELITE MASCULINA DESDE OSTRAVA (REPÚBLICA CHECA)</title>
-    <desc lang="es">CICLOCROSS COPA DEL MUNDO PRUEBA ELITE MASCULINA DESDE OSTRAVA (REPÚBLICA CHECA)</desc>
-    <category lang="es">Ciclismo</category>
-  </programme>
-  <programme start="20261128102500 +0100" stop="20261128105500 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL LALIGA HYPERMOTION J16 CD LEGANÉS – CE SABADELL</title>
-    <desc lang="es">FÚTBOL LALIGA HYPERMOTION J16 CD LEGANÉS – CE SABADELL; FÚTBOL LALIGA EA SPORTS J14 LEVANTE UD – R. RACING CLUB</desc>
-    <category lang="es">Fútbol</category>
-  </programme>
-  <programme start="20261128105500 +0100" stop="20261128125500 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO FÚTBOL PRIMERA DIVISIÓN FEMENINA 9ª JORNADA POIO PESCAMAR FS – FUTSI ATLÉTICO NAVALCARNERO DESDE POIO (PONTEVEDRA)</title>
-    <desc lang="es">DIRECTO FÚTBOL PRIMERA DIVISIÓN FEMENINA 9ª JORNADA POIO PESCAMAR FS – FUTSI ATLÉTICO NAVALCARNERO DESDE POIO (PONTEVEDRA)</desc>
-    <category lang="es">Fútbol sala</category>
-  </programme>
-  <programme start="20261128125500 +0100" stop="20261128145000 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO FÚTBOL SALA LIGA PRIME 10ª JORNADA QUESOS EL HIDALGO MANZANARES – BARÇA DESDE MANZANARES (CIUDAD REAL)</title>
-    <desc lang="es">DIRECTO FÚTBOL SALA LIGA PRIME 10ª JORNADA QUESOS EL HIDALGO MANZANARES – BARÇA DESDE MANZANARES (CIUDAD REAL)</desc>
-    <category lang="es">Fútbol sala</category>
-  </programme>
-  <programme start="20261128145000 +0100" stop="20261128161000 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO GOLF OPEN DE ESPAÑA FEMENINO 3ª JORNADA DESDE MIJAS (MÁLAGA)</title>
-    <desc lang="es">DIRECTO GOLF OPEN DE ESPAÑA FEMENINO 3ª JORNADA DESDE MIJAS (MÁLAGA)</desc>
-    <category lang="es">Golf</category>
-  </programme>
-  <programme start="20261128161000 +0100" stop="20261128175000 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO BALONMANO TORNEO INTERNACIONAL DE ESPAÑA FEMENINO ESPAÑA – ARGENTINA DESDE PUERTOLLANO (CIUDAD REAL)</title>
-    <desc lang="es">DIRECTO BALONMANO TORNEO INTERNACIONAL DE ESPAÑA FEMENINO ESPAÑA – ARGENTINA DESDE PUERTOLLANO (CIUDAD REAL)</desc>
-    <category lang="es">Balonmano</category>
-  </programme>
-  <programme start="20261128175000 +0100" stop="20261128182500 +0100" channel="teledepo.es">
-    <title lang="es">GOLF OPEN DE ESPAÑA FEMENINO 2ª JORNADA DESDE MIJAS (MÁLAGA)</title>
-    <desc lang="es">GOLF OPEN DE ESPAÑA FEMENINO 2ª JORNADA DESDE MIJAS (MÁLAGA)</desc>
-    <category lang="es">Golf</category>
-  </programme>
-  <programme start="20261128182500 +0100" stop="20261128200000 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO BALONMANO TORNEO INTERNACIONAL DE ESPAÑA FEMENINO PORTUGAL – TÚNEZ DESDE PUERTOLLANO (CIUDAD REAL)</title>
-    <desc lang="es">DIRECTO BALONMANO TORNEO INTERNACIONAL DE ESPAÑA FEMENINO PORTUGAL – TÚNEZ DESDE PUERTOLLANO (CIUDAD REAL)</desc>
-    <category lang="es">Balonmano</category>
-  </programme>
-  <programme start="20261128200000 +0100" stop="20261128220000 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO BALONCESTO LIGA FEMENINA ENDESA 9ª JORNADA AZULMARINO MALLORCA – DURÁN MAQUINARIA ENSINO DESDE PALMA DE MALLORCA</title>
-    <desc lang="es">DIRECTO BALONCESTO LIGA FEMENINA ENDESA 9ª JORNADA AZULMARINO MALLORCA – DURÁN MAQUINARIA ENSINO DESDE PALMA DE MALLORCA</desc>
-    <category lang="es">Baloncesto</category>
-  </programme>
-  <programme start="20261128220000 +0100" stop="20261128223000 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL AMISTOSO SELECCIÓN FEMENINA ESPAÑA – CHILE RESUMEN</title>
-    <desc lang="es">FÚTBOL AMISTOSO SELECCIÓN FEMENINA ESPAÑA – CHILE RESUMEN</desc>
-    <category lang="es">Fútbol</category>
-  </programme>
-  <programme start="20261128223000 +0100" stop="20261129003500 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO PROGRAMA ‘ESTUDIO ESTADIO’</title>
-    <desc lang="es">DIRECTO PROGRAMA ‘ESTUDIO ESTADIO’</desc>
+  <programme start="20261204064500 +0100" stop="20261204074000 +0100" channel="teledepo">
+    <title lang="es">BAILE DEPORTIVO WDSF WORLD OPEN STANDARD</title>
     <category lang="es">Deportes</category>
   </programme>
-  <programme start="20261129003500 +0100" stop="20261129012500 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL LA LIGA HYPERMOTION J16 RESÚMENES</title>
-    <desc lang="es">FÚTBOL LA LIGA HYPERMOTION J16 RESÚMENES</desc>
-    <category lang="es">Fútbol</category>
-  </programme>
-  <programme start="20261129012500 +0100" stop="20261129023500 +0100" channel="teledepo.es">
-    <title lang="es">RETRO ESTUDIO ESTADIO 1988</title>
-    <desc lang="es">RETRO ESTUDIO ESTADIO 1988</desc>
+  <programme start="20261204074000 +0100" stop="20261204075000 +0100" channel="teledepo">
+    <title lang="es">KARATE CAMPEONATO DE ESPAÑA CADETE, JUNIOR Y SUB-21</title>
     <category lang="es">Deportes</category>
   </programme>
-  <programme start="20261129023500 +0100" stop="20261129043500 +0100" channel="teledepo.es">
-    <title lang="es">GOLF OPEN DE ESPAÑA FEMENINO 3ª JORNADA DESDE MIJAS (MÁLAGA)</title>
-    <desc lang="es">GOLF OPEN DE ESPAÑA FEMENINO 3ª JORNADA DESDE MIJAS (MÁLAGA)</desc>
-    <category lang="es">Golf</category>
-  </programme>
-  <programme start="20261129043500 +0100" stop="20261129060000 +0100" channel="teledepo.es">
-    <title lang="es">HÍPICA MADRID HORSE WEEK SALTOS TROFEO ESTRELLA DAMM DESDE MADRID</title>
-    <desc lang="es">HÍPICA MADRID HORSE WEEK SALTOS TROFEO ESTRELLA DAMM DESDE MADRID</desc>
-    <category lang="es">Hípica</category>
-  </programme>
-  <programme start="20261129063500 +0100" stop="20261129073500 +0100" channel="teledepo.es">
-    <title lang="es">HÍPICA MADRID HORSE DOMA GP FREESTYLE COPA DEL MUNDO RESUMEN</title>
-    <desc lang="es">HÍPICA MADRID HORSE DOMA GP FREESTYLE COPA DEL MUNDO RESUMEN</desc>
-    <category lang="es">Hípica</category>
-  </programme>
-  <programme start="20261129073500 +0100" stop="20261129093500 +0100" channel="teledepo.es">
-    <title lang="es">VOLEIBOL SUPERLIGA MASCULINA 8ª JORNADA PAMESA TERUEL VOLEIBOL – SERVIGROUP PLAYAS DE BENIDORM DESDE TERUEL</title>
-    <desc lang="es">VOLEIBOL SUPERLIGA MASCULINA 8ª JORNADA PAMESA TERUEL VOLEIBOL – SERVIGROUP PLAYAS DE BENIDORM DESDE TERUEL</desc>
-    <category lang="es">Voleibol</category>
-  </programme>
-  <programme start="20261129093500 +0100" stop="20261129110500 +0100" channel="teledepo.es">
-    <title lang="es">HOCKEY PATINES OK LIGA IBERDROLA 6ª JORNADA CH MATARÓ – MARINEDA HOCKEY DESDE MATARÓ (BARCELONA)</title>
-    <desc lang="es">HOCKEY PATINES OK LIGA IBERDROLA 6ª JORNADA CH MATARÓ – MARINEDA HOCKEY DESDE MATARÓ (BARCELONA)</desc>
-    <category lang="es">Hockey patines</category>
-  </programme>
-  <programme start="20261129110500 +0100" stop="20261129124000 +0100" channel="teledepo.es">
-    <title lang="es">PROGRAMA ‘ESTUDIO ESTADIO’</title>
-    <desc lang="es">PROGRAMA ‘ESTUDIO ESTADIO’</desc>
+  <programme start="20261204075000 +0100" stop="20261204081000 +0100" channel="teledepo">
+    <title lang="es">TRIATLÓN PROGRAMA 'SOMOS TRIATLÓN'</title>
     <category lang="es">Deportes</category>
   </programme>
-  <programme start="20261129124000 +0100" stop="20261129132500 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL LA LIGA HYPERMOTION J16 RESÚMENES</title>
-    <desc lang="es">FÚTBOL LA LIGA HYPERMOTION J16 RESÚMENES</desc>
-    <category lang="es">Fútbol</category>
-  </programme>
-  <programme start="20261129132500 +0100" stop="20261129150500 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO BALONMANO TORNEO INTERNACIONAL DE ESPAÑA FEMENINO ESPAÑA – TÚNEZ DESDE PUERTOLLANO (CIUDAD REAL)</title>
-    <desc lang="es">DIRECTO BALONMANO TORNEO INTERNACIONAL DE ESPAÑA FEMENINO ESPAÑA – TÚNEZ DESDE PUERTOLLANO (CIUDAD REAL)</desc>
-    <category lang="es">Balonmano</category>
-  </programme>
-  <programme start="20261129150500 +0100" stop="20261129161500 +0100" channel="teledepo.es">
-    <title lang="es">CICLOCROSS COPA DEL MUNDO PRUEBA ELITE FEMENINA DESDE TABOR (CHEQUIA)</title>
-    <desc lang="es">CICLOCROSS COPA DEL MUNDO PRUEBA ELITE FEMENINA DESDE TABOR (CHEQUIA)</desc>
-    <category lang="es">Ciclismo</category>
-  </programme>
-  <programme start="20261129161500 +0100" stop="20261129171500 +0100" channel="teledepo.es">
-    <title lang="es">CICLOCROSS COPA DEL MUNDO PRUEBA ELITE MASCULINA DESDE TABOR (CHEQUIA)</title>
-    <desc lang="es">CICLOCROSS COPA DEL MUNDO PRUEBA ELITE MASCULINA DESDE TABOR (CHEQUIA)</desc>
-    <category lang="es">Ciclismo</category>
-  </programme>
-  <programme start="20261129171500 +0100" stop="20261129174500 +0100" channel="teledepo.es">
-    <title lang="es">GOLF OPEN DE ESPAÑA FEMENINO 4ª JORNADA DESDE MIJAS (MÁLAGA)</title>
-    <desc lang="es">GOLF OPEN DE ESPAÑA FEMENINO 4ª JORNADA DESDE MIJAS (MÁLAGA)</desc>
-    <category lang="es">Golf</category>
-  </programme>
-  <programme start="20261129174500 +0100" stop="20261129175000 +0100" channel="teledepo.es">
-    <title lang="es">ENTREVISTA CHUS MATEO, ENTRENADOR DE LA SELECCIÓN ESPAÑOLA MASCULINA DE BALONCESTO</title>
-    <desc lang="es">ENTREVISTA CHUS MATEO, ENTRENADOR DE LA SELECCIÓN ESPAÑOLA MASCULINA DE BALONCESTO</desc>
+  <programme start="20261204081000 +0100" stop="20261204083000 +0100" channel="teledepo">
+    <title lang="es">HOCKEY HIERBA PROGRAMA 'PENALTY CORNER'</title>
     <category lang="es">Deportes</category>
   </programme>
-  <programme start="20261129175000 +0100" stop="20261129201500 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO BALONCESTO CLASIFICACIÓN CAMPEONATO DEL MUNDO MASCULINO 10ª JORNADA ESPAÑA – GRECIA DESDE SANTIAGO DE COMPOSTELA (A CORUÑA)</title>
-    <desc lang="es">DIRECTO BALONCESTO CLASIFICACIÓN CAMPEONATO DEL MUNDO MASCULINO 10ª JORNADA ESPAÑA – GRECIA DESDE SANTIAGO DE COMPOSTELA (A CORUÑA)</desc>
-    <category lang="es">Baloncesto</category>
-  </programme>
-  <programme start="20261129201500 +0100" stop="20261129223000 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL LALIGA EA SPORTS J14 Y LA LIGA HYPERMOTION J16 RESÚMENES</title>
-    <desc lang="es">FÚTBOL LALIGA EA SPORTS J14 Y LA LIGA HYPERMOTION J16 RESÚMENES</desc>
-    <category lang="es">Fútbol</category>
-  </programme>
-  <programme start="20261129223000 +0100" stop="20261130003500 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO PROGRAMA ‘ESTUDIO ESTADIO’</title>
-    <desc lang="es">DIRECTO PROGRAMA ‘ESTUDIO ESTADIO’</desc>
+  <programme start="20261204083000 +0100" stop="20261204091000 +0100" channel="teledepo">
+    <title lang="es">NATACIÓN CAMPEONATO DEL MUNDO PISCINA CORTA SESIÓN VESPERTINA DESDE PEKÍN (CHINA) RESUMEN</title>
     <category lang="es">Deportes</category>
   </programme>
-  <programme start="20261130003500 +0100" stop="20261130032500 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL LALIGA EA SPORTS J14 Y LA LIGA HYPERMOTION J16 RESÚMENES</title>
-    <desc lang="es">FÚTBOL LALIGA EA SPORTS J14 Y LA LIGA HYPERMOTION J16 RESÚMENES</desc>
-    <category lang="es">Fútbol</category>
-  </programme>
-  <programme start="20261130032500 +0100" stop="20261130042500 +0100" channel="teledepo.es">
-    <title lang="es">GOLF OPEN DE ESPAÑA FEMENINO 4ª JORNADA DESDE MIJAS (MÁLAGA)</title>
-    <desc lang="es">GOLF OPEN DE ESPAÑA FEMENINO 4ª JORNADA DESDE MIJAS (MÁLAGA)</desc>
-    <category lang="es">Golf</category>
-  </programme>
-  <programme start="20261130042500 +0100" stop="20261130060000 +0100" channel="teledepo.es">
-    <title lang="es">HÍPICA MADRID HORSE WEEK CONCURSO DE SALTOS GRAN PREMIO COPA DEL MUNDO DESDE MADRID</title>
-    <desc lang="es">HÍPICA MADRID HORSE WEEK CONCURSO DE SALTOS GRAN PREMIO COPA DEL MUNDO DESDE MADRID</desc>
-    <category lang="es">Hípica</category>
-  </programme>
-  <programme start="20261130062500 +0100" stop="20261130074000 +0100" channel="teledepo.es">
-    <title lang="es">BALONMANO TORNEO INTERNACIONAL DE ESPAÑA FEMENINO ESPAÑA – TÚNEZ DESDE PUERTOLLANO (CIUDAD REAL)</title>
-    <desc lang="es">BALONMANO TORNEO INTERNACIONAL DE ESPAÑA FEMENINO ESPAÑA – TÚNEZ DESDE PUERTOLLANO (CIUDAD REAL)</desc>
-    <category lang="es">Balonmano</category>
-  </programme>
-  <programme start="20261130074000 +0100" stop="20261130081500 +0100" channel="teledepo.es">
-    <title lang="es">CICLOCROSS COPA DEL MUNDO PRUEBA ELITE MASCULINA DESDE TABOR (CHEQUIA)</title>
-    <desc lang="es">CICLOCROSS COPA DEL MUNDO PRUEBA ELITE MASCULINA DESDE TABOR (CHEQUIA)</desc>
-    <category lang="es">Ciclismo</category>
-  </programme>
-  <programme start="20261130081500 +0100" stop="20261130082000 +0100" channel="teledepo.es">
+  <programme start="20261204091000 +0100" stop="20261204091500 +0100" channel="teledepo">
     <title lang="es">INFORMATIVO BLOQUE DEPORTES TD-MATINAL</title>
-    <desc lang="es">INFORMATIVO BLOQUE DEPORTES TD-MATINAL</desc>
     <category lang="es">Deportes</category>
   </programme>
-  <programme start="20261130082000 +0100" stop="20261130102000 +0100" channel="teledepo.es">
-    <title lang="es">HÍPICA MADRID HORSE WEEK GRAN PREMIO COPA DEL MUNDO DOMA CLÁSICA DESDE MADRID</title>
-    <desc lang="es">HÍPICA MADRID HORSE WEEK GRAN PREMIO COPA DEL MUNDO DOMA CLÁSICA DESDE MADRID</desc>
-    <category lang="es">Hípica</category>
-  </programme>
-  <programme start="20261130102000 +0100" stop="20261130122000 +0100" channel="teledepo.es">
-    <title lang="es">GOLF OPEN DE ESPAÑA FEMENINO 4ª JORNADA DESDE MIJAS (MÁLAGA)</title>
-    <desc lang="es">GOLF OPEN DE ESPAÑA FEMENINO 4ª JORNADA DESDE MIJAS (MÁLAGA)</desc>
-    <category lang="es">Golf</category>
-  </programme>
-  <programme start="20261130122000 +0100" stop="20261130125000 +0100" channel="teledepo.es">
-    <title lang="es">BALONCESTO CLASIFICACIÓN CAMPEONATO DEL MUNDO MASCULINO 10ª JORNADA ESPAÑA – GRECIA RESUMEN</title>
-    <desc lang="es">BALONCESTO CLASIFICACIÓN CAMPEONATO DEL MUNDO MASCULINO 10ª JORNADA ESPAÑA – GRECIA RESUMEN</desc>
-    <category lang="es">Baloncesto</category>
-  </programme>
-  <programme start="20261130125000 +0100" stop="20261130142000 +0100" channel="teledepo.es">
-    <title lang="es">PROGRAMA ‘ESTUDIO ESTADIO’</title>
-    <desc lang="es">PROGRAMA ‘ESTUDIO ESTADIO’</desc>
+  <programme start="20261204091500 +0100" stop="20261204093000 +0100" channel="teledepo">
+    <title lang="es">ATLETISMO CARRERA INTERNACIONAL SANTURCE A BILBAO</title>
     <category lang="es">Deportes</category>
   </programme>
-  <programme start="20261130142000 +0100" stop="20261130150000 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO PROGRAMA ‘ESTADIO 2’</title>
-    <desc lang="es">DIRECTO PROGRAMA ‘ESTADIO 2’</desc>
+  <programme start="20261204093000 +0100" stop="20261204100000 +0100" channel="teledepo">
+    <title lang="es">SURF PROGRAMA 'SURFING.ES'</title>
     <category lang="es">Deportes</category>
   </programme>
-  <programme start="20261130150000 +0100" stop="20261130154500 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL LALIGA EA SPORTS J14 RESÚMENES</title>
-    <desc lang="es">FÚTBOL LALIGA EA SPORTS J14 RESÚMENES</desc>
-    <category lang="es">Fútbol</category>
+  <programme start="20261204100000 +0100" stop="20261204103000 +0100" channel="teledepo">
+    <title lang="es">FÚTBOL CAMPEONATO DEL MUNDO SUB-17 ESPAÑA – IRLANDA RESUMEN</title>
+    <category lang="es">Deportes</category>
   </programme>
-  <programme start="20261130154500 +0100" stop="20261130162000 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL CAMPEONATO DEL MUNDO SUB-17 MARRUECOS – ESPAÑA DESDE DOHA (CATAR)</title>
-    <desc lang="es">FÚTBOL CAMPEONATO DEL MUNDO SUB-17 MARRUECOS – ESPAÑA DESDE DOHA (CATAR)</desc>
-    <category lang="es">Fútbol</category>
+  <programme start="20261204103000 +0100" stop="20261204115500 +0100" channel="teledepo">
+    <title lang="es">REDIFUSIÓN PROGRAMA 'ESTUDIO ESTADIO COPA DEL REY'</title>
+    <category lang="es">Deportes</category>
   </programme>
-  <programme start="20261130162000 +0100" stop="20261130183000 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO FÚTBOL CAMPEONATO DEL MUNDO SUB-17 1/16 FINAL DESDE DOHA (CATAR)</title>
-    <desc lang="es">DIRECTO FÚTBOL CAMPEONATO DEL MUNDO SUB-17 1/16 FINAL DESDE DOHA (CATAR)</desc>
-    <category lang="es">Fútbol</category>
+  <programme start="20261204115500 +0100" stop="20261204130000 +0100" channel="teledepo">
+    <title lang="es">DIRECTO NATACIÓN CAMPEONATO DEL MUNDO PISCINA CORTA SESIÓN VESPERTINA DESDE PEKÍN (CHINA)</title>
+    <category lang="es">Deportes</category>
   </programme>
-  <programme start="20261130183000 +0100" stop="20261130190000 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL AMISTOSO SELECCIÓN FEMENINA ESPAÑA – CHILE RESUMEN</title>
-    <desc lang="es">FÚTBOL AMISTOSO SELECCIÓN FEMENINA ESPAÑA – CHILE RESUMEN</desc>
-    <category lang="es">Fútbol</category>
+  <programme start="20261204130000 +0100" stop="20261204133000 +0100" channel="teledepo">
+    <title lang="es">DIRECTO FÚTBOL SORTEO COPA DEL REY DESDE LA CIUDAD DEL FÚTBOL DE LAS ROZAS (MADRID)</title>
+    <category lang="es">Deportes</category>
   </programme>
-  <programme start="20261130190000 +0100" stop="20261130203500 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL LA LIGA HYPERMOTION J16 RESÚMENES</title>
-    <desc lang="es">FÚTBOL LA LIGA HYPERMOTION J16 RESÚMENES</desc>
-    <category lang="es">Fútbol</category>
+  <programme start="20261204133000 +0100" stop="20261204142000 +0100" channel="teledepo">
+    <title lang="es">DIRECTO NATACIÓN CAMPEONATO DEL MUNDO PISCINA CORTA SESIÓN VESPERTINA DESDE PEKÍN (CHINA)</title>
+    <category lang="es">Deportes</category>
   </programme>
-  <programme start="20261130203500 +0100" stop="20261130204500 +0100" channel="teledepo.es">
+  <programme start="20261204142000 +0100" stop="20261204150000 +0100" channel="teledepo">
+    <title lang="es">DIRECTO PROGRAMA 'ESTADIO 2'</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261204150000 +0100" stop="20261204151000 +0100" channel="teledepo">
+    <title lang="es">DEPORTE PARALÍMPICO PROGRAMA 'PARALÍMPICOS'</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261204151000 +0100" stop="20261204154000 +0100" channel="teledepo">
+    <title lang="es">MOUNTAIN BIKE TITAN FOREST PATAGONIA</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261204154000 +0100" stop="20261204155500 +0100" channel="teledepo">
+    <title lang="es">FÚTBOL COPA DEL REY 2ª ELIMINATORIA REAL ÁVILA CF – GETAFE CF</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261204154000 +0100" stop="20261204155500 +0100" channel="teledepo">
+    <title lang="es">FÚTBOL COPA DEL REY 2ª ELIMINATORIA CD ATLÉTICO PASO – SEVILLA FC</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261204154000 +0100" stop="20261204155500 +0100" channel="teledepo">
+    <title lang="es">FÚTBOL COPA DEL REY 2ª ELIMINATORIA REAL JAÉN CF – VALENCIA CF</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261204154000 +0100" stop="20261204155500 +0100" channel="teledepo">
+    <title lang="es">FÚTBOL COPA DEL REY 2ª ELIMINATORIA SD AMOREBIETA – CA OSASUNA</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261204155500 +0100" stop="20261204172000 +0100" channel="teledepo">
+    <title lang="es">FÚTBOL COPA DEL REY 2ª ELIMINATORIA RESÚMENES PARTIDOS MARTES Y MIÉRCOLES</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261204172000 +0100" stop="20261204172500 +0100" channel="teledepo">
+    <title lang="es">INFORMATIVO BLOQUE DEPORTES TD-1</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261204172500 +0100" stop="20261204175500 +0100" channel="teledepo">
+    <title lang="es">NATACIÓN CAMPEONATO DEL MUNDO PISCINA CORTA SESIÓN VESPERTINA DESDE PEKÍN (CHINA) RESUMEN</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261204175500 +0100" stop="20261204193500 +0100" channel="teledepo">
+    <title lang="es">DIRECTO BALONMANO CAMPEONATO EUROPEO FEMENINO SUECIA – ALEMANIA DESDE TURQUÍA</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261204193500 +0100" stop="20261204194500 +0100" channel="teledepo">
     <title lang="es">INFORMATIVO BLOQUE DEPORTES 24H TARDE</title>
-    <desc lang="es">INFORMATIVO BLOQUE DEPORTES 24H TARDE</desc>
     <category lang="es">Deportes</category>
   </programme>
-  <programme start="20261130204500 +0100" stop="20261130214500 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO PROGRAMA ‘FÚTBOL DE CALLE’</title>
-    <desc lang="es">DIRECTO PROGRAMA ‘FÚTBOL DE CALLE’</desc>
+  <programme start="20261204194500 +0100" stop="20261204204500 +0100" channel="teledepo">
+    <title lang="es">DOCUMENTAL LABERINTO DE LA FUNDACIÓN</title>
     <category lang="es">Deportes</category>
   </programme>
-  <programme start="20261130214500 +0100" stop="20261130224500 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL LALIGA EA SPORTS J14 RESÚMENES</title>
-    <desc lang="es">FÚTBOL LALIGA EA SPORTS J14 RESÚMENES</desc>
-    <category lang="es">Fútbol</category>
-  </programme>
-  <programme start="20261130224500 +0100" stop="20261201003500 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO PROGRAMA ‘ESTUDIO ESTADIO EL DEBATE’</title>
-    <desc lang="es">DIRECTO PROGRAMA ‘ESTUDIO ESTADIO EL DEBATE’</desc>
+  <programme start="20261204204500 +0100" stop="20261204230000 +0100" channel="teledepo">
+    <title lang="es">DIRECTO FÚTBOL AMISTOSO SELECCIÓN FEMENINA ESPAÑA – VENEZUELA DESDE A CORUÑA (GALICIA)</title>
     <category lang="es">Deportes</category>
   </programme>
-  <programme start="20261201003500 +0100" stop="20261201021500 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL CAMPEONATO DEL MUNDO SUB-17 1/16 FINAL DESDE DOHA (CATAR)</title>
-    <desc lang="es">FÚTBOL CAMPEONATO DEL MUNDO SUB-17 1/16 FINAL DESDE DOHA (CATAR)</desc>
-    <category lang="es">Fútbol</category>
-  </programme>
-  <programme start="20261201021500 +0100" stop="20261201034000 +0100" channel="teledepo.es">
-    <title lang="es">BALONCESTO CLASIFICACIÓN CAMPEONATO DEL MUNDO MASCULINO 10ª JORNADA ESPAÑA – GRECIA RESUMEN</title>
-    <desc lang="es">BALONCESTO CLASIFICACIÓN CAMPEONATO DEL MUNDO MASCULINO 10ª JORNADA ESPAÑA – GRECIA RESUMEN</desc>
-    <category lang="es">Baloncesto</category>
-  </programme>
-  <programme start="20261201034000 +0100" stop="20261201045500 +0100" channel="teledepo.es">
-    <title lang="es">PROGRAMA ‘FÚTBOL DE CALLE’</title>
-    <desc lang="es">PROGRAMA ‘FÚTBOL DE CALLE’</desc>
+  <programme start="20261204230000 +0100" stop="20261205000500 +0100" channel="teledepo">
+    <title lang="es">PROGRAMA 'CONEXIÓN VINTAGE' CARLOS SAINZ – LUÍS MOYA</title>
     <category lang="es">Deportes</category>
   </programme>
-  <programme start="20261201045500 +0100" stop="20261201060000 +0100" channel="teledepo.es">
-    <title lang="es">PROGRAMA ‘ESTUDIO ESTADIO EL DEBATE’</title>
-    <desc lang="es">PROGRAMA ‘ESTUDIO ESTADIO EL DEBATE’</desc>
+  <programme start="20261205000500 +0100" stop="20261205002000 +0100" channel="teledepo">
+    <title lang="es">FÚTBOL LALIGA EA SPORTS J15 DEPORTIVO ALAVÉS – RCD ESPANYOL DE BARCELONA RESUMEN</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261205002000 +0100" stop="20261205015000 +0100" channel="teledepo">
+    <title lang="es">FÚTBOL COPA DEL REY 2ª ELIMINATORIA RESÚMENES PARTIDOS MARTES, MIÉRCOLES Y JUEVES</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261205015000 +0100" stop="20261205041500 +0100" channel="teledepo">
+    <title lang="es">NATACIÓN CAMPEONATO DEL MUNDO PISCINA CORTA SESIÓN VESPERTINA DESDE PEKÍN (CHINA)</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261205041500 +0100" stop="20261205053000 +0100" channel="teledepo">
+    <title lang="es">BALONMANO CAMPEONATO EUROPEO FEMENINO SUECIA – ALEMANIA DESDE TURQUÍA</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261205053000 +0100" stop="20261205070500 +0100" channel="teledepo">
+    <title lang="es">BALONCESTO LIGA U-22 11ª JORNADA BÀSQUET GIRONA – REAL MADRID DESDE GIRONA</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261205070500 +0100" stop="20261205081500 +0100" channel="teledepo">
+    <title lang="es">PROGRAMA 'CONEXIÓN VINTAGE' CARLOS SAINZ – LUÍS MOYA</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261205081500 +0100" stop="20261205095500 +0100" channel="teledepo">
+    <title lang="es">FÚTBOL AMISTOSO SELECCIÓN FEMENINA ESPAÑA – VENEZUELA DESDE A CORUÑA (GALICIA)</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261205095500 +0100" stop="20261205114500 +0100" channel="teledepo">
+    <title lang="es">DIRECTO FÚTBOL SALA PRIMERA DIVISIÓN DE FÚTBOL SALA FEMENINO 10ª JORNADA NUECES RONDA ATLÉTICO TORCAL – LBTL FUTSAL ALCANTARILLA DESDE RONDA (MÁLAGA)</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261205114500 +0100" stop="20261205115500 +0100" channel="teledepo">
+    <title lang="es">NATACIÓN REPORTAJE CARLES COLL</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261205115500 +0100" stop="20261205142500 +0100" channel="teledepo">
+    <title lang="es">DIRECTO NATACIÓN CAMPEONATO DEL MUNDO PISCINA CORTA SESIÓN VESPERTINA DESDE PEKÍN (CHINA)</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261205142500 +0100" stop="20261205161500 +0100" channel="teledepo">
+    <title lang="es">DIRECTO FÚTBOL SALA PRIMERA DIVISIÓN DE FÚTBOL SALA MASCULINO 11ª JORNADA NOIA PORTUS APOSTOLI – QUESOS EL HIDALGO MANZANARES DESDE NOIA (A CORUÑA)</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261205161500 +0100" stop="20261205162500 +0100" channel="teledepo">
+    <title lang="es">BALONMANO CAMPEONATO EUROPEO FEMENINO DINAMARCA – ESPAÑA RESUMEN</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261205162500 +0100" stop="20261205180500 +0100" channel="teledepo">
+    <title lang="es">DIRECTO BALONMANO CAMPEONATO EUROPEO FEMENINO ESPAÑA – GRECIA DESDE TURQUÍA</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261205180500 +0100" stop="20261205182500 +0100" channel="teledepo">
+    <title lang="es">NATACIÓN CAMPEONATO DEL MUNDO PISCINA CORTA SESIÓN VESPERTINA DESDE PEKÍN (CHINA) RESUMEN</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261205182500 +0100" stop="20261205203000 +0100" channel="teledepo">
+    <title lang="es">DIRECTO BALONCESTO LIGA FEMENINA ENDESA 10ª JORNADA BAXI FERROL – MOVISTAR ESTUDIANTES DESDE FERROL (A CORUÑA)</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261205203000 +0100" stop="20261205213000 +0100" channel="teledepo">
+    <title lang="es">FÚTBOL AMISTOSO SELECCIÓN FEMENINA ESPAÑA – VENEZUELA RESUMEN</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261205213000 +0100" stop="20261205214500 +0100" channel="teledepo">
+    <title lang="es">FÚTBOL LALIGA EA SPORTS J15 DEPORTIVO ALAVÉS – RCD ESPANYOL DE BARCELONA RESUMEN</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261205214500 +0100" stop="20261206003500 +0100" channel="teledepo">
+    <title lang="es">DIRECTO PROGRAMA 'ESTUDIO ESTADIO'</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261206003500 +0100" stop="20261206011500 +0100" channel="teledepo">
+    <title lang="es">FÚTBOL LA LIGA HYPERMOTION J17 RESÚMENES</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261206011500 +0100" stop="20261206021000 +0100" channel="teledepo">
+    <title lang="es">RETRO ESTUDIO ESTADIO JORNADA 6 1982</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261206021000 +0100" stop="20261206032500 +0100" channel="teledepo">
+    <title lang="es">WATERPOLO CHRISTMAS CHALLENGE CUP DE WATERPOLO FEMENINO ESPAÑA – ESTADOS UNIDOS DESDE TERRASSA (BARCELONA)</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261206032500 +0100" stop="20261206044000 +0100" channel="teledepo">
+    <title lang="es">BALONMANO CAMPEONATO EUROPEO FEMENINO ESPAÑA – GRECIA DESDE TURQUÍA</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261206044000 +0100" stop="20261206065000 +0100" channel="teledepo">
+    <title lang="es">NATACIÓN CAMPEONATO DEL MUNDO PISCINA CORTA SESIÓN VESPERTINA DESDE PEKÍN (CHINA)</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261206065000 +0100" stop="20261206081000 +0100" channel="teledepo">
+    <title lang="es">PROGRAMA 'ESTUDIO ESTADIO LA JORNADA'</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261206081000 +0100" stop="20261206103500 +0100" channel="teledepo">
+    <title lang="es">DIRECTO ATLETISMO MARATÓN DE VALENCIA DESDE VALENCIA</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261206103500 +0100" stop="20261206105500 +0100" channel="teledepo">
+    <title lang="es">FÚTBOL LALIGA HYPERMOTION J17 FC ANDORRA – REAL OVIEDO RESUMEN</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261206105500 +0100" stop="20261206132500 +0100" channel="teledepo">
+    <title lang="es">DIRECTO NATACIÓN CAMPEONATO DEL MUNDO PISCINA CORTA SESIÓN VESPERTINA DESDE PEKÍN (CHINA)</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261206132500 +0100" stop="20261206150500 +0100" channel="teledepo">
+    <title lang="es">DIRECTO BALONMANO LIGA ASOBAL 12ª JORNADA TUBOS ARANDA VILLA DE ARANDA – FRIGORÍFICOS DEL MORRAZO DESDE ARANDA DE DUERO (BURGOS)</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261206150500 +0100" stop="20261206160500 +0100" channel="teledepo">
+    <title lang="es">FÚTBOL LA LIGA EA SPORTS J15 RESÚMENES</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261206160500 +0100" stop="20261206161000 +0100" channel="teledepo">
+    <title lang="es">INFORMATIVO BLOQUE DEPORTES TD-1</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261206161000 +0100" stop="20261206175500 +0100" channel="teledepo">
+    <title lang="es">FÚTBOL CAMPEONATO DEL MUNDO SUB-17 ESPAÑA RESÚMENES</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261206175500 +0100" stop="20261206190000 +0100" channel="teledepo">
+    <title lang="es">DIRECTO FÚTBOL SORTEO CLASIFICACIÓN EUROCOPA 2028 DESDE BELFAST (IRLANDA DEL NORTE)</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261206190000 +0100" stop="20261206200000 +0100" channel="teledepo">
+    <title lang="es">NATACIÓN CAMPEONATO DEL MUNDO PISCINA CORTA SESIÓN VESPERTINA DESDE PEKÍN (CHINA) RESUMEN</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261206200000 +0100" stop="20261206210000 +0100" channel="teledepo">
+    <title lang="es">FÚTBOL LA LIGA EA SPORTS J15 RESÚMENES</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261206210000 +0100" stop="20261206215000 +0100" channel="teledepo">
+    <title lang="es">FÚTBOL LALIGA HYPERMOTION J17 RESÚMENES</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261206215000 +0100" stop="20261207003500 +0100" channel="teledepo">
+    <title lang="es">DIRECTO PROGRAMA 'ESTUDIO ESTADIO'</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261207003500 +0100" stop="20261207012500 +0100" channel="teledepo">
+    <title lang="es">FÚTBOL LALIGA HYPERMOTION J17 RESÚMENES</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261207012500 +0100" stop="20261207035000 +0100" channel="teledepo">
+    <title lang="es">NATACIÓN CAMPEONATO DEL MUNDO PISCINA CORTA SESIÓN VESPERTINA DESDE PEKÍN (CHINA)</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261207035000 +0100" stop="20261207060000 +0100" channel="teledepo">
+    <title lang="es">ATLETISMO MARATÓN DE VALENCIA DESDE VALENCIA</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261207060000 +0100" stop="20261207072500 +0100" channel="teledepo">
+    <title lang="es">HOCKEY PATINES OK LIGA IBERDROLA 7ª JORNADA GENERALI HC PALAU – MARTINELIA MANLLEU DESDE PALAU SOLITÀ I PLEGAMANS (BARCELONA)</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261207072500 +0100" stop="20261207091000 +0100" channel="teledepo">
+    <title lang="es">VOLEIBOL LIGA IBERDROLA 10ª JORNADA AVARCA DE MENORCA – ARENAL EMEVÉ DESDE MENORCA</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261207091000 +0100" stop="20261207091500 +0100" channel="teledepo">
+    <title lang="es">INFORMATIVO BLOQUE DEPORTES TD-MATINAL</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261207091500 +0100" stop="20261207105000 +0100" channel="teledepo">
+    <title lang="es">PROGRAMA 'ESTUDIO ESTADIO'</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261207105000 +0100" stop="20261207113500 +0100" channel="teledepo">
+    <title lang="es">FÚTBOL LA LIGA HYPERMOTION J17 RESÚMENES</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261207113500 +0100" stop="20261207120500 +0100" channel="teledepo">
+    <title lang="es">FÚTBOL CAMPEONATO DEL MUNDO SUB-17 MARRUECOS – ESPAÑA RESUMEN</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261207120500 +0100" stop="20261207125000 +0100" channel="teledepo">
+    <title lang="es">FÚTBOL CAMPEONATO DEL MUNDO SUB-17 ESPAÑA – UZBEKISTÁN RESUMEN</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261207125000 +0100" stop="20261207132000 +0100" channel="teledepo">
+    <title lang="es">FÚTBOL CAMPEONATO DEL MUNDO SUB-17 ESPAÑA – IRLANDA RESUMEN</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261207132000 +0100" stop="20261207152500 +0100" channel="teledepo">
+    <title lang="es">DIRECTO FÚTBOL CAMPEONATO DEL MUNDO SUB-17 ¼ DE FINAL ESPAÑA – ARGENTINA DESDE DOHA (CATAR)</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261207152500 +0100" stop="20261207160500 +0100" channel="teledepo">
+    <title lang="es">FÚTBOL UEFA CHAMPIONS LEAGUE J5 RESÚMENES</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261207160500 +0100" stop="20261207161000 +0100" channel="teledepo">
+    <title lang="es">INFORMATIVO BLOQUE DEPORTES TD-1</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261207161000 +0100" stop="20261207161500 +0100" channel="teledepo">
+    <title lang="es">BALONMANO SPOT GUERRERAS IA 2026</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261207161500 +0100" stop="20261207162500 +0100" channel="teledepo">
+    <title lang="es">BALONMANO CAMPEONATO EUROPEO FEMENINO ESPAÑA – GRECIA</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261207162500 +0100" stop="20261207180000 +0100" channel="teledepo">
+    <title lang="es">DIRECTO BALONMANO CAMPEONATO EUROPEO FEMENINO TURQUÍA – ESPAÑA DESDE TURQUÍA</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261207180000 +0100" stop="20261207183000 +0100" channel="teledepo">
+    <title lang="es">FÚTBOL LA LIGA EA SPORTS J15 RESÚMENES</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261207183000 +0100" stop="20261207203000 +0100" channel="teledepo">
+    <title lang="es">DIRECTO BALONCESTO LIGA U-22 12ª JORNADA JOVENTUT BADALONA – KIDS&amp;US MANRESA DESDE BADALONA (BARCELONA)</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261207203000 +0100" stop="20261207213000 +0100" channel="teledepo">
+    <title lang="es">PROGRAMA 'TDPEDALES'</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261207213000 +0100" stop="20261207221000 +0100" channel="teledepo">
+    <title lang="es">FÚTBOL LA LIGA HYPERMOTION J17 RESÚMENES</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261207221000 +0100" stop="20261207230000 +0100" channel="teledepo">
+    <title lang="es">FÚTBOL LA LIGA EA SPORTS J15 RESÚMENES</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261207230000 +0100" stop="20261208003000 +0100" channel="teledepo">
+    <title lang="es">DIRECTO PROGRAMA 'ESTUDIO ESTADIO EL DEBATE'</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261208003000 +0100" stop="20261208023000 +0100" channel="teledepo">
+    <title lang="es">FÚTBOL LA LIGA HYPERMOTION J17 RESÚMENES</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261208023000 +0100" stop="20261208042000 +0100" channel="teledepo">
+    <title lang="es">FÚTBOL LA LIGA EA SPORTS J15 RESÚMENES</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261208042000 +0100" stop="20261208053500 +0100" channel="teledepo">
+    <title lang="es">BALONMANO CAMPEONATO EUROPEO FEMENINO TURQUÍA – ESPAÑA DESDE TURQUÍA</title>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261208053500 +0100" stop="20261208060500 +0100" channel="teledepo">
+    <title lang="es">NATACIÓN CAMPEONATO DEL MUNDO PISCINA CORTA SESIÓN VESPERTINA DESDE PEKÍN (CHINA) RESUMEN</title>
     <category lang="es">Deportes</category>
   </programme>
 </tv>
