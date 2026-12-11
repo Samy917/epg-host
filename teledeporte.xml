@@ -1,446 +1,615 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <tv generator-info-name="teledeporte-pdf">
   <channel id="teledepo.es">
     <display-name lang="es">Teledeporte</display-name>
+    <display-name lang="ar">تيليديبورتي</display-name>
   </channel>
-  <programme start="20261204064500 +0100" stop="20261204074000 +0100" channel="teledepo.es">
-    <title lang="es">BAILE DEPORTIVO WDSF WORLD OPEN STANDARD</title>
-    <desc lang="es">BAILE DEPORTIVO WDSF WORLD OPEN STANDARD</desc>
-    <category lang="es">Baile deportivo</category>
+  <programme start="20261211064000 +0100" stop="20261211070500 +0100" channel="teledepo.es">
+    <title lang="es">FÚTBOL LALIGA HYPERMOTION J17 RESÚMENES</title>
+    <title lang="ar">كرة القدم – لا ليغا هايبرموشن، الجولة 17 (ملخصات)</title>
+    <desc lang="es">FÚTBOL LALIGA HYPERMOTION J17 RESÚMENES</desc>
+    <desc lang="ar">كرة القدم – لا ليغا هايبرموشن، الجولة 17 (ملخصات)</desc>
+    <category lang="es">Fútbol</category>
+    <category lang="ar">كرة القدم</category>
   </programme>
-  <programme start="20261204074000 +0100" stop="20261204075000 +0100" channel="teledepo.es">
-    <title lang="es">KARATE CAMPEONATO DE ESPAÑA CADETE, JUNIOR Y SUB-21</title>
-    <desc lang="es">KARATE CAMPEONATO DE ESPAÑA CADETE, JUNIOR Y SUB-21</desc>
-    <category lang="es">Kárate</category>
+  <programme start="20261211070500 +0100" stop="20261211080000 +0100" channel="teledepo.es">
+    <title lang="es">HÍPICA CONCURSO DE SALTOS INTERNACIONAL GRAN PREMIO LONGINES DESDE EL CENTRO HÍPICO CASAS NOVAS (A CORUÑA)</title>
+    <title lang="ar">الفروسية – بطولة قفز الحواجز الدولية، جائزة لونجين الكبرى، من مركز كاساس نوفاس للفروسية (لا كورونيا)</title>
+    <desc lang="es">HÍPICA CONCURSO DE SALTOS INTERNACIONAL GRAN PREMIO LONGINES DESDE EL CENTRO HÍPICO CASAS NOVAS (A CORUÑA)</desc>
+    <desc lang="ar">الفروسية – بطولة قفز الحواجز الدولية، جائزة لونجين الكبرى، من مركز كاساس نوفاس للفروسية (لا كورونيا)</desc>
+    <category lang="es">Hípica</category>
+    <category lang="ar">الفروسية</category>
   </programme>
-  <programme start="20261204075000 +0100" stop="20261204081000 +0100" channel="teledepo.es">
-    <title lang="es">TRIATLÓN PROGRAMA ‘SOMOS TRIATLÓN’</title>
-    <desc lang="es">TRIATLÓN PROGRAMA ‘SOMOS TRIATLÓN’</desc>
-    <category lang="es">Triatlón</category>
+  <programme start="20261211080000 +0100" stop="20261211085500 +0100" channel="teledepo.es">
+    <title lang="es">HÍPICA CONCURSO DE SALTOS INTERNACIONAL GRAN PREMIO COPA EL MUNDO DESDE EL CENTRO HÍPICO CASAS NOVAS (A CORUÑA)</title>
+    <title lang="ar">الفروسية – بطولة قفز الحواجز الدولية، الجائزة الكبرى لكأس العالم، من مركز كاساس نوفاس للفروسية (لا كورونيا)</title>
+    <desc lang="es">HÍPICA CONCURSO DE SALTOS INTERNACIONAL GRAN PREMIO COPA EL MUNDO DESDE EL CENTRO HÍPICO CASAS NOVAS (A CORUÑA)</desc>
+    <desc lang="ar">الفروسية – بطولة قفز الحواجز الدولية، الجائزة الكبرى لكأس العالم، من مركز كاساس نوفاس للفروسية (لا كورونيا)</desc>
+    <category lang="es">Hípica</category>
+    <category lang="ar">الفروسية</category>
   </programme>
-  <programme start="20261204081000 +0100" stop="20261204083000 +0100" channel="teledepo.es">
-    <title lang="es">HOCKEY HIERBA PROGRAMA ‘PENALTY CORNER’</title>
-    <desc lang="es">HOCKEY HIERBA PROGRAMA ‘PENALTY CORNER’</desc>
-    <category lang="es">Hockey hierba</category>
-  </programme>
-  <programme start="20261204083000 +0100" stop="20261204091000 +0100" channel="teledepo.es">
-    <title lang="es">NATACIÓN CAMPEONATO DEL MUNDO PISCINA CORTA SESIÓN VESPERTINA DESDE PEKÍN (CHINA) RESUMEN</title>
-    <desc lang="es">NATACIÓN CAMPEONATO DEL MUNDO PISCINA CORTA SESIÓN VESPERTINA DESDE PEKÍN (CHINA) RESUMEN</desc>
-    <category lang="es">Natación</category>
-  </programme>
-  <programme start="20261204091000 +0100" stop="20261204091500 +0100" channel="teledepo.es">
+  <programme start="20261211085500 +0100" stop="20261211090000 +0100" channel="teledepo.es">
     <title lang="es">INFORMATIVO BLOQUE DEPORTES TD-MATINAL</title>
+    <title lang="ar">نشرة إخبارية – فقرة الرياضة الصباحية TD</title>
     <desc lang="es">INFORMATIVO BLOQUE DEPORTES TD-MATINAL</desc>
+    <desc lang="ar">نشرة إخبارية – فقرة الرياضة الصباحية TD</desc>
     <category lang="es">Deportes</category>
+    <category lang="ar">رياضة</category>
   </programme>
-  <programme start="20261204091500 +0100" stop="20261204093000 +0100" channel="teledepo.es">
-    <title lang="es">ATLETISMO CARRERA INTERNACIONAL SANTURCE A BILBAO</title>
-    <desc lang="es">ATLETISMO CARRERA INTERNACIONAL SANTURCE A BILBAO</desc>
+  <programme start="20261211090000 +0100" stop="20261211092000 +0100" channel="teledepo.es">
+    <title lang="es">ATLETISMO PROGRAMA ‘ATLETISMO EN ACCIÓN’</title>
+    <title lang="ar">ألعاب القوى – برنامج «ألعاب القوى في الميدان»</title>
+    <desc lang="es">ATLETISMO PROGRAMA ‘ATLETISMO EN ACCIÓN’</desc>
+    <desc lang="ar">ألعاب القوى – برنامج «ألعاب القوى في الميدان»</desc>
     <category lang="es">Atletismo</category>
+    <category lang="ar">ألعاب القوى</category>
   </programme>
-  <programme start="20261204093000 +0100" stop="20261204100000 +0100" channel="teledepo.es">
+  <programme start="20261211092000 +0100" stop="20261211093500 +0100" channel="teledepo.es">
+    <title lang="es">ATLETISMO CROSS NACIONAL AYUNTAMIENTO DE CANTIMPALOS</title>
+    <title lang="ar">ألعاب القوى – سباق اختراق الضاحية الوطني لبلدية كانتيمبالوس</title>
+    <desc lang="es">ATLETISMO CROSS NACIONAL AYUNTAMIENTO DE CANTIMPALOS</desc>
+    <desc lang="ar">ألعاب القوى – سباق اختراق الضاحية الوطني لبلدية كانتيمبالوس</desc>
+    <category lang="es">Atletismo</category>
+    <category lang="ar">ألعاب القوى</category>
+  </programme>
+  <programme start="20261211093500 +0100" stop="20261211100500 +0100" channel="teledepo.es">
     <title lang="es">SURF PROGRAMA ‘SURFING.ES’</title>
+    <title lang="ar">ركوب الأمواج – برنامج «سيرفينغ.إس»</title>
     <desc lang="es">SURF PROGRAMA ‘SURFING.ES’</desc>
+    <desc lang="ar">ركوب الأمواج – برنامج «سيرفينغ.إس»</desc>
     <category lang="es">Surf</category>
+    <category lang="ar">ركوب الأمواج</category>
   </programme>
-  <programme start="20261204100000 +0100" stop="20261204103000 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL CAMPEONATO DEL MUNDO SUB-17 ESPAÑA – IRLANDA RESUMEN</title>
-    <desc lang="es">FÚTBOL CAMPEONATO DEL MUNDO SUB-17 ESPAÑA – IRLANDA RESUMEN</desc>
-    <category lang="es">Fútbol</category>
-  </programme>
-  <programme start="20261204103000 +0100" stop="20261204115500 +0100" channel="teledepo.es">
-    <title lang="es">REDIFUSIÓN PROGRAMA ‘ESTUDIO ESTADIO COPA DEL REY’</title>
-    <desc lang="es">REDIFUSIÓN PROGRAMA ‘ESTUDIO ESTADIO COPA DEL REY’</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261204115500 +0100" stop="20261204130000 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO NATACIÓN CAMPEONATO DEL MUNDO PISCINA CORTA SESIÓN VESPERTINA DESDE PEKÍN (CHINA)</title>
-    <desc lang="es">DIRECTO NATACIÓN CAMPEONATO DEL MUNDO PISCINA CORTA SESIÓN VESPERTINA DESDE PEKÍN (CHINA)</desc>
-    <category lang="es">Natación</category>
-  </programme>
-  <programme start="20261204130000 +0100" stop="20261204133000 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO FÚTBOL SORTEO COPA DEL REY DESDE LA CIUDAD DEL FÚTBOL DE LAS ROZAS (MADRID)</title>
-    <desc lang="es">DIRECTO FÚTBOL SORTEO COPA DEL REY DESDE LA CIUDAD DEL FÚTBOL DE LAS ROZAS (MADRID)</desc>
-    <category lang="es">Fútbol</category>
-  </programme>
-  <programme start="20261204133000 +0100" stop="20261204142000 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO NATACIÓN CAMPEONATO DEL MUNDO PISCINA CORTA SESIÓN VESPERTINA DESDE PEKÍN (CHINA)</title>
-    <desc lang="es">DIRECTO NATACIÓN CAMPEONATO DEL MUNDO PISCINA CORTA SESIÓN VESPERTINA DESDE PEKÍN (CHINA)</desc>
-    <category lang="es">Natación</category>
-  </programme>
-  <programme start="20261204142000 +0100" stop="20261204150000 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO PROGRAMA ‘ESTADIO 2’</title>
-    <desc lang="es">DIRECTO PROGRAMA ‘ESTADIO 2’</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261204150000 +0100" stop="20261204151000 +0100" channel="teledepo.es">
-    <title lang="es">DEPORTE PARALÍMPICO PROGRAMA ‘PARALÍMPICOS’</title>
-    <desc lang="es">DEPORTE PARALÍMPICO PROGRAMA ‘PARALÍMPICOS’</desc>
+  <programme start="20261211100500 +0100" stop="20261211101000 +0100" channel="teledepo.es">
+    <title lang="es">DEPORTE PARALÍMPICO PROGRAMA ‘DEPORTE PARA TODOS’</title>
+    <title lang="ar">رياضة بارالمبية – برنامج «الرياضة للجميع»</title>
+    <desc lang="es">DEPORTE PARALÍMPICO PROGRAMA ‘DEPORTE PARA TODOS’</desc>
+    <desc lang="ar">رياضة بارالمبية – برنامج «الرياضة للجميع»</desc>
     <category lang="es">Deporte paralímpico</category>
+    <category lang="ar">رياضة بارالمبية</category>
   </programme>
-  <programme start="20261204151000 +0100" stop="20261204154000 +0100" channel="teledepo.es">
-    <title lang="es">MOUNTAIN BIKE TITAN FOREST PATAGONIA</title>
-    <desc lang="es">MOUNTAIN BIKE TITAN FOREST PATAGONIA</desc>
-    <category lang="es">Ciclismo</category>
-  </programme>
-  <programme start="20261204154000 +0100" stop="20261204155500 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL COPA DEL REY 2ª ELIMINATORIA REAL ÁVILA CF – GETAFE CF</title>
-    <desc lang="es">FÚTBOL COPA DEL REY 2ª ELIMINATORIA REAL ÁVILA CF – GETAFE CF; FÚTBOL COPA DEL REY 2ª ELIMINATORIA CD ATLÉTICO PASO – SEVILLA FC; FÚTBOL COPA DEL REY 2ª ELIMINATORIA REAL JAÉN CF – VALENCIA CF; FÚTBOL COPA DEL REY 2ª ELIMINATORIA SD AMOREBIETA – CA OSASUNA</desc>
-    <category lang="es">Fútbol</category>
-  </programme>
-  <programme start="20261204155500 +0100" stop="20261204172000 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL COPA DEL REY 2ª ELIMINATORIA RESÚMENES PARTIDOS MARTES Y MIÉRCOLES</title>
-    <desc lang="es">FÚTBOL COPA DEL REY 2ª ELIMINATORIA RESÚMENES PARTIDOS MARTES Y MIÉRCOLES</desc>
-    <category lang="es">Fútbol</category>
-  </programme>
-  <programme start="20261204172000 +0100" stop="20261204172500 +0100" channel="teledepo.es">
-    <title lang="es">INFORMATIVO BLOQUE DEPORTES TD-1</title>
-    <desc lang="es">INFORMATIVO BLOQUE DEPORTES TD-1</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261204172500 +0100" stop="20261204175500 +0100" channel="teledepo.es">
-    <title lang="es">NATACIÓN CAMPEONATO DEL MUNDO PISCINA CORTA SESIÓN VESPERTINA DESDE PEKÍN (CHINA) RESUMEN</title>
-    <desc lang="es">NATACIÓN CAMPEONATO DEL MUNDO PISCINA CORTA SESIÓN VESPERTINA DESDE PEKÍN (CHINA) RESUMEN</desc>
-    <category lang="es">Natación</category>
-  </programme>
-  <programme start="20261204175500 +0100" stop="20261204193500 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO BALONMANO CAMPEONATO EUROPEO FEMENINO SUECIA – ALEMANIA DESDE TURQUÍA</title>
-    <desc lang="es">DIRECTO BALONMANO CAMPEONATO EUROPEO FEMENINO SUECIA – ALEMANIA DESDE TURQUÍA</desc>
+  <programme start="20261211101000 +0100" stop="20261211112500 +0100" channel="teledepo.es">
+    <title lang="es">BALONMANO CAMPEONATO EUROPEO FEMENINO ESPAÑA - HUNGRÍA DESDE CLUJ-NAPOCA (RUMANÍA)</title>
+    <title lang="ar">كرة اليد – بطولة أوروبا للسيدات: إسبانيا – المجر، من كلوج نابوكا (رومانيا)</title>
+    <desc lang="es">BALONMANO CAMPEONATO EUROPEO FEMENINO ESPAÑA - HUNGRÍA DESDE CLUJ-NAPOCA (RUMANÍA)</desc>
+    <desc lang="ar">كرة اليد – بطولة أوروبا للسيدات: إسبانيا – المجر، من كلوج نابوكا (رومانيا)</desc>
     <category lang="es">Balonmano</category>
+    <category lang="ar">كرة اليد</category>
   </programme>
-  <programme start="20261204193500 +0100" stop="20261204194500 +0100" channel="teledepo.es">
-    <title lang="es">INFORMATIVO BLOQUE DEPORTES 24H TARDE</title>
-    <desc lang="es">INFORMATIVO BLOQUE DEPORTES 24H TARDE</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261204194500 +0100" stop="20261204204500 +0100" channel="teledepo.es">
-    <title lang="es">DOCUMENTAL LABERINTO DE LA FUNDACIÓN</title>
-    <desc lang="es">DOCUMENTAL LABERINTO DE LA FUNDACIÓN</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261204204500 +0100" stop="20261204230000 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO FÚTBOL AMISTOSO SELECCIÓN FEMENINA ESPAÑA – VENEZUELA DESDE A CORUÑA (GALICIA)</title>
-    <desc lang="es">DIRECTO FÚTBOL AMISTOSO SELECCIÓN FEMENINA ESPAÑA – VENEZUELA DESDE A CORUÑA (GALICIA)</desc>
+  <programme start="20261211112500 +0100" stop="20261211120000 +0100" channel="teledepo.es">
+    <title lang="es">FÚTBOL CAMPEONATO DEL MUNDO SUB-17 1ª SEMIFINAL ESPAÑA – SENEGAL RESUMEN</title>
+    <title lang="ar">كرة القدم – كأس العالم تحت 17 عاماً، نصف النهائي الأول: إسبانيا – السنغال (ملخص)</title>
+    <desc lang="es">FÚTBOL CAMPEONATO DEL MUNDO SUB-17 1ª SEMIFINAL ESPAÑA – SENEGAL RESUMEN</desc>
+    <desc lang="ar">كرة القدم – كأس العالم تحت 17 عاماً، نصف النهائي الأول: إسبانيا – السنغال (ملخص)</desc>
     <category lang="es">Fútbol</category>
+    <category lang="ar">كرة القدم</category>
   </programme>
-  <programme start="20261204230000 +0100" stop="20261205000500 +0100" channel="teledepo.es">
-    <title lang="es">PROGRAMA ‘CONEXIÓN VINTAGE’ CARLOS SAINZ – LUÍS MOYA</title>
-    <desc lang="es">PROGRAMA ‘CONEXIÓN VINTAGE’ CARLOS SAINZ – LUÍS MOYA</desc>
+  <programme start="20261211120000 +0100" stop="20261211122500 +0100" channel="teledepo.es">
+    <title lang="es">FÚTBOL CAMPEONATO DEL MUNDO SUB-17 2ª SEMIFINAL FRANCIA – ITALIA RESUMEN</title>
+    <title lang="ar">كرة القدم – كأس العالم تحت 17 عاماً، نصف النهائي الثاني: فرنسا – إيطاليا (ملخص)</title>
+    <desc lang="es">FÚTBOL CAMPEONATO DEL MUNDO SUB-17 2ª SEMIFINAL FRANCIA – ITALIA RESUMEN</desc>
+    <desc lang="ar">كرة القدم – كأس العالم تحت 17 عاماً، نصف النهائي الثاني: فرنسا – إيطاليا (ملخص)</desc>
+    <category lang="es">Fútbol</category>
+    <category lang="ar">كرة القدم</category>
+  </programme>
+  <programme start="20261211122500 +0100" stop="20261211125000 +0100" channel="teledepo.es">
+    <title lang="es">FÚTBOL LIGA F MOEVE 13ª JORNADA FC BARCELONA – RCD ESPANYOL RESUMEN</title>
+    <title lang="ar">كرة القدم – دوري Liga F Moeve، الجولة 13: برشلونة – إسبانيول (ملخص)</title>
+    <desc lang="es">FÚTBOL LIGA F MOEVE 13ª JORNADA FC BARCELONA – RCD ESPANYOL RESUMEN</desc>
+    <desc lang="ar">كرة القدم – دوري Liga F Moeve، الجولة 13: برشلونة – إسبانيول (ملخص)</desc>
+    <category lang="es">Fútbol</category>
+    <category lang="ar">كرة القدم</category>
+  </programme>
+  <programme start="20261211125000 +0100" stop="20261211142000 +0100" channel="teledepo.es">
+    <title lang="es">FÚTBOL UEFA CHAMPIONS LEAGUE 6ª JORNADA RESÚMENES MIÉRCOLES Y MARTES</title>
+    <title lang="ar">كرة القدم – دوري أبطال أوروبا، الجولة السادسة: ملخصات الثلاثاء والأربعاء</title>
+    <desc lang="es">FÚTBOL UEFA CHAMPIONS LEAGUE 6ª JORNADA RESÚMENES MIÉRCOLES Y MARTES</desc>
+    <desc lang="ar">كرة القدم – دوري أبطال أوروبا، الجولة السادسة: ملخصات الثلاثاء والأربعاء</desc>
+    <category lang="es">Fútbol</category>
+    <category lang="ar">كرة القدم</category>
+  </programme>
+  <programme start="20261211142000 +0100" stop="20261211150000 +0100" channel="teledepo.es">
+    <title lang="es">DIRECTO PROGRAMA ‘ESTADIO 2’</title>
+    <title lang="ar">مباشر – برنامج «إستاديو 2»</title>
+    <desc lang="es">DIRECTO PROGRAMA ‘ESTADIO 2’</desc>
+    <desc lang="ar">مباشر – برنامج «إستاديو 2»</desc>
     <category lang="es">Deportes</category>
+    <category lang="ar">رياضة</category>
   </programme>
-  <programme start="20261205000500 +0100" stop="20261205002000 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL LALIGA EA SPORTS J15 DEPORTIVO ALAVÉS – RCD ESPANYOL DE BARCELONA RESUMEN</title>
-    <desc lang="es">FÚTBOL LALIGA EA SPORTS J15 DEPORTIVO ALAVÉS – RCD ESPANYOL DE BARCELONA RESUMEN</desc>
+  <programme start="20261211150000 +0100" stop="20261211153000 +0100" channel="teledepo.es">
+    <title lang="es">FÚTBOL CAMPEONATO DEL MUNDO SUB-17 1ª SEMIFINAL ESPAÑA – SENEGAL RESUMEN</title>
+    <title lang="ar">كرة القدم – كأس العالم تحت 17 عاماً، نصف النهائي الأول: إسبانيا – السنغال (ملخص)</title>
+    <desc lang="es">FÚTBOL CAMPEONATO DEL MUNDO SUB-17 1ª SEMIFINAL ESPAÑA – SENEGAL RESUMEN</desc>
+    <desc lang="ar">كرة القدم – كأس العالم تحت 17 عاماً، نصف النهائي الأول: إسبانيا – السنغال (ملخص)</desc>
     <category lang="es">Fútbol</category>
+    <category lang="ar">كرة القدم</category>
   </programme>
-  <programme start="20261205002000 +0100" stop="20261205015000 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL COPA DEL REY 2ª ELIMINATORIA RESÚMENES PARTIDOS MARTES, MIÉRCOLES Y JUEVES</title>
-    <desc lang="es">FÚTBOL COPA DEL REY 2ª ELIMINATORIA RESÚMENES PARTIDOS MARTES, MIÉRCOLES Y JUEVES</desc>
+  <programme start="20261211153000 +0100" stop="20261211160000 +0100" channel="teledepo.es">
+    <title lang="es">FÚTBOL CAMPEONATO DEL MUNDO SUB-17 2ª SEMIFINAL FRANCIA – ITALIA RESUMEN</title>
+    <title lang="ar">كرة القدم – كأس العالم تحت 17 عاماً، نصف النهائي الثاني: فرنسا – إيطاليا (ملخص)</title>
+    <desc lang="es">FÚTBOL CAMPEONATO DEL MUNDO SUB-17 2ª SEMIFINAL FRANCIA – ITALIA RESUMEN</desc>
+    <desc lang="ar">كرة القدم – كأس العالم تحت 17 عاماً، نصف النهائي الثاني: فرنسا – إيطاليا (ملخص)</desc>
     <category lang="es">Fútbol</category>
+    <category lang="ar">كرة القدم</category>
   </programme>
-  <programme start="20261205015000 +0100" stop="20261205041500 +0100" channel="teledepo.es">
-    <title lang="es">NATACIÓN CAMPEONATO DEL MUNDO PISCINA CORTA SESIÓN VESPERTINA DESDE PEKÍN (CHINA)</title>
-    <desc lang="es">NATACIÓN CAMPEONATO DEL MUNDO PISCINA CORTA SESIÓN VESPERTINA DESDE PEKÍN (CHINA)</desc>
-    <category lang="es">Natación</category>
+  <programme start="20261211160000 +0100" stop="20261211171500 +0100" channel="teledepo.es">
+    <title lang="es">DIRECTO ESQUÍ DE FONDO CAMPEONATO DEL MUNDO DE SKI CLASSICS PRUEBA FEMENINA DESDE BAD GASTEIN (AUSTRIA)</title>
+    <title lang="ar">مباشر – التزلج الريفي: بطولة العالم لسكي كلاسيكس، منافسات السيدات، من باد غاستاين (النمسا)</title>
+    <desc lang="es">DIRECTO ESQUÍ DE FONDO CAMPEONATO DEL MUNDO DE SKI CLASSICS PRUEBA FEMENINA DESDE BAD GASTEIN (AUSTRIA)</desc>
+    <desc lang="ar">مباشر – التزلج الريفي: بطولة العالم لسكي كلاسيكس، منافسات السيدات، من باد غاستاين (النمسا)</desc>
+    <category lang="es">Esquí de fondo</category>
+    <category lang="ar">التزلج الريفي</category>
   </programme>
-  <programme start="20261205041500 +0100" stop="20261205053000 +0100" channel="teledepo.es">
-    <title lang="es">BALONMANO CAMPEONATO EUROPEO FEMENINO SUECIA – ALEMANIA DESDE TURQUÍA</title>
-    <desc lang="es">BALONMANO CAMPEONATO EUROPEO FEMENINO SUECIA – ALEMANIA DESDE TURQUÍA</desc>
+  <programme start="20261211171500 +0100" stop="20261211190000 +0100" channel="teledepo.es">
+    <title lang="es">DIRECTO FÚTBOL SORTEO MUNDIAL FEMENINO 2027 DESDE RÍO DE JANEIRO (BRASIL)</title>
+    <title lang="ar">مباشر – قرعة كأس العالم للسيدات 2027، من ريو دي جانيرو (البرازيل)</title>
+    <desc lang="es">DIRECTO FÚTBOL SORTEO MUNDIAL FEMENINO 2027 DESDE RÍO DE JANEIRO (BRASIL)</desc>
+    <desc lang="ar">مباشر – قرعة كأس العالم للسيدات 2027، من ريو دي جانيرو (البرازيل)</desc>
+    <category lang="es">Fútbol</category>
+    <category lang="ar">كرة القدم</category>
+  </programme>
+  <programme start="20261211190000 +0100" stop="20261211202500 +0100" channel="teledepo.es">
+    <title lang="es">DIRECTO BALONMANO LIGA ASOBAL 13ª JORNADA RECOLETAS SALUD ATLÉTICO VALLADOLID – ABANCA ADEMAR LEÓN DESDE VALLADOLID</title>
+    <title lang="ar">مباشر – دوري أسوبال لكرة اليد، الجولة 13: ريكوليتاس سالود أتلتيكو بلد الوليد – أبانكا أديـمار ليون، من بلد الوليد</title>
+    <desc lang="es">DIRECTO BALONMANO LIGA ASOBAL 13ª JORNADA RECOLETAS SALUD ATLÉTICO VALLADOLID – ABANCA ADEMAR LEÓN DESDE VALLADOLID</desc>
+    <desc lang="ar">مباشر – دوري أسوبال لكرة اليد، الجولة 13: ريكوليتاس سالود أتلتيكو بلد الوليد – أبانكا أديـمار ليون، من بلد الوليد</desc>
     <category lang="es">Balonmano</category>
+    <category lang="ar">كرة اليد</category>
   </programme>
-  <programme start="20261205053000 +0100" stop="20261205060000 +0100" channel="teledepo.es">
-    <title lang="es">BALONCESTO LIGA U-22 11ª JORNADA BÀSQUET GIRONA – REAL MADRID DESDE GIRONA</title>
-    <desc lang="es">BALONCESTO LIGA U-22 11ª JORNADA BÀSQUET GIRONA – REAL MADRID DESDE GIRONA</desc>
+  <programme start="20261211202500 +0100" stop="20261211220500 +0100" channel="teledepo.es">
+    <title lang="es">DIRECTO BALONMANO CAMPEONATO EUROPEO FEMENINO PAÍSES BAJOS - FRANCIA DESDE KATOWICE (POLONIA)</title>
+    <title lang="ar">مباشر – بطولة أوروبا لكرة اليد للسيدات: هولندا – فرنسا، من كاتوفيتسه (بولندا)</title>
+    <desc lang="es">DIRECTO BALONMANO CAMPEONATO EUROPEO FEMENINO PAÍSES BAJOS - FRANCIA DESDE KATOWICE (POLONIA)</desc>
+    <desc lang="ar">مباشر – بطولة أوروبا لكرة اليد للسيدات: هولندا – فرنسا، من كاتوفيتسه (بولندا)</desc>
+    <category lang="es">Balonmano</category>
+    <category lang="ar">كرة اليد</category>
+  </programme>
+  <programme start="20261211220500 +0100" stop="20261211221000 +0100" channel="teledepo.es">
+    <title lang="es">INFORMATIVO - BLOQUE DEPORTES TD-2</title>
+    <title lang="ar">نشرة إخبارية – فقرة الرياضة TD-2</title>
+    <desc lang="es">INFORMATIVO - BLOQUE DEPORTES TD-2</desc>
+    <desc lang="ar">نشرة إخبارية – فقرة الرياضة TD-2</desc>
+    <category lang="es">Deportes</category>
+    <category lang="ar">رياضة</category>
+  </programme>
+  <programme start="20261211221000 +0100" stop="20261211235000 +0100" channel="teledepo.es">
+    <title lang="es">BALONCESTO LIGA U-22 13ª JORNADA BARÇA ATLÈTIC – REAL MADRID DESDE BARCELONA</title>
+    <title lang="ar">كرة السلة – دوري تحت 22 عاماً، الجولة 13: برشلونة أتلتيك – ريال مدريد، من برشلونة</title>
+    <desc lang="es">BALONCESTO LIGA U-22 13ª JORNADA BARÇA ATLÈTIC – REAL MADRID DESDE BARCELONA</desc>
+    <desc lang="ar">كرة السلة – دوري تحت 22 عاماً، الجولة 13: برشلونة أتلتيك – ريال مدريد، من برشلونة</desc>
     <category lang="es">Baloncesto</category>
+    <category lang="ar">كرة السلة</category>
   </programme>
-  <programme start="20261205070500 +0100" stop="20261205081500 +0100" channel="teledepo.es">
-    <title lang="es">PROGRAMA ‘CONEXIÓN VINTAGE’ CARLOS SAINZ – LUÍS MOYA</title>
-    <desc lang="es">PROGRAMA ‘CONEXIÓN VINTAGE’ CARLOS SAINZ – LUÍS MOYA</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261205081500 +0100" stop="20261205095500 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL AMISTOSO SELECCIÓN FEMENINA ESPAÑA – VENEZUELA DESDE A CORUÑA (GALICIA)</title>
-    <desc lang="es">FÚTBOL AMISTOSO SELECCIÓN FEMENINA ESPAÑA – VENEZUELA DESDE A CORUÑA (GALICIA)</desc>
+  <programme start="20261211235000 +0100" stop="20261212001500 +0100" channel="teledepo.es">
+    <title lang="es">FÚTBOL LALIGA EA SPORTS J16 ELCHE CF – SEVILLA FC</title>
+    <title lang="ar">كرة القدم – لا ليغا EA SPORTS، الجولة 16: إلتشي – إشبيلية</title>
+    <desc lang="es">FÚTBOL LALIGA EA SPORTS J16 ELCHE CF – SEVILLA FC; FÚTBOL LALIGA HYPERMOTION J18 UD ALMERÍA – ALBACETE BP</desc>
+    <desc lang="ar">كرة القدم – لا ليغا EA SPORTS، الجولة 16: إلتشي – إشبيلية؛ كرة القدم – لا ليغا هايبرموشن، الجولة 18: ألميريا – ألباسيتي</desc>
     <category lang="es">Fútbol</category>
+    <category lang="ar">كرة القدم</category>
   </programme>
-  <programme start="20261205095500 +0100" stop="20261205114500 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO FÚTBOL SALA PRIMERA DIVISIÓN DE FÚTBOL SALA FEMENINO 10ª JORNADA NUECES RONDA ATLÉTICO TORCAL – LBTL FUTSAL ALCANTARILLA DESDE RONDA (MÁLAGA)</title>
-    <desc lang="es">DIRECTO FÚTBOL SALA PRIMERA DIVISIÓN DE FÚTBOL SALA FEMENINO 10ª JORNADA NUECES RONDA ATLÉTICO TORCAL – LBTL FUTSAL ALCANTARILLA DESDE RONDA (MÁLAGA)</desc>
-    <category lang="es">Fútbol sala</category>
+  <programme start="20261212001500 +0100" stop="20261212024500 +0100" channel="teledepo.es">
+    <title lang="es">FÚTBOL CAMPEONATO DEL MUNDO SUB-17 RESÚMENES ESPAÑA</title>
+    <title lang="ar">كرة القدم – كأس العالم تحت 17 عاماً: ملخصات منتخب إسبانيا</title>
+    <desc lang="es">FÚTBOL CAMPEONATO DEL MUNDO SUB-17 RESÚMENES ESPAÑA</desc>
+    <desc lang="ar">كرة القدم – كأس العالم تحت 17 عاماً: ملخصات منتخب إسبانيا</desc>
+    <category lang="es">Fútbol</category>
+    <category lang="ar">كرة القدم</category>
   </programme>
-  <programme start="20261205114500 +0100" stop="20261205115500 +0100" channel="teledepo.es">
-    <title lang="es">NATACIÓN REPORTAJE CARLES COLL</title>
-    <desc lang="es">NATACIÓN REPORTAJE CARLES COLL</desc>
-    <category lang="es">Natación</category>
+  <programme start="20261212024500 +0100" stop="20261212040000 +0100" channel="teledepo.es">
+    <title lang="es">FÚTBOL SORTEO MUNDIAL FEMENINO 2027 DESDE RÍO DE JANEIRO (BRASIL)</title>
+    <title lang="ar">كرة القدم – قرعة كأس العالم للسيدات 2027، من ريو دي جانيرو (البرازيل)</title>
+    <desc lang="es">FÚTBOL SORTEO MUNDIAL FEMENINO 2027 DESDE RÍO DE JANEIRO (BRASIL)</desc>
+    <desc lang="ar">كرة القدم – قرعة كأس العالم للسيدات 2027، من ريو دي جانيرو (البرازيل)</desc>
+    <category lang="es">Fútbol</category>
+    <category lang="ar">كرة القدم</category>
   </programme>
-  <programme start="20261205115500 +0100" stop="20261205142500 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO NATACIÓN CAMPEONATO DEL MUNDO PISCINA CORTA SESIÓN VESPERTINA DESDE PEKÍN (CHINA)</title>
-    <desc lang="es">DIRECTO NATACIÓN CAMPEONATO DEL MUNDO PISCINA CORTA SESIÓN VESPERTINA DESDE PEKÍN (CHINA)</desc>
-    <category lang="es">Natación</category>
+  <programme start="20261212040000 +0100" stop="20261212050000 +0100" channel="teledepo.es">
+    <title lang="es">FÚTBOL AMISTOSO SELECCIÓN FEMENINA ESPAÑA – CHILE RESUMEN</title>
+    <title lang="ar">كرة القدم – مباراة ودية للمنتخب الإسباني للسيدات: إسبانيا – تشيلي (ملخص)</title>
+    <desc lang="es">FÚTBOL AMISTOSO SELECCIÓN FEMENINA ESPAÑA – CHILE RESUMEN</desc>
+    <desc lang="ar">كرة القدم – مباراة ودية للمنتخب الإسباني للسيدات: إسبانيا – تشيلي (ملخص)</desc>
+    <category lang="es">Fútbol</category>
+    <category lang="ar">كرة القدم</category>
   </programme>
-  <programme start="20261205142500 +0100" stop="20261205161500 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO FÚTBOL SALA PRIMERA DIVISIÓN DE FÚTBOL SALA MASCULINO 11ª JORNADA NOIA PORTUS APOSTOLI – QUESOS EL HIDALGO MANZANARES DESDE NOIA (A CORUÑA)</title>
-    <desc lang="es">DIRECTO FÚTBOL SALA PRIMERA DIVISIÓN DE FÚTBOL SALA MASCULINO 11ª JORNADA NOIA PORTUS APOSTOLI – QUESOS EL HIDALGO MANZANARES DESDE NOIA (A CORUÑA)</desc>
-    <category lang="es">Fútbol sala</category>
-  </programme>
-  <programme start="20261205161500 +0100" stop="20261205162500 +0100" channel="teledepo.es">
-    <title lang="es">BALONMANO CAMPEONATO EUROPEO FEMENINO DINAMARCA – ESPAÑA RESUMEN</title>
-    <desc lang="es">BALONMANO CAMPEONATO EUROPEO FEMENINO DINAMARCA – ESPAÑA RESUMEN</desc>
-    <category lang="es">Balonmano</category>
-  </programme>
-  <programme start="20261205162500 +0100" stop="20261205180500 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO BALONMANO CAMPEONATO EUROPEO FEMENINO ESPAÑA – GRECIA DESDE TURQUÍA</title>
-    <desc lang="es">DIRECTO BALONMANO CAMPEONATO EUROPEO FEMENINO ESPAÑA – GRECIA DESDE TURQUÍA</desc>
-    <category lang="es">Balonmano</category>
-  </programme>
-  <programme start="20261205180500 +0100" stop="20261205182500 +0100" channel="teledepo.es">
-    <title lang="es">NATACIÓN CAMPEONATO DEL MUNDO PISCINA CORTA SESIÓN VESPERTINA DESDE PEKÍN (CHINA) RESUMEN</title>
-    <desc lang="es">NATACIÓN CAMPEONATO DEL MUNDO PISCINA CORTA SESIÓN VESPERTINA DESDE PEKÍN (CHINA) RESUMEN</desc>
-    <category lang="es">Natación</category>
-  </programme>
-  <programme start="20261205182500 +0100" stop="20261205203000 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO BALONCESTO LIGA FEMENINA ENDESA 10ª JORNADA BAXI FERROL – MOVISTAR ESTUDIANTES DESDE FERROL (A CORUÑA)</title>
-    <desc lang="es">DIRECTO BALONCESTO LIGA FEMENINA ENDESA 10ª JORNADA BAXI FERROL – MOVISTAR ESTUDIANTES DESDE FERROL (A CORUÑA)</desc>
-    <category lang="es">Baloncesto</category>
-  </programme>
-  <programme start="20261205203000 +0100" stop="20261205213000 +0100" channel="teledepo.es">
+  <programme start="20261212050000 +0100" stop="20261212053000 +0100" channel="teledepo.es">
     <title lang="es">FÚTBOL AMISTOSO SELECCIÓN FEMENINA ESPAÑA – VENEZUELA RESUMEN</title>
+    <title lang="ar">كرة القدم – مباراة ودية للمنتخب الإسباني للسيدات: إسبانيا – فنزويلا (ملخص)</title>
     <desc lang="es">FÚTBOL AMISTOSO SELECCIÓN FEMENINA ESPAÑA – VENEZUELA RESUMEN</desc>
+    <desc lang="ar">كرة القدم – مباراة ودية للمنتخب الإسباني للسيدات: إسبانيا – فنزويلا (ملخص)</desc>
     <category lang="es">Fútbol</category>
+    <category lang="ar">كرة القدم</category>
   </programme>
-  <programme start="20261205213000 +0100" stop="20261205214500 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL LALIGA EA SPORTS J15 DEPORTIVO ALAVÉS – RCD ESPANYOL DE BARCELONA RESUMEN</title>
-    <desc lang="es">FÚTBOL LALIGA EA SPORTS J15 DEPORTIVO ALAVÉS – RCD ESPANYOL DE BARCELONA RESUMEN</desc>
-    <category lang="es">Fútbol</category>
+  <programme start="20261212053000 +0100" stop="20261212060000 +0100" channel="teledepo.es">
+    <title lang="es">ESQUÍ DE FONDO CAMPEONATO DEL MUNDO DE SKI CLASSICS PRUEBA FEMENINA DESDE BAD GASTEIN (AUSTRIA)</title>
+    <title lang="ar">التزلج الريفي – بطولة العالم لسكي كلاسيكس، منافسات السيدات، من باد غاستاين (النمسا)</title>
+    <desc lang="es">ESQUÍ DE FONDO CAMPEONATO DEL MUNDO DE SKI CLASSICS PRUEBA FEMENINA DESDE BAD GASTEIN (AUSTRIA)</desc>
+    <desc lang="ar">التزلج الريفي – بطولة العالم لسكي كلاسيكس، منافسات السيدات، من باد غاستاين (النمسا)</desc>
+    <category lang="es">Esquí de fondo</category>
+    <category lang="ar">التزلج الريفي</category>
   </programme>
-  <programme start="20261205214500 +0100" stop="20261206003500 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO PROGRAMA ‘ESTUDIO ESTADIO’</title>
-    <desc lang="es">DIRECTO PROGRAMA ‘ESTUDIO ESTADIO’</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261206003500 +0100" stop="20261206011500 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL LA LIGA HYPERMOTION J17 RESÚMENES</title>
-    <desc lang="es">FÚTBOL LA LIGA HYPERMOTION J17 RESÚMENES</desc>
-    <category lang="es">Fútbol</category>
-  </programme>
-  <programme start="20261206011500 +0100" stop="20261206021000 +0100" channel="teledepo.es">
-    <title lang="es">RETRO ESTUDIO ESTADIO JORNADA 6 1982</title>
-    <desc lang="es">RETRO ESTUDIO ESTADIO JORNADA 6 1982</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261206021000 +0100" stop="20261206032500 +0100" channel="teledepo.es">
-    <title lang="es">WATERPOLO CHRISTMAS CHALLENGE CUP DE WATERPOLO FEMENINO ESPAÑA – ESTADOS UNIDOS DESDE TERRASSA (BARCELONA)</title>
-    <desc lang="es">WATERPOLO CHRISTMAS CHALLENGE CUP DE WATERPOLO FEMENINO ESPAÑA – ESTADOS UNIDOS DESDE TERRASSA (BARCELONA)</desc>
-    <category lang="es">Waterpolo</category>
-  </programme>
-  <programme start="20261206032500 +0100" stop="20261206044000 +0100" channel="teledepo.es">
-    <title lang="es">BALONMANO CAMPEONATO EUROPEO FEMENINO ESPAÑA – GRECIA DESDE TURQUÍA</title>
-    <desc lang="es">BALONMANO CAMPEONATO EUROPEO FEMENINO ESPAÑA – GRECIA DESDE TURQUÍA</desc>
-    <category lang="es">Balonmano</category>
-  </programme>
-  <programme start="20261206044000 +0100" stop="20261206060000 +0100" channel="teledepo.es">
-    <title lang="es">NATACIÓN CAMPEONATO DEL MUNDO PISCINA CORTA SESIÓN VESPERTINA DESDE PEKÍN (CHINA)</title>
-    <desc lang="es">NATACIÓN CAMPEONATO DEL MUNDO PISCINA CORTA SESIÓN VESPERTINA DESDE PEKÍN (CHINA)</desc>
-    <category lang="es">Natación</category>
-  </programme>
-  <programme start="20261206065000 +0100" stop="20261206081000 +0100" channel="teledepo.es">
-    <title lang="es">PROGRAMA ‘ESTUDIO ESTADIO LA JORNADA’</title>
-    <desc lang="es">PROGRAMA ‘ESTUDIO ESTADIO LA JORNADA’</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261206081000 +0100" stop="20261206103500 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO ATLETISMO MARATÓN DE VALENCIA DESDE VALENCIA</title>
-    <desc lang="es">DIRECTO ATLETISMO MARATÓN DE VALENCIA DESDE VALENCIA</desc>
-    <category lang="es">Atletismo</category>
-  </programme>
-  <programme start="20261206103500 +0100" stop="20261206105500 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL LALIGA HYPERMOTION J17 FC ANDORRA – REAL OVIEDO RESUMEN</title>
-    <desc lang="es">FÚTBOL LALIGA HYPERMOTION J17 FC ANDORRA – REAL OVIEDO RESUMEN</desc>
-    <category lang="es">Fútbol</category>
-  </programme>
-  <programme start="20261206105500 +0100" stop="20261206132500 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO NATACIÓN CAMPEONATO DEL MUNDO PISCINA CORTA SESIÓN VESPERTINA DESDE PEKÍN (CHINA)</title>
-    <desc lang="es">DIRECTO NATACIÓN CAMPEONATO DEL MUNDO PISCINA CORTA SESIÓN VESPERTINA DESDE PEKÍN (CHINA)</desc>
-    <category lang="es">Natación</category>
-  </programme>
-  <programme start="20261206132500 +0100" stop="20261206150500 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO BALONMANO LIGA ASOBAL 12ª JORNADA TUBOS ARANDA VILLA DE ARANDA – FRIGORÍFICOS DEL MORRAZO DESDE ARANDA DE DUERO (BURGOS)</title>
-    <desc lang="es">DIRECTO BALONMANO LIGA ASOBAL 12ª JORNADA TUBOS ARANDA VILLA DE ARANDA – FRIGORÍFICOS DEL MORRAZO DESDE ARANDA DE DUERO (BURGOS)</desc>
-    <category lang="es">Balonmano</category>
-  </programme>
-  <programme start="20261206150500 +0100" stop="20261206160500 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL LA LIGA EA SPORTS J15 RESÚMENES</title>
-    <desc lang="es">FÚTBOL LA LIGA EA SPORTS J15 RESÚMENES</desc>
-    <category lang="es">Fútbol</category>
-  </programme>
-  <programme start="20261206160500 +0100" stop="20261206161000 +0100" channel="teledepo.es">
-    <title lang="es">INFORMATIVO BLOQUE DEPORTES TD-1</title>
-    <desc lang="es">INFORMATIVO BLOQUE DEPORTES TD-1</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261206161000 +0100" stop="20261206175500 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL CAMPEONATO DEL MUNDO SUB-17 ESPAÑA RESÚMENES</title>
-    <desc lang="es">FÚTBOL CAMPEONATO DEL MUNDO SUB-17 ESPAÑA RESÚMENES</desc>
-    <category lang="es">Fútbol</category>
-  </programme>
-  <programme start="20261206175500 +0100" stop="20261206190000 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO FÚTBOL SORTEO CLASIFICACIÓN EUROCOPA 2028 DESDE BELFAST (IRLANDA DEL NORTE)</title>
-    <desc lang="es">DIRECTO FÚTBOL SORTEO CLASIFICACIÓN EUROCOPA 2028 DESDE BELFAST (IRLANDA DEL NORTE)</desc>
-    <category lang="es">Fútbol</category>
-  </programme>
-  <programme start="20261206190000 +0100" stop="20261206200000 +0100" channel="teledepo.es">
-    <title lang="es">NATACIÓN CAMPEONATO DEL MUNDO PISCINA CORTA SESIÓN VESPERTINA DESDE PEKÍN (CHINA) RESUMEN</title>
-    <desc lang="es">NATACIÓN CAMPEONATO DEL MUNDO PISCINA CORTA SESIÓN VESPERTINA DESDE PEKÍN (CHINA) RESUMEN</desc>
-    <category lang="es">Natación</category>
-  </programme>
-  <programme start="20261206200000 +0100" stop="20261206210000 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL LA LIGA EA SPORTS J15 RESÚMENES</title>
-    <desc lang="es">FÚTBOL LA LIGA EA SPORTS J15 RESÚMENES</desc>
-    <category lang="es">Fútbol</category>
-  </programme>
-  <programme start="20261206210000 +0100" stop="20261206215000 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL LALIGA HYPERMOTION J17 RESÚMENES</title>
-    <desc lang="es">FÚTBOL LALIGA HYPERMOTION J17 RESÚMENES</desc>
-    <category lang="es">Fútbol</category>
-  </programme>
-  <programme start="20261206215000 +0100" stop="20261207003500 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO PROGRAMA ‘ESTUDIO ESTADIO’</title>
-    <desc lang="es">DIRECTO PROGRAMA ‘ESTUDIO ESTADIO’</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261207003500 +0100" stop="20261207012500 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL LALIGA HYPERMOTION J17 RESÚMENES</title>
-    <desc lang="es">FÚTBOL LALIGA HYPERMOTION J17 RESÚMENES</desc>
-    <category lang="es">Fútbol</category>
-  </programme>
-  <programme start="20261207012500 +0100" stop="20261207035000 +0100" channel="teledepo.es">
-    <title lang="es">NATACIÓN CAMPEONATO DEL MUNDO PISCINA CORTA SESIÓN VESPERTINA DESDE PEKÍN (CHINA)</title>
-    <desc lang="es">NATACIÓN CAMPEONATO DEL MUNDO PISCINA CORTA SESIÓN VESPERTINA DESDE PEKÍN (CHINA)</desc>
-    <category lang="es">Natación</category>
-  </programme>
-  <programme start="20261207035000 +0100" stop="20261207060000 +0100" channel="teledepo.es">
-    <title lang="es">ATLETISMO MARATÓN DE VALENCIA DESDE VALENCIA</title>
-    <desc lang="es">ATLETISMO MARATÓN DE VALENCIA DESDE VALENCIA</desc>
-    <category lang="es">Atletismo</category>
-  </programme>
-  <programme start="20261207060000 +0100" stop="20261207072500 +0100" channel="teledepo.es">
-    <title lang="es">HOCKEY PATINES OK LIGA IBERDROLA 7ª JORNADA GENERALI HC PALAU – MARTINELIA MANLLEU DESDE PALAU SOLITÀ I PLEGAMANS (BARCELONA)</title>
-    <desc lang="es">HOCKEY PATINES OK LIGA IBERDROLA 7ª JORNADA GENERALI HC PALAU – MARTINELIA MANLLEU DESDE PALAU SOLITÀ I PLEGAMANS (BARCELONA)</desc>
-    <category lang="es">Hockey patines</category>
-  </programme>
-  <programme start="20261207072500 +0100" stop="20261207091000 +0100" channel="teledepo.es">
-    <title lang="es">VOLEIBOL LIGA IBERDROLA 10ª JORNADA AVARCA DE MENORCA – ARENAL EMEVÉ DESDE MENORCA</title>
-    <desc lang="es">VOLEIBOL LIGA IBERDROLA 10ª JORNADA AVARCA DE MENORCA – ARENAL EMEVÉ DESDE MENORCA</desc>
-    <category lang="es">Voleibol</category>
-  </programme>
-  <programme start="20261207091000 +0100" stop="20261207091500 +0100" channel="teledepo.es">
-    <title lang="es">INFORMATIVO BLOQUE DEPORTES TD-MATINAL</title>
-    <desc lang="es">INFORMATIVO BLOQUE DEPORTES TD-MATINAL</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261207091500 +0100" stop="20261207105000 +0100" channel="teledepo.es">
-    <title lang="es">PROGRAMA ‘ESTUDIO ESTADIO’</title>
-    <desc lang="es">PROGRAMA ‘ESTUDIO ESTADIO’</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261207105000 +0100" stop="20261207113500 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL LA LIGA HYPERMOTION J17 RESÚMENES</title>
-    <desc lang="es">FÚTBOL LA LIGA HYPERMOTION J17 RESÚMENES</desc>
-    <category lang="es">Fútbol</category>
-  </programme>
-  <programme start="20261207113500 +0100" stop="20261207120500 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL CAMPEONATO DEL MUNDO SUB-17 MARRUECOS – ESPAÑA RESUMEN</title>
-    <desc lang="es">FÚTBOL CAMPEONATO DEL MUNDO SUB-17 MARRUECOS – ESPAÑA RESUMEN</desc>
-    <category lang="es">Fútbol</category>
-  </programme>
-  <programme start="20261207120500 +0100" stop="20261207125000 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL CAMPEONATO DEL MUNDO SUB-17 ESPAÑA – UZBEKISTÁN RESUMEN</title>
-    <desc lang="es">FÚTBOL CAMPEONATO DEL MUNDO SUB-17 ESPAÑA – UZBEKISTÁN RESUMEN</desc>
-    <category lang="es">Fútbol</category>
-  </programme>
-  <programme start="20261207125000 +0100" stop="20261207132000 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL CAMPEONATO DEL MUNDO SUB-17 ESPAÑA – IRLANDA RESUMEN</title>
-    <desc lang="es">FÚTBOL CAMPEONATO DEL MUNDO SUB-17 ESPAÑA – IRLANDA RESUMEN</desc>
-    <category lang="es">Fútbol</category>
-  </programme>
-  <programme start="20261207132000 +0100" stop="20261207152500 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO FÚTBOL CAMPEONATO DEL MUNDO SUB-17 ¼ DE FINAL ESPAÑA – ARGENTINA DESDE DOHA (CATAR)</title>
-    <desc lang="es">DIRECTO FÚTBOL CAMPEONATO DEL MUNDO SUB-17 ¼ DE FINAL ESPAÑA – ARGENTINA DESDE DOHA (CATAR)</desc>
-    <category lang="es">Fútbol</category>
-  </programme>
-  <programme start="20261207152500 +0100" stop="20261207160500 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL UEFA CHAMPIONS LEAGUE J5 RESÚMENES</title>
-    <desc lang="es">FÚTBOL UEFA CHAMPIONS LEAGUE J5 RESÚMENES</desc>
-    <category lang="es">Fútbol</category>
-  </programme>
-  <programme start="20261207160500 +0100" stop="20261207161000 +0100" channel="teledepo.es">
-    <title lang="es">INFORMATIVO BLOQUE DEPORTES TD-1</title>
-    <desc lang="es">INFORMATIVO BLOQUE DEPORTES TD-1</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261207161000 +0100" stop="20261207161500 +0100" channel="teledepo.es">
-    <title lang="es">BALONMANO SPOT GUERRERAS IA 2026</title>
-    <desc lang="es">BALONMANO SPOT GUERRERAS IA 2026</desc>
-    <category lang="es">Balonmano</category>
-  </programme>
-  <programme start="20261207161500 +0100" stop="20261207162500 +0100" channel="teledepo.es">
-    <title lang="es">BALONMANO CAMPEONATO EUROPEO FEMENINO ESPAÑA – GRECIA</title>
-    <desc lang="es">BALONMANO CAMPEONATO EUROPEO FEMENINO ESPAÑA – GRECIA</desc>
-    <category lang="es">Balonmano</category>
-  </programme>
-  <programme start="20261207162500 +0100" stop="20261207180000 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO BALONMANO CAMPEONATO EUROPEO FEMENINO TURQUIA - ESPAÑA DESDE TURQUÍA</title>
-    <desc lang="es">DIRECTO BALONMANO CAMPEONATO EUROPEO FEMENINO TURQUIA - ESPAÑA DESDE TURQUÍA</desc>
-    <category lang="es">Balonmano</category>
-  </programme>
-  <programme start="20261207180000 +0100" stop="20261207183000 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL LA LIGA EA SPORTS J15 RESÚMENES</title>
-    <desc lang="es">FÚTBOL LA LIGA EA SPORTS J15 RESÚMENES</desc>
-    <category lang="es">Fútbol</category>
-  </programme>
-  <programme start="20261207183000 +0100" stop="20261207203000 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO BALONCESTO LIGA U-22 12ª JORNADA JOVENTUT BADALONA – KIDS&amp;US MANRESA DESDE BADALONA (BARCELONA)</title>
-    <desc lang="es">DIRECTO BALONCESTO LIGA U-22 12ª JORNADA JOVENTUT BADALONA – KIDS&amp;US MANRESA DESDE BADALONA (BARCELONA)</desc>
+  <programme start="20261212070000 +0100" stop="20261212083000 +0100" channel="teledepo.es">
+    <title lang="es">BALONCESTO LIGA U-22 13ª JORNADA BARÇA ATLÈTIC – REAL MADRID DESDE BARCELONA</title>
+    <title lang="ar">كرة السلة – دوري تحت 22 عاماً، الجولة 13: برشلونة أتلتيك – ريال مدريد، من برشلونة</title>
+    <desc lang="es">BALONCESTO LIGA U-22 13ª JORNADA BARÇA ATLÈTIC – REAL MADRID DESDE BARCELONA</desc>
+    <desc lang="ar">كرة السلة – دوري تحت 22 عاماً، الجولة 13: برشلونة أتلتيك – ريال مدريد، من برشلونة</desc>
     <category lang="es">Baloncesto</category>
+    <category lang="ar">كرة السلة</category>
   </programme>
-  <programme start="20261207203000 +0100" stop="20261207213000 +0100" channel="teledepo.es">
-    <title lang="es">PROGRAMA ‘TDPEDALES’</title>
-    <desc lang="es">PROGRAMA ‘TDPEDALES’</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261207213000 +0100" stop="20261207221000 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL LA LIGA HYPERMOTION J17 RESÚMENES</title>
-    <desc lang="es">FÚTBOL LA LIGA HYPERMOTION J17 RESÚMENES</desc>
-    <category lang="es">Fútbol</category>
-  </programme>
-  <programme start="20261207221000 +0100" stop="20261207230000 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL LA LIGA EA SPORTS J15 RESÚMENES</title>
-    <desc lang="es">FÚTBOL LA LIGA EA SPORTS J15 RESÚMENES</desc>
-    <category lang="es">Fútbol</category>
-  </programme>
-  <programme start="20261207230000 +0100" stop="20261208003000 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO PROGRAMA ‘ESTUDIO ESTADIO EL DEBATE’</title>
-    <desc lang="es">DIRECTO PROGRAMA ‘ESTUDIO ESTADIO EL DEBATE’</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261208003000 +0100" stop="20261208023000 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL LA LIGA HYPERMOTION J17 RESÚMENES</title>
-    <desc lang="es">FÚTBOL LA LIGA HYPERMOTION J17 RESÚMENES</desc>
-    <category lang="es">Fútbol</category>
-  </programme>
-  <programme start="20261208023000 +0100" stop="20261208042000 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL LA LIGA EA SPORTS J15 RESÚMENES</title>
-    <desc lang="es">FÚTBOL LA LIGA EA SPORTS J15 RESÚMENES</desc>
-    <category lang="es">Fútbol</category>
-  </programme>
-  <programme start="20261208042000 +0100" stop="20261208053500 +0100" channel="teledepo.es">
-    <title lang="es">BALONMANO CAMPEONATO EUROPEO FEMENINO TURQUÍA – ESPAÑA DESDE TURQUÍA</title>
-    <desc lang="es">BALONMANO CAMPEONATO EUROPEO FEMENINO TURQUÍA – ESPAÑA DESDE TURQUÍA</desc>
+  <programme start="20261212083000 +0100" stop="20261212094000 +0100" channel="teledepo.es">
+    <title lang="es">BALONMANO LIGA ASOBAL 13ª JORNADA RECOLETAS SALUD ATLÉTICO VALLADOLID – ABANCA ADEMAR LEÓN DESDE VALLADOLID</title>
+    <title lang="ar">كرة اليد – دوري أسوبال، الجولة 13: ريكوليتاس سالود أتلتيكو بلد الوليد – أبانكا أديـمار ليون، من بلد الوليد</title>
+    <desc lang="es">BALONMANO LIGA ASOBAL 13ª JORNADA RECOLETAS SALUD ATLÉTICO VALLADOLID – ABANCA ADEMAR LEÓN DESDE VALLADOLID</desc>
+    <desc lang="ar">كرة اليد – دوري أسوبال، الجولة 13: ريكوليتاس سالود أتلتيكو بلد الوليد – أبانكا أديـمار ليون، من بلد الوليد</desc>
     <category lang="es">Balonmano</category>
+    <category lang="ar">كرة اليد</category>
   </programme>
-  <programme start="20261208053500 +0100" stop="20261208060000 +0100" channel="teledepo.es">
-    <title lang="es">NATACIÓN CAMPEONATO DEL MUNDO PISCINA CORTA SESIÓN VESPERTINA DESDE PEKÍN (CHINA) RESUMEN</title>
-    <desc lang="es">NATACIÓN CAMPEONATO DEL MUNDO PISCINA CORTA SESIÓN VESPERTINA DESDE PEKÍN (CHINA) RESUMEN</desc>
-    <category lang="es">Natación</category>
+  <programme start="20261212094000 +0100" stop="20261212105500 +0100" channel="teledepo.es">
+    <title lang="es">BALONMANO CAMPEONATO EUROPEO FEMENINO PAÍSES BAJOS - FRANCIA DESDE KATOWICE (POLONIA)</title>
+    <title lang="ar">كرة اليد – بطولة أوروبا للسيدات: هولندا – فرنسا، من كاتوفيتسه (بولندا)</title>
+    <desc lang="es">BALONMANO CAMPEONATO EUROPEO FEMENINO PAÍSES BAJOS - FRANCIA DESDE KATOWICE (POLONIA)</desc>
+    <desc lang="ar">كرة اليد – بطولة أوروبا للسيدات: هولندا – فرنسا، من كاتوفيتسه (بولندا)</desc>
+    <category lang="es">Balonmano</category>
+    <category lang="ar">كرة اليد</category>
+  </programme>
+  <programme start="20261212105500 +0100" stop="20261212125500 +0100" channel="teledepo.es">
+    <title lang="es">FÚTBOL SALA PRIMERA DIVISIÓN DE FÚTBOL SALA FEMENINO 12ª JORNADA OURENSE ONTIME – FSF CASTRO BLOQUES CANDO DESDE OURENSE (GALICIA)</title>
+    <title lang="ar">كرة الصالات – دوري الدرجة الأولى للسيدات، الجولة 12: أورينسي أونتايم – كاسترو بلوكيس كاندو، من أورينسي (غاليسيا)</title>
+    <desc lang="es">FÚTBOL SALA PRIMERA DIVISIÓN DE FÚTBOL SALA FEMENINO 12ª JORNADA OURENSE ONTIME – FSF CASTRO BLOQUES CANDO DESDE OURENSE (GALICIA)</desc>
+    <desc lang="ar">كرة الصالات – دوري الدرجة الأولى للسيدات، الجولة 12: أورينسي أونتايم – كاسترو بلوكيس كاندو، من أورينسي (غاليسيا)</desc>
+    <category lang="es">Fútbol sala</category>
+    <category lang="ar">كرة الصالات</category>
+  </programme>
+  <programme start="20261212125500 +0100" stop="20261212145000 +0100" channel="teledepo.es">
+    <title lang="es">DIRECTO FÚTBOL SALA PRIMERA DIVISIÓN DE FÚTBOL SALA MASCULINO 12ª JORNADA ILLES BALEARS PALMA FUTSAL – BARÇA DESDE PALMA (MALLORCA)</title>
+    <title lang="ar">مباشر – دوري الدرجة الأولى لكرة الصالات للرجال، الجولة 12: إيلّيس باليارس بالما فوتسال – برشلونة، من بالما (مايوركا)</title>
+    <desc lang="es">DIRECTO FÚTBOL SALA PRIMERA DIVISIÓN DE FÚTBOL SALA MASCULINO 12ª JORNADA ILLES BALEARS PALMA FUTSAL – BARÇA DESDE PALMA (MALLORCA)</desc>
+    <desc lang="ar">مباشر – دوري الدرجة الأولى لكرة الصالات للرجال، الجولة 12: إيلّيس باليارس بالما فوتسال – برشلونة، من بالما (مايوركا)</desc>
+    <category lang="es">Fútbol sala</category>
+    <category lang="ar">كرة الصالات</category>
+  </programme>
+  <programme start="20261212145000 +0100" stop="20261212163500 +0100" channel="teledepo.es">
+    <title lang="es">DIRECTO BALONMANO CAMPEONATO EUROPEO FEMENINO MONTENEGRO - ESPAÑA DESDE CLUJ-NAPOCA (RUMANÍA)</title>
+    <title lang="ar">مباشر – بطولة أوروبا لكرة اليد للسيدات: الجبل الأسود – إسبانيا، من كلوج نابوكا (رومانيا)</title>
+    <desc lang="es">DIRECTO BALONMANO CAMPEONATO EUROPEO FEMENINO MONTENEGRO - ESPAÑA DESDE CLUJ-NAPOCA (RUMANÍA)</desc>
+    <desc lang="ar">مباشر – بطولة أوروبا لكرة اليد للسيدات: الجبل الأسود – إسبانيا، من كلوج نابوكا (رومانيا)</desc>
+    <category lang="es">Balonmano</category>
+    <category lang="ar">كرة اليد</category>
+  </programme>
+  <programme start="20261212163500 +0100" stop="20261212181500 +0100" channel="teledepo.es">
+    <title lang="es">FÚTBOL LIGA F MOEVE 14ª JORNADA MADRID CFF – FC BADALONA WOMEN DESDE FUENLABRADA (MADRID)</title>
+    <title lang="ar">كرة القدم – دوري Liga F Moeve، الجولة 14: مدريد CFF – بادالونا وومن، من فوينلابرادا (مدريد)</title>
+    <desc lang="es">FÚTBOL LIGA F MOEVE 14ª JORNADA MADRID CFF – FC BADALONA WOMEN DESDE FUENLABRADA (MADRID)</desc>
+    <desc lang="ar">كرة القدم – دوري Liga F Moeve، الجولة 14: مدريد CFF – بادالونا وومن، من فوينلابرادا (مدريد)</desc>
+    <category lang="es">Fútbol</category>
+    <category lang="ar">كرة القدم</category>
+  </programme>
+  <programme start="20261212181500 +0100" stop="20261212201000 +0100" channel="teledepo.es">
+    <title lang="es">FÚTBOL CAMPEONATO DEL MUNDO SUB-17 ESPAÑA – UZBEKISTÁN</title>
+    <title lang="ar">كرة القدم – كأس العالم تحت 17 عاماً: إسبانيا – أوزبكستان</title>
+    <desc lang="es">FÚTBOL CAMPEONATO DEL MUNDO SUB-17 ESPAÑA – UZBEKISTÁN; FÚTBOL CAMPEONATO DEL MUNDO SUB-17 ESPAÑA – IRLANDA; FÚTBOL CAMPEONATO DEL MUNDO SUB-17 ESPAÑA – ARGENTINA; FÚTBOL CAMPEONATO DEL MUNDO SUB-17 ESPAÑA – SENEGAL</desc>
+    <desc lang="ar">كرة القدم – كأس العالم تحت 17 عاماً: إسبانيا – أوزبكستان؛ كرة القدم – كأس العالم تحت 17 عاماً: إسبانيا – أيرلندا؛ كرة القدم – كأس العالم تحت 17 عاماً: إسبانيا – الأرجنتين؛ كرة القدم – كأس العالم تحت 17 عاماً: إسبانيا – السنغال</desc>
+    <category lang="es">Fútbol</category>
+    <category lang="ar">كرة القدم</category>
+  </programme>
+  <programme start="20261212201000 +0100" stop="20261212202500 +0100" channel="teledepo.es">
+    <title lang="es">BALONMANO CAMPEONATO EUROPEO FEMENINO MONTENEGRO - ESPAÑA RESUMEN</title>
+    <title lang="ar">كرة اليد – بطولة أوروبا للسيدات: الجبل الأسود – إسبانيا (ملخص)</title>
+    <desc lang="es">BALONMANO CAMPEONATO EUROPEO FEMENINO MONTENEGRO - ESPAÑA RESUMEN</desc>
+    <desc lang="ar">كرة اليد – بطولة أوروبا للسيدات: الجبل الأسود – إسبانيا (ملخص)</desc>
+    <category lang="es">Balonmano</category>
+    <category lang="ar">كرة اليد</category>
+  </programme>
+  <programme start="20261212202500 +0100" stop="20261212223000 +0100" channel="teledepo.es">
+    <title lang="es">DIRECTO FÚTBOL LIGA F MOEVE 14ª JORNADA DEPORTIVO ALAVÉS – REAL MADRID CF DESDE VITORIA-GASTEIZ</title>
+    <title lang="ar">مباشر – دوري Liga F Moeve، الجولة 14: ديبورتيفو ألافيس – ريال مدريد، من فيتوريا-غاستيث</title>
+    <desc lang="es">DIRECTO FÚTBOL LIGA F MOEVE 14ª JORNADA DEPORTIVO ALAVÉS – REAL MADRID CF DESDE VITORIA-GASTEIZ</desc>
+    <desc lang="ar">مباشر – دوري Liga F Moeve، الجولة 14: ديبورتيفو ألافيس – ريال مدريد، من فيتوريا-غاستيث</desc>
+    <category lang="es">Fútbol</category>
+    <category lang="ar">كرة القدم</category>
+  </programme>
+  <programme start="20261212223000 +0100" stop="20261213003500 +0100" channel="teledepo.es">
+    <title lang="es">DIRECTO PROGRAMA ‘ESTUDIO ESTADIO’</title>
+    <title lang="ar">مباشر – برنامج «إستوديو إستاديو»</title>
+    <desc lang="es">DIRECTO PROGRAMA ‘ESTUDIO ESTADIO’</desc>
+    <desc lang="ar">مباشر – برنامج «إستوديو إستاديو»</desc>
+    <category lang="es">Deportes</category>
+    <category lang="ar">رياضة</category>
+  </programme>
+  <programme start="20261213003500 +0100" stop="20261213012500 +0100" channel="teledepo.es">
+    <title lang="es">FÚTBOL LALIGA HYPERMOTION J18 RESÚMENES</title>
+    <title lang="ar">كرة القدم – لا ليغا هايبرموشن، الجولة 18 (ملخصات)</title>
+    <desc lang="es">FÚTBOL LALIGA HYPERMOTION J18 RESÚMENES</desc>
+    <desc lang="ar">كرة القدم – لا ليغا هايبرموشن، الجولة 18 (ملخصات)</desc>
+    <category lang="es">Fútbol</category>
+    <category lang="ar">كرة القدم</category>
+  </programme>
+  <programme start="20261213012500 +0100" stop="20261213021500 +0100" channel="teledepo.es">
+    <title lang="es">FÚTBOL LALIGA EA SPORTS J16 RESÚMENES</title>
+    <title lang="ar">كرة القدم – لا ليغا EA SPORTS، الجولة 16 (ملخصات)</title>
+    <desc lang="es">FÚTBOL LALIGA EA SPORTS J16 RESÚMENES</desc>
+    <desc lang="ar">كرة القدم – لا ليغا EA SPORTS، الجولة 16 (ملخصات)</desc>
+    <category lang="es">Fútbol</category>
+    <category lang="ar">كرة القدم</category>
+  </programme>
+  <programme start="20261213021500 +0100" stop="20261213033000 +0100" channel="teledepo.es">
+    <title lang="es">BALONMANO CAMPEONATO EUROPEO FEMENINO MONTENEGRO - ESPAÑA DESDE CLUJ-NAPOCA (RUMANÍA)</title>
+    <title lang="ar">كرة اليد – بطولة أوروبا للسيدات: الجبل الأسود – إسبانيا، من كلوج نابوكا (رومانيا)</title>
+    <desc lang="es">BALONMANO CAMPEONATO EUROPEO FEMENINO MONTENEGRO - ESPAÑA DESDE CLUJ-NAPOCA (RUMANÍA)</desc>
+    <desc lang="ar">كرة اليد – بطولة أوروبا للسيدات: الجبل الأسود – إسبانيا، من كلوج نابوكا (رومانيا)</desc>
+    <category lang="es">Balonmano</category>
+    <category lang="ar">كرة اليد</category>
+  </programme>
+  <programme start="20261213033000 +0100" stop="20261213045500 +0100" channel="teledepo.es">
+    <title lang="es">FÚTBOL SALA PRIMERA DIVISIÓN DE FÚTBOL SALA MASCULINO 12ª JORNADA ILLES BALEARS PALMA FUTSAL – BARÇA DESDE PALMA (MALLORCA)</title>
+    <title lang="ar">كرة الصالات – دوري الدرجة الأولى للرجال، الجولة 12: إيلّيس باليارس بالما فوتسال – برشلونة، من بالما (مايوركا)</title>
+    <desc lang="es">FÚTBOL SALA PRIMERA DIVISIÓN DE FÚTBOL SALA MASCULINO 12ª JORNADA ILLES BALEARS PALMA FUTSAL – BARÇA DESDE PALMA (MALLORCA)</desc>
+    <desc lang="ar">كرة الصالات – دوري الدرجة الأولى للرجال، الجولة 12: إيلّيس باليارس بالما فوتسال – برشلونة، من بالما (مايوركا)</desc>
+    <category lang="es">Fútbol sala</category>
+    <category lang="ar">كرة الصالات</category>
+  </programme>
+  <programme start="20261213045500 +0100" stop="20261213060000 +0100" channel="teledepo.es">
+    <title lang="es">TENIS CAMPEONATO DE ESPAÑA ABSOLUTO SEMIFINAL FEMENINA Y SEMIFINAL MASCULINA DESDE VILLENA (ALICANTE)</title>
+    <title lang="ar">التنس – بطولة إسبانيا المفتوحة: نصف نهائي السيدات ونصف نهائي الرجال، من فيّينا (أليكانتي)</title>
+    <desc lang="es">TENIS CAMPEONATO DE ESPAÑA ABSOLUTO SEMIFINAL FEMENINA Y SEMIFINAL MASCULINA DESDE VILLENA (ALICANTE)</desc>
+    <desc lang="ar">التنس – بطولة إسبانيا المفتوحة: نصف نهائي السيدات ونصف نهائي الرجال، من فيّينا (أليكانتي)</desc>
+    <category lang="es">Tenis</category>
+    <category lang="ar">التنس</category>
+  </programme>
+  <programme start="20261213070000 +0100" stop="20261213082500 +0100" channel="teledepo.es">
+    <title lang="es">ESQUÍ DE FONDO CAMPEONATO DEL MUNDO DE SKI CLASSICS PRUEBA FEMENINA DESDE BAD GASTEIN (AUSTRIA)</title>
+    <title lang="ar">التزلج الريفي – بطولة العالم لسكي كلاسيكس، منافسات السيدات، من باد غاستاين (النمسا)</title>
+    <desc lang="es">ESQUÍ DE FONDO CAMPEONATO DEL MUNDO DE SKI CLASSICS PRUEBA FEMENINA DESDE BAD GASTEIN (AUSTRIA)</desc>
+    <desc lang="ar">التزلج الريفي – بطولة العالم لسكي كلاسيكس، منافسات السيدات، من باد غاستاين (النمسا)</desc>
+    <category lang="es">Esquí de fondo</category>
+    <category lang="ar">التزلج الريفي</category>
+  </programme>
+  <programme start="20261213082500 +0100" stop="20261213095500 +0100" channel="teledepo.es">
+    <title lang="es">HOCKEY PATINES OK LIGA IBERDROLA 8ª ENIE ENERGA CERDANYOLA CCH – BEMBIBRE HOCKEY CLUB DESDE CERDANYOLA (BARCELONA)</title>
+    <title lang="ar">هوكي الانزلاق – دوري OK إيبيردرولا، الجولة 8: إيني إنيرغا سيردانيولا CCH – بيمبيبر هوكي كلوب، من سيردانيولا (برشلونة)</title>
+    <desc lang="es">HOCKEY PATINES OK LIGA IBERDROLA 8ª ENIE ENERGA CERDANYOLA CCH – BEMBIBRE HOCKEY CLUB DESDE CERDANYOLA (BARCELONA)</desc>
+    <desc lang="ar">هوكي الانزلاق – دوري OK إيبيردرولا، الجولة 8: إيني إنيرغا سيردانيولا CCH – بيمبيبر هوكي كلوب، من سيردانيولا (برشلونة)</desc>
+    <category lang="es">Hockey patines</category>
+    <category lang="ar">هوكي الانزلاق</category>
+  </programme>
+  <programme start="20261213095500 +0100" stop="20261213140000 +0100" channel="teledepo.es">
+    <title lang="es">DIRECTO ATLETISMO CAMPEONATO DE EUROPA 2026 DE CROSS DESDE BELGRADO (SERBIA)</title>
+    <title lang="ar">مباشر – ألعاب القوى: بطولة أوروبا لاختراق الضاحية 2026، من بلغراد (صربيا)</title>
+    <desc lang="es">DIRECTO ATLETISMO CAMPEONATO DE EUROPA 2026 DE CROSS DESDE BELGRADO (SERBIA)</desc>
+    <desc lang="ar">مباشر – ألعاب القوى: بطولة أوروبا لاختراق الضاحية 2026، من بلغراد (صربيا)</desc>
+    <category lang="es">Atletismo</category>
+    <category lang="ar">ألعاب القوى</category>
+  </programme>
+  <programme start="20261213140000 +0100" stop="20261213150000 +0100" channel="teledepo.es">
+    <title lang="es">DIRECTO CICLISMO CICLOCROSS COPA DEL MUNDO PRUEBA ELITE FEMENINA DESDE GLASGOW (ESCOCIA)</title>
+    <title lang="ar">مباشر – الدراجات: كأس العالم للسيكلوكروس، سباق النخبة للسيدات، من غلاسكو (اسكتلندا)</title>
+    <desc lang="es">DIRECTO CICLISMO CICLOCROSS COPA DEL MUNDO PRUEBA ELITE FEMENINA DESDE GLASGOW (ESCOCIA)</desc>
+    <desc lang="ar">مباشر – الدراجات: كأس العالم للسيكلوكروس، سباق النخبة للسيدات، من غلاسكو (اسكتلندا)</desc>
+    <category lang="es">Ciclismo</category>
+    <category lang="ar">الدراجات</category>
+  </programme>
+  <programme start="20261213150000 +0100" stop="20261213162000 +0100" channel="teledepo.es">
+    <title lang="es">DIRECTO CICLISMO CICLOCROSS COPA DEL MUNDO PRUEBA ELITE MASCULINA DESDE GLASGOW (ESCOCIA)</title>
+    <title lang="ar">مباشر – الدراجات: كأس العالم للسيكلوكروس، سباق النخبة للرجال، من غلاسكو (اسكتلندا)</title>
+    <desc lang="es">DIRECTO CICLISMO CICLOCROSS COPA DEL MUNDO PRUEBA ELITE MASCULINA DESDE GLASGOW (ESCOCIA)</desc>
+    <desc lang="ar">مباشر – الدراجات: كأس العالم للسيكلوكروس، سباق النخبة للرجال، من غلاسكو (اسكتلندا)</desc>
+    <category lang="es">Ciclismo</category>
+    <category lang="ar">الدراجات</category>
+  </programme>
+  <programme start="20261213162000 +0100" stop="20261213165000 +0100" channel="teledepo.es">
+    <title lang="es">FÚTBOL CAMPEONATO DEL MUNDO SUB-17 1ª SEMIFINAL ESPAÑA – SENEGAL RESUMEN</title>
+    <title lang="ar">كرة القدم – كأس العالم تحت 17 عاماً، نصف النهائي الأول: إسبانيا – السنغال (ملخص)</title>
+    <desc lang="es">FÚTBOL CAMPEONATO DEL MUNDO SUB-17 1ª SEMIFINAL ESPAÑA – SENEGAL RESUMEN</desc>
+    <desc lang="ar">كرة القدم – كأس العالم تحت 17 عاماً، نصف النهائي الأول: إسبانيا – السنغال (ملخص)</desc>
+    <category lang="es">Fútbol</category>
+    <category lang="ar">كرة القدم</category>
+  </programme>
+  <programme start="20261213165000 +0100" stop="20261213192000 +0100" channel="teledepo.es">
+    <title lang="es">DIRECTO FÚTBOL CAMPEONATO DEL MUNDO SUB-17 FINAL ESPAÑA – ITALIA DESDE DOHA (CATAR)</title>
+    <title lang="ar">مباشر – كأس العالم تحت 17 عاماً: النهائي، إسبانيا – إيطاليا، من الدوحة (قطر)</title>
+    <desc lang="es">DIRECTO FÚTBOL CAMPEONATO DEL MUNDO SUB-17 FINAL ESPAÑA – ITALIA DESDE DOHA (CATAR)</desc>
+    <desc lang="ar">مباشر – كأس العالم تحت 17 عاماً: النهائي، إسبانيا – إيطاليا، من الدوحة (قطر)</desc>
+    <category lang="es">Fútbol</category>
+    <category lang="ar">كرة القدم</category>
+  </programme>
+  <programme start="20261213192000 +0100" stop="20261213195500 +0100" channel="teledepo.es">
+    <title lang="es">ATLETISMO CAMPEONATO DE EUROPA 2026 DE CROSS PRUEBA SENIOR MASCULINO DESDE BELGRADO (SERBIA)</title>
+    <title lang="ar">ألعاب القوى – بطولة أوروبا لاختراق الضاحية 2026، سباق الكبار للرجال، من بلغراد (صربيا)</title>
+    <desc lang="es">ATLETISMO CAMPEONATO DE EUROPA 2026 DE CROSS PRUEBA SENIOR MASCULINO DESDE BELGRADO (SERBIA)</desc>
+    <desc lang="ar">ألعاب القوى – بطولة أوروبا لاختراق الضاحية 2026، سباق الكبار للرجال، من بلغراد (صربيا)</desc>
+    <category lang="es">Atletismo</category>
+    <category lang="ar">ألعاب القوى</category>
+  </programme>
+  <programme start="20261213195500 +0100" stop="20261213220000 +0100" channel="teledepo.es">
+    <title lang="es">DIRECTO BALONCESTO LIGA FEMENINA ENDESA 12ª JORNADA BAXI FERROL – DURÁN MAQUINARIA ENSINO DESDE FERROL (A CORUÑA)</title>
+    <title lang="ar">مباشر – دوري إنديسا لكرة السلة للسيدات، الجولة 12: باكسي فيرول – دوران ماكيناريا إنسينو، من فيرول (لا كورونيا)</title>
+    <desc lang="es">DIRECTO BALONCESTO LIGA FEMENINA ENDESA 12ª JORNADA BAXI FERROL – DURÁN MAQUINARIA ENSINO DESDE FERROL (A CORUÑA)</desc>
+    <desc lang="ar">مباشر – دوري إنديسا لكرة السلة للسيدات، الجولة 12: باكسي فيرول – دوران ماكيناريا إنسينو، من فيرول (لا كورونيا)</desc>
+    <category lang="es">Baloncesto</category>
+    <category lang="ar">كرة السلة</category>
+  </programme>
+  <programme start="20261213220000 +0100" stop="20261214003500 +0100" channel="teledepo.es">
+    <title lang="es">DIRECTO PROGRAMA ‘ESTUDIO ESTADIO’</title>
+    <title lang="ar">مباشر – برنامج «إستوديو إستاديو»</title>
+    <desc lang="es">DIRECTO PROGRAMA ‘ESTUDIO ESTADIO’</desc>
+    <desc lang="ar">مباشر – برنامج «إستوديو إستاديو»</desc>
+    <category lang="es">Deportes</category>
+    <category lang="ar">رياضة</category>
+  </programme>
+  <programme start="20261214003500 +0100" stop="20261214012500 +0100" channel="teledepo.es">
+    <title lang="es">FÚTBOL LALIGA HYPERMOTION J18 RESÚMENES</title>
+    <title lang="ar">كرة القدم – لا ليغا هايبرموشن، الجولة 18 (ملخصات)</title>
+    <desc lang="es">FÚTBOL LALIGA HYPERMOTION J18 RESÚMENES</desc>
+    <desc lang="ar">كرة القدم – لا ليغا هايبرموشن، الجولة 18 (ملخصات)</desc>
+    <category lang="es">Fútbol</category>
+    <category lang="ar">كرة القدم</category>
+  </programme>
+  <programme start="20261214012500 +0100" stop="20261214031000 +0100" channel="teledepo.es">
+    <title lang="es">FÚTBOL CAMPEONATO DEL MUNDO SUB-17 FINAL ESPAÑA – ITALIA DESDE DOHA (CATAR)</title>
+    <title lang="ar">كرة القدم – كأس العالم تحت 17 عاماً، النهائي: إسبانيا – إيطاليا، من الدوحة (قطر)</title>
+    <desc lang="es">FÚTBOL CAMPEONATO DEL MUNDO SUB-17 FINAL ESPAÑA – ITALIA DESDE DOHA (CATAR)</desc>
+    <desc lang="ar">كرة القدم – كأس العالم تحت 17 عاماً، النهائي: إسبانيا – إيطاليا، من الدوحة (قطر)</desc>
+    <category lang="es">Fútbol</category>
+    <category lang="ar">كرة القدم</category>
+  </programme>
+  <programme start="20261214031000 +0100" stop="20261214042500 +0100" channel="teledepo.es">
+    <title lang="es">BALONMANO CAMPEONATO EUROPEO FEMENINO ALEMANIA - FRANCIA DESDE KATOWICE (POLONIA)</title>
+    <title lang="ar">كرة اليد – بطولة أوروبا للسيدات: ألمانيا – فرنسا، من كاتوفيتسه (بولندا)</title>
+    <desc lang="es">BALONMANO CAMPEONATO EUROPEO FEMENINO ALEMANIA - FRANCIA DESDE KATOWICE (POLONIA)</desc>
+    <desc lang="ar">كرة اليد – بطولة أوروبا للسيدات: ألمانيا – فرنسا، من كاتوفيتسه (بولندا)</desc>
+    <category lang="es">Balonmano</category>
+    <category lang="ar">كرة اليد</category>
+  </programme>
+  <programme start="20261214042500 +0100" stop="20261214054500 +0100" channel="teledepo.es">
+    <title lang="es">ATLETISMO CAMPEONATO DE EUROPA 2026 DE CROSS PRUEBA SENIOR FEMENINA Y MASCULINA DESDE BELGRADO (SERBIA)</title>
+    <title lang="ar">ألعاب القوى – بطولة أوروبا لاختراق الضاحية 2026، سباقا الكبار للسيدات والرجال، من بلغراد (صربيا)</title>
+    <desc lang="es">ATLETISMO CAMPEONATO DE EUROPA 2026 DE CROSS PRUEBA SENIOR FEMENINA Y MASCULINA DESDE BELGRADO (SERBIA)</desc>
+    <desc lang="ar">ألعاب القوى – بطولة أوروبا لاختراق الضاحية 2026، سباقا الكبار للسيدات والرجال، من بلغراد (صربيا)</desc>
+    <category lang="es">Atletismo</category>
+    <category lang="ar">ألعاب القوى</category>
+  </programme>
+  <programme start="20261214054500 +0100" stop="20261214060000 +0100" channel="teledepo.es">
+    <title lang="es">TENIS CAMPEONATO DE ESPAÑA FINAL FEMENINA DESDE VILLENA (ALICANTE)</title>
+    <title lang="ar">التنس – بطولة إسبانيا: نهائي السيدات، من فيّينا (أليكانتي)</title>
+    <desc lang="es">TENIS CAMPEONATO DE ESPAÑA FINAL FEMENINA DESDE VILLENA (ALICANTE)</desc>
+    <desc lang="ar">التنس – بطولة إسبانيا: نهائي السيدات، من فيّينا (أليكانتي)</desc>
+    <category lang="es">Tenis</category>
+    <category lang="ar">التنس</category>
+  </programme>
+  <programme start="20261214073000 +0100" stop="20261214090500 +0100" channel="teledepo.es">
+    <title lang="es">BALONCESTO EN SILLA DE RUEDAS SUPERLIGA BSR ESPAÑA 7ª JORNADA EXTREMADURA – JUVENTUT WOMEN DESDE BADAJOZ</title>
+    <title lang="ar">كرة السلة على الكراسي المتحركة – الدوري الإسباني الممتاز، الجولة 7: إكستريمادورا – جوفنتوت وومن، من بطليوس</title>
+    <desc lang="es">BALONCESTO EN SILLA DE RUEDAS SUPERLIGA BSR ESPAÑA 7ª JORNADA EXTREMADURA – JUVENTUT WOMEN DESDE BADAJOZ</desc>
+    <desc lang="ar">كرة السلة على الكراسي المتحركة – الدوري الإسباني الممتاز، الجولة 7: إكستريمادورا – جوفنتوت وومن، من بطليوس</desc>
+    <category lang="es">Baloncesto</category>
+    <category lang="ar">كرة السلة</category>
+  </programme>
+  <programme start="20261214090500 +0100" stop="20261214091000 +0100" channel="teledepo.es">
+    <title lang="es">INFORMATIVO BLOQUE DEPORTES TD-MATINAL</title>
+    <title lang="ar">نشرة إخبارية – فقرة الرياضة الصباحية TD</title>
+    <desc lang="es">INFORMATIVO BLOQUE DEPORTES TD-MATINAL</desc>
+    <desc lang="ar">نشرة إخبارية – فقرة الرياضة الصباحية TD</desc>
+    <category lang="es">Deportes</category>
+    <category lang="ar">رياضة</category>
+  </programme>
+  <programme start="20261214091000 +0100" stop="20261214113000 +0100" channel="teledepo.es">
+    <title lang="es">TENIS CAMPEONATO DE ESPAÑA FINAL MASCULINA DESDE VILLENA (ALICANTE)</title>
+    <title lang="ar">التنس – بطولة إسبانيا: نهائي الرجال، من فيّينا (أليكانتي)</title>
+    <desc lang="es">TENIS CAMPEONATO DE ESPAÑA FINAL MASCULINA DESDE VILLENA (ALICANTE)</desc>
+    <desc lang="ar">التنس – بطولة إسبانيا: نهائي الرجال، من فيّينا (أليكانتي)</desc>
+    <category lang="es">Tenis</category>
+    <category lang="ar">التنس</category>
+  </programme>
+  <programme start="20261214113000 +0100" stop="20261214125000 +0100" channel="teledepo.es">
+    <title lang="es">BALONMANO CAMPEONATO EUROPEO FEMENINO ALEMANIA - FRANCIA DESDE KATOWICE (POLONIA)</title>
+    <title lang="ar">كرة اليد – بطولة أوروبا للسيدات: ألمانيا – فرنسا، من كاتوفيتسه (بولندا)</title>
+    <desc lang="es">BALONMANO CAMPEONATO EUROPEO FEMENINO ALEMANIA - FRANCIA DESDE KATOWICE (POLONIA)</desc>
+    <desc lang="ar">كرة اليد – بطولة أوروبا للسيدات: ألمانيا – فرنسا، من كاتوفيتسه (بولندا)</desc>
+    <category lang="es">Balonmano</category>
+    <category lang="ar">كرة اليد</category>
+  </programme>
+  <programme start="20261214125000 +0100" stop="20261214142000 +0100" channel="teledepo.es">
+    <title lang="es">PROGRAMA ‘ESTUDIO ESTADIO’</title>
+    <title lang="ar">برنامج «إستوديو إستاديو»</title>
+    <desc lang="es">PROGRAMA ‘ESTUDIO ESTADIO’</desc>
+    <desc lang="ar">برنامج «إستوديو إستاديو»</desc>
+    <category lang="es">Deportes</category>
+    <category lang="ar">رياضة</category>
+  </programme>
+  <programme start="20261214142000 +0100" stop="20261214150000 +0100" channel="teledepo.es">
+    <title lang="es">DIRECTO PROGRAMA ‘ESTADIO 2’</title>
+    <title lang="ar">مباشر – برنامج «إستاديو 2»</title>
+    <desc lang="es">DIRECTO PROGRAMA ‘ESTADIO 2’</desc>
+    <desc lang="ar">مباشر – برنامج «إستاديو 2»</desc>
+    <category lang="es">Deportes</category>
+    <category lang="ar">رياضة</category>
+  </programme>
+  <programme start="20261214150000 +0100" stop="20261214153500 +0100" channel="teledepo.es">
+    <title lang="es">FÚTBOL CAMPEONATO DEL MUNDO SUB-17 FINAL ESPAÑA – ITALIA RESUMEN</title>
+    <title lang="ar">كرة القدم – كأس العالم تحت 17 عاماً، النهائي: إسبانيا – إيطاليا (ملخص)</title>
+    <desc lang="es">FÚTBOL CAMPEONATO DEL MUNDO SUB-17 FINAL ESPAÑA – ITALIA RESUMEN</desc>
+    <desc lang="ar">كرة القدم – كأس العالم تحت 17 عاماً، النهائي: إسبانيا – إيطاليا (ملخص)</desc>
+    <category lang="es">Fútbol</category>
+    <category lang="ar">كرة القدم</category>
+  </programme>
+  <programme start="20261214153500 +0100" stop="20261214172500 +0100" channel="teledepo.es">
+    <title lang="es">FÚTBOL LALIGA EA SPORTS J16 RESÚMENES</title>
+    <title lang="ar">كرة القدم – لا ليغا EA SPORTS، الجولة 16 (ملخصات)</title>
+    <desc lang="es">FÚTBOL LALIGA EA SPORTS J16 RESÚMENES</desc>
+    <desc lang="ar">كرة القدم – لا ليغا EA SPORTS، الجولة 16 (ملخصات)</desc>
+    <category lang="es">Fútbol</category>
+    <category lang="ar">كرة القدم</category>
+  </programme>
+  <programme start="20261214172500 +0100" stop="20261214190500 +0100" channel="teledepo.es">
+    <title lang="es">DIRECTO BALONMANO CAMPEONATO EUROPEO FEMENINO NORUEGA - ESPAÑA DESDE CLUJ-NAPOCA (RUMANÍA)</title>
+    <title lang="ar">مباشر – بطولة أوروبا لكرة اليد للسيدات: النرويج – إسبانيا، من كلوج نابوكا (رومانيا)</title>
+    <desc lang="es">DIRECTO BALONMANO CAMPEONATO EUROPEO FEMENINO NORUEGA - ESPAÑA DESDE CLUJ-NAPOCA (RUMANÍA)</desc>
+    <desc lang="ar">مباشر – بطولة أوروبا لكرة اليد للسيدات: النرويج – إسبانيا، من كلوج نابوكا (رومانيا)</desc>
+    <category lang="es">Balonmano</category>
+    <category lang="ar">كرة اليد</category>
+  </programme>
+  <programme start="20261214190500 +0100" stop="20261214192500 +0100" channel="teledepo.es">
+    <title lang="es">FÚTBOL LALIGA HYPERMOTION J18 RESÚMENES</title>
+    <title lang="ar">كرة القدم – لا ليغا هايبرموشن، الجولة 18 (ملخصات)</title>
+    <desc lang="es">FÚTBOL LALIGA HYPERMOTION J18 RESÚMENES</desc>
+    <desc lang="ar">كرة القدم – لا ليغا هايبرموشن، الجولة 18 (ملخصات)</desc>
+    <category lang="es">Fútbol</category>
+    <category lang="ar">كرة القدم</category>
+  </programme>
+  <programme start="20261214192500 +0100" stop="20261214211500 +0100" channel="teledepo.es">
+    <title lang="es">DIRECTO HOCKEY HIERBA PRO LEAGUE MASCULINA ESPAÑA – ALEMANIA DESDE VALENCIA</title>
+    <title lang="ar">مباشر – دوري المحترفين لهوكي العشب للرجال: إسبانيا – ألمانيا، من فالنسيا</title>
+    <desc lang="es">DIRECTO HOCKEY HIERBA PRO LEAGUE MASCULINA ESPAÑA – ALEMANIA DESDE VALENCIA</desc>
+    <desc lang="ar">مباشر – دوري المحترفين لهوكي العشب للرجال: إسبانيا – ألمانيا، من فالنسيا</desc>
+    <category lang="es">Hockey hierba</category>
+    <category lang="ar">هوكي العشب</category>
+  </programme>
+  <programme start="20261214211500 +0100" stop="20261214230000 +0100" channel="teledepo.es">
+    <title lang="es">FÚTBOL CAMPEONATO DEL MUNDO SUB-17 FINAL ESPAÑA – ITALIA DESDE DOHA (CATAR)</title>
+    <title lang="ar">كرة القدم – كأس العالم تحت 17 عاماً، النهائي: إسبانيا – إيطاليا، من الدوحة (قطر)</title>
+    <desc lang="es">FÚTBOL CAMPEONATO DEL MUNDO SUB-17 FINAL ESPAÑA – ITALIA DESDE DOHA (CATAR)</desc>
+    <desc lang="ar">كرة القدم – كأس العالم تحت 17 عاماً، النهائي: إسبانيا – إيطاليا، من الدوحة (قطر)</desc>
+    <category lang="es">Fútbol</category>
+    <category lang="ar">كرة القدم</category>
+  </programme>
+  <programme start="20261214230000 +0100" stop="20261215003000 +0100" channel="teledepo.es">
+    <title lang="es">DIRECTO PROGRAMA ‘ESTUDIO ESTADIO EL DEBATE’</title>
+    <title lang="ar">مباشر – برنامج «إستوديو إستاديو: النقاش»</title>
+    <desc lang="es">DIRECTO PROGRAMA ‘ESTUDIO ESTADIO EL DEBATE’</desc>
+    <desc lang="ar">مباشر – برنامج «إستوديو إستاديو: النقاش»</desc>
+    <category lang="es">Deportes</category>
+    <category lang="ar">رياضة</category>
+  </programme>
+  <programme start="20261215003000 +0100" stop="20261215015500 +0100" channel="teledepo.es">
+    <title lang="es">FÚTBOL LALIGA HYPERMOTION J18 RESÚMENES</title>
+    <title lang="ar">كرة القدم – لا ليغا هايبرموشن، الجولة 18 (ملخصات)</title>
+    <desc lang="es">FÚTBOL LALIGA HYPERMOTION J18 RESÚMENES</desc>
+    <desc lang="ar">كرة القدم – لا ليغا هايبرموشن، الجولة 18 (ملخصات)</desc>
+    <category lang="es">Fútbol</category>
+    <category lang="ar">كرة القدم</category>
+  </programme>
+  <programme start="20261215015500 +0100" stop="20261215025500 +0100" channel="teledepo.es">
+    <title lang="es">FÚTBOL LALIGA EA SPORTS J16 RESÚMENES</title>
+    <title lang="ar">كرة القدم – لا ليغا EA SPORTS، الجولة 16 (ملخصات)</title>
+    <desc lang="es">FÚTBOL LALIGA EA SPORTS J16 RESÚMENES</desc>
+    <desc lang="ar">كرة القدم – لا ليغا EA SPORTS، الجولة 16 (ملخصات)</desc>
+    <category lang="es">Fútbol</category>
+    <category lang="ar">كرة القدم</category>
+  </programme>
+  <programme start="20261215025500 +0100" stop="20261215050000 +0100" channel="teledepo.es">
+    <title lang="es">HOCKEY HIERBA PRO LEAGUE FEMENINA ESPAÑA – ALEMANIA DESDE VALENCIA</title>
+    <title lang="ar">هوكي العشب – دوري المحترفين للسيدات: إسبانيا – ألمانيا، من فالنسيا</title>
+    <desc lang="es">HOCKEY HIERBA PRO LEAGUE FEMENINA ESPAÑA – ALEMANIA DESDE VALENCIA</desc>
+    <desc lang="ar">هوكي العشب – دوري المحترفين للسيدات: إسبانيا – ألمانيا، من فالنسيا</desc>
+    <category lang="es">Hockey hierba</category>
+    <category lang="ar">هوكي العشب</category>
+  </programme>
+  <programme start="20261215050000 +0100" stop="20261215060000 +0100" channel="teledepo.es">
+    <title lang="es">FÚTBOL LIGA F MOEVE 14ª JORNADA RCD ESPANYOL – SEVILLA FC DESDE SANT JOAN DESPÍ (BARCELONA)</title>
+    <title lang="ar">كرة القدم – دوري Liga F Moeve، الجولة 14: إسبانيول – إشبيلية، من سانت خوان ديسبي (برشلونة)</title>
+    <desc lang="es">FÚTBOL LIGA F MOEVE 14ª JORNADA RCD ESPANYOL – SEVILLA FC DESDE SANT JOAN DESPÍ (BARCELONA)</desc>
+    <desc lang="ar">كرة القدم – دوري Liga F Moeve، الجولة 14: إسبانيول – إشبيلية، من سانت خوان ديسبي (برشلونة)</desc>
+    <category lang="es">Fútbol</category>
+    <category lang="ar">كرة القدم</category>
   </programme>
 </tv>
