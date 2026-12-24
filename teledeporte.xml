@@ -1,431 +1,207 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="teledeporte-pdf">
-  <channel id="teledepo.es">
+<?xml version="1.0" encoding="utf-8"?>
+<tv generator-info-name="teledepo-epg">
+  <channel id="teledepo">
     <display-name lang="es">Teledeporte</display-name>
   </channel>
-  <programme start="20261218061000 +0100" stop="20261218075000 +0100" channel="teledepo.es">
-    <title lang="es">BALONCESTO CHAMPIONES LEAGUE 9ª JORNADA TELEKOM BASKETS BONN – ASISA JOVENTUT DESDE ALEMANIA</title>
-    <desc lang="es">BALONCESTO CHAMPIONES LEAGUE 9ª JORNADA TELEKOM BASKETS BONN – ASISA JOVENTUT DESDE ALEMANIA</desc>
-    <category lang="es">Baloncesto</category>
+  <programme start="20261224063500 +0100" stop="20261224070500 +0100" channel="teledepo">
+    <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/16 DE FINAL FRANCIA – SUECIA RESUMEN</title>
   </programme>
-  <programme start="20261218075000 +0100" stop="20261218091000 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL SALA ENCUENTRO SELECCIÓN FEMENINA ESPAÑA – PORTUGAL DESDE CÁCERES</title>
-    <desc lang="es">FÚTBOL SALA ENCUENTRO SELECCIÓN FEMENINA ESPAÑA – PORTUGAL DESDE CÁCERES</desc>
-    <category lang="es">Fútbol sala</category>
+  <programme start="20261224070500 +0100" stop="20261224073500 +0100" channel="teledepo">
+    <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/16 DE FINAL COSTA DE MARFIL - NORUEGA RESUMEN</title>
   </programme>
-  <programme start="20261218091000 +0100" stop="20261218091500 +0100" channel="teledepo.es">
+  <programme start="20261224073500 +0100" stop="20261224080500 +0100" channel="teledepo">
+    <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/16 DE FINAL INGLATERRA – RD DEL CONGO RESUMEN</title>
+  </programme>
+  <programme start="20261224080500 +0100" stop="20261224083500 +0100" channel="teledepo">
+    <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/16 DE FINAL BÉLGICA – SENEGAL RESUMEN</title>
+  </programme>
+  <programme start="20261224083500 +0100" stop="20261224090500 +0100" channel="teledepo">
+    <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/16 DE FINAL ESTADOS UNIDOS – BOSNIA Y HERZEGOVINA RESUMEN</title>
+  </programme>
+  <programme start="20261224090500 +0100" stop="20261224091000 +0100" channel="teledepo">
     <title lang="es">INFORMATIVO BLOQUE DEPORTES TD-MATINAL</title>
-    <desc lang="es">INFORMATIVO BLOQUE DEPORTES TD-MATINAL</desc>
-    <category lang="es">Deportes</category>
   </programme>
-  <programme start="20261218091500 +0100" stop="20261218093000 +0100" channel="teledepo.es">
-    <title lang="es">ATLETISMO CROSS ANIVERSARIO PATRIMONIO MUNDIAL ALCALÁ DE HENARES</title>
-    <desc lang="es">ATLETISMO CROSS ANIVERSARIO PATRIMONIO MUNDIAL ALCALÁ DE HENARES</desc>
-    <category lang="es">Atletismo</category>
+  <programme start="20261224091000 +0100" stop="20261224094000 +0100" channel="teledepo">
+    <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/16 DE FINAL ESPAÑA – AUSTRIA RESUMEN</title>
   </programme>
-  <programme start="20261218093000 +0100" stop="20261218093500 +0100" channel="teledepo.es">
-    <title lang="es">DEPORTE PARALÍMPICO PROGRAMA ‘PARALÍMPICOS’</title>
-    <desc lang="es">DEPORTE PARALÍMPICO PROGRAMA ‘PARALÍMPICOS’</desc>
-    <category lang="es">Deporte paralímpico</category>
+  <programme start="20261224094000 +0100" stop="20261224101000 +0100" channel="teledepo">
+    <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/16 DE FINAL PORTUGAL – CROACIA</title>
   </programme>
-  <programme start="20261218093500 +0100" stop="20261218100000 +0100" channel="teledepo.es">
-    <title lang="es">SURF PROGRAMA ‘SURFING.ES’</title>
-    <desc lang="es">SURF PROGRAMA ‘SURFING.ES’</desc>
-    <category lang="es">Surf</category>
+  <programme start="20261224101000 +0100" stop="20261224104000 +0100" channel="teledepo">
+    <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/16 DE FINAL SUIZA – ARGELIA RESUMEN</title>
   </programme>
-  <programme start="20261218100000 +0100" stop="20261218113000 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO TENIS EN SILLA DE RUEDAS CAMPEONATO DE ESPAÑA DE TENIS EN SILLA GENERALI 2026 1ª SEMIFINAL DESDE SEVILLA</title>
-    <desc lang="es">DIRECTO TENIS EN SILLA DE RUEDAS CAMPEONATO DE ESPAÑA DE TENIS EN SILLA GENERALI 2026 1ª SEMIFINAL DESDE SEVILLA</desc>
-    <category lang="es">Tenis</category>
+  <programme start="20261224104000 +0100" stop="20261224111000 +0100" channel="teledepo">
+    <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/16 DE FINAL ARGENTINA – CABO VERDE RESUMEN</title>
   </programme>
-  <programme start="20261218113000 +0100" stop="20261218130000 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO TENIS EN SILLA DE RUEDAS CAMPEONATO DE ESPAÑA DE TENIS EN SILLA GENERALI 2026 2ª SEMIFINAL DESDE SEVILLA</title>
-    <desc lang="es">DIRECTO TENIS EN SILLA DE RUEDAS CAMPEONATO DE ESPAÑA DE TENIS EN SILLA GENERALI 2026 2ª SEMIFINAL DESDE SEVILLA</desc>
-    <category lang="es">Tenis</category>
+  <programme start="20261224111000 +0100" stop="20261224114000 +0100" channel="teledepo">
+    <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/16 DE FINAL COLOMBIA – GHANA RESUMEN</title>
   </programme>
-  <programme start="20261218130000 +0100" stop="20261218133000 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO FÚTBOL SORTEO COPA DEL REY OCTAVOS DE FINAL DESDE LA CIUDAD DEL FÚTBOL DE LAS ROZAS (MADRID)</title>
-    <desc lang="es">DIRECTO FÚTBOL SORTEO COPA DEL REY OCTAVOS DE FINAL DESDE LA CIUDAD DEL FÚTBOL DE LAS ROZAS (MADRID)</desc>
-    <category lang="es">Fútbol</category>
+  <programme start="20261224114000 +0100" stop="20261224121000 +0100" channel="teledepo">
+    <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/16 DE FINAL AUSTRALIA – EGIPTO RESUMEN</title>
   </programme>
-  <programme start="20261218133000 +0100" stop="20261218142000 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL COPA DEL REY DIECISEISAVOS DE FINAL RESÚMENES JUEVES Y MIÉRCOLES</title>
-    <desc lang="es">FÚTBOL COPA DEL REY DIECISEISAVOS DE FINAL RESÚMENES JUEVES Y MIÉRCOLES</desc>
-    <category lang="es">Fútbol</category>
+  <programme start="20261224121000 +0100" stop="20261224124000 +0100" channel="teledepo">
+    <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/8 DE FINAL PARAGUAY – FRANCIA RESUMEN</title>
   </programme>
-  <programme start="20261218142000 +0100" stop="20261218150000 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO PROGRAMA ‘ESTADIO 2’</title>
-    <desc lang="es">DIRECTO PROGRAMA ‘ESTADIO 2’</desc>
-    <category lang="es">Deportes</category>
+  <programme start="20261224124000 +0100" stop="20261224131000 +0100" channel="teledepo">
+    <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/8 DE FINAL CANADÁ – MARRUECOS RESUMEN</title>
   </programme>
-  <programme start="20261218150000 +0100" stop="20261218155500 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL COPA DEL REY DIECISEISAVOS DE FINAL RESÚMENES PARTIDOS MARTES, MIÉRCOLES Y JUEVES</title>
-    <desc lang="es">FÚTBOL COPA DEL REY DIECISEISAVOS DE FINAL RESÚMENES PARTIDOS MARTES, MIÉRCOLES Y JUEVES</desc>
-    <category lang="es">Fútbol</category>
+  <programme start="20261224131000 +0100" stop="20261224134000 +0100" channel="teledepo">
+    <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/8 DE FINAL BRASIL – NORUEGA RESUMEN</title>
   </programme>
-  <programme start="20261218155500 +0100" stop="20261218174000 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO BALONCESTO LIGA U-22 14ª JORNADA BARÇA ATLÈTIC - CASADEMONT ZARAGOZA DESDE BARCELONA</title>
-    <desc lang="es">DIRECTO BALONCESTO LIGA U-22 14ª JORNADA BARÇA ATLÈTIC - CASADEMONT ZARAGOZA DESDE BARCELONA</desc>
-    <category lang="es">Baloncesto</category>
+  <programme start="20261224134000 +0100" stop="20261224141000 +0100" channel="teledepo">
+    <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/8 DE FINAL MÉXICO – INGLATERRA RESUMEN</title>
   </programme>
-  <programme start="20261218174000 +0100" stop="20261218192000 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO BALONMANO CAMPEONATO EUROPEO FEMENINO 1ª SEMIFINAL HUNGRÍA – ALEMANIA DESDE KATOWICE (POLONIA)</title>
-    <desc lang="es">DIRECTO BALONMANO CAMPEONATO EUROPEO FEMENINO 1ª SEMIFINAL HUNGRÍA – ALEMANIA DESDE KATOWICE (POLONIA)</desc>
-    <category lang="es">Balonmano</category>
+  <programme start="20261224141000 +0100" stop="20261224144000 +0100" channel="teledepo">
+    <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/8 DE FINAL PORTUGAL – ESPAÑA RESUMEN</title>
   </programme>
-  <programme start="20261218192000 +0100" stop="20261218193000 +0100" channel="teledepo.es">
-    <title lang="es">INFORMATIVO BLOQUE DEPORTES 24H TARDE</title>
-    <desc lang="es">INFORMATIVO BLOQUE DEPORTES 24H TARDE</desc>
-    <category lang="es">Deportes</category>
+  <programme start="20261224144000 +0100" stop="20261224151000 +0100" channel="teledepo">
+    <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/8 DE FINAL ESTADOS UNIDOS – BÉLGICA RESUMEN</title>
   </programme>
-  <programme start="20261218193000 +0100" stop="20261218202500 +0100" channel="teledepo.es">
-    <title lang="es">NATACIÓN COPA DE ESPAÑA DE CLUBES DIVISIÓN DE HONOR SESIÓN VESPERTINA DESDE SABADELL (BARCELONA)</title>
-    <desc lang="es">NATACIÓN COPA DE ESPAÑA DE CLUBES DIVISIÓN DE HONOR SESIÓN VESPERTINA DESDE SABADELL (BARCELONA)</desc>
-    <category lang="es">Natación</category>
+  <programme start="20261224151000 +0100" stop="20261224154500 +0100" channel="teledepo">
+    <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/8 DE FINAL ARGENTINA – EGIPTO RESUMEN</title>
   </programme>
-  <programme start="20261218202500 +0100" stop="20261218220500 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO BALONMANO CAMPEONATO EUROPEO FEMENINO 2ª SEMIFINAL NORUEGA – FRANCIA DESDE KATOWICE (POLONIA)</title>
-    <desc lang="es">DIRECTO BALONMANO CAMPEONATO EUROPEO FEMENINO 2ª SEMIFINAL NORUEGA – FRANCIA DESDE KATOWICE (POLONIA)</desc>
-    <category lang="es">Balonmano</category>
+  <programme start="20261224154500 +0100" stop="20261224161500 +0100" channel="teledepo">
+    <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/8 DE FINAL SUIZA – COLOMBIA RESUMEN</title>
   </programme>
-  <programme start="20261218220500 +0100" stop="20261218234000 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL PARTIDO HISTÓRICO FINAL COPA 80-81 FC BARCELONA – SPORTING GIJÓN</title>
-    <desc lang="es">FÚTBOL PARTIDO HISTÓRICO FINAL COPA 80-81 FC BARCELONA – SPORTING GIJÓN</desc>
-    <category lang="es">Fútbol</category>
-  </programme>
-  <programme start="20261218234000 +0100" stop="20261219010000 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL COPA DEL REY DIECISEISAVOS DE FINAL RESÚMENES</title>
-    <desc lang="es">FÚTBOL COPA DEL REY DIECISEISAVOS DE FINAL RESÚMENES</desc>
-    <category lang="es">Fútbol</category>
-  </programme>
-  <programme start="20261219010000 +0100" stop="20261219021500 +0100" channel="teledepo.es">
-    <title lang="es">BALONMANO CAMPEONATO EUROPEO FEMENINO 1ª SEMIFINAL HUNGRÍA – ALEMANIA DESDE KATOWICE (POLONIA)</title>
-    <desc lang="es">BALONMANO CAMPEONATO EUROPEO FEMENINO 1ª SEMIFINAL HUNGRÍA – ALEMANIA DESDE KATOWICE (POLONIA)</desc>
-    <category lang="es">Balonmano</category>
-  </programme>
-  <programme start="20261219021500 +0100" stop="20261219033000 +0100" channel="teledepo.es">
-    <title lang="es">BALONMANO CAMPEONATO EUROPEO FEMENINO 2ª SEMIFINAL NORUEGA – FRANCIA DESDE KATOWICE (POLONIA)</title>
-    <desc lang="es">BALONMANO CAMPEONATO EUROPEO FEMENINO 2ª SEMIFINAL NORUEGA – FRANCIA DESDE KATOWICE (POLONIA)</desc>
-    <category lang="es">Balonmano</category>
-  </programme>
-  <programme start="20261219033000 +0100" stop="20261219042000 +0100" channel="teledepo.es">
-    <title lang="es">BAILE DEPORTIVO ‘FINAL GRAND SLAM – SHANGHAI STANDAR’</title>
-    <desc lang="es">BAILE DEPORTIVO ‘FINAL GRAND SLAM – SHANGHAI STANDAR’</desc>
-    <category lang="es">Baile deportivo</category>
-  </programme>
-  <programme start="20261219042000 +0100" stop="20261219051500 +0100" channel="teledepo.es">
-    <title lang="es">BAILE DEPORTIVO ‘FINAL GRAND SLAM – SHANGHAI LATINO’</title>
-    <desc lang="es">BAILE DEPORTIVO ‘FINAL GRAND SLAM – SHANGHAI LATINO’</desc>
-    <category lang="es">Baile deportivo</category>
-  </programme>
-  <programme start="20261219051500 +0100" stop="20261219060000 +0100" channel="teledepo.es">
-    <title lang="es">BALONCESTO LIGA U-22 14ª JORNADA BARÇA ATLÈTIC - CASADEMONT ZARAGOZA DESDE BARCELONA</title>
-    <desc lang="es">BALONCESTO LIGA U-22 14ª JORNADA BARÇA ATLÈTIC - CASADEMONT ZARAGOZA DESDE BARCELONA</desc>
-    <category lang="es">Baloncesto</category>
-  </programme>
-  <programme start="20261219064000 +0100" stop="20261219081000 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL SALA PRIMERA DIVISIÓN DE FÚTBOL SALA MASCULINO 12ª JORNADA ILLES BALEARS PALMA FUTSAL – BARÇA DESDE PALMA (MALLORCA)</title>
-    <desc lang="es">FÚTBOL SALA PRIMERA DIVISIÓN DE FÚTBOL SALA MASCULINO 12ª JORNADA ILLES BALEARS PALMA FUTSAL – BARÇA DESDE PALMA (MALLORCA)</desc>
-    <category lang="es">Fútbol sala</category>
-  </programme>
-  <programme start="20261219081000 +0100" stop="20261219100000 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL COPA DE LA REINA 3ª ELIMINATORIA SPORTING HUELVA – LEVANTE BADALONA</title>
-    <desc lang="es">FÚTBOL COPA DE LA REINA 3ª ELIMINATORIA SPORTING HUELVA – LEVANTE BADALONA</desc>
-    <category lang="es">Fútbol</category>
-  </programme>
-  <programme start="20261219100000 +0100" stop="20261219115500 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO NATACIÓN COPA DE ESPAÑA DE CLUBES DIVISIÓN DE HONOR SESIÓN MATINAL DESDE SABADELL</title>
-    <desc lang="es">DIRECTO NATACIÓN COPA DE ESPAÑA DE CLUBES DIVISIÓN DE HONOR SESIÓN MATINAL DESDE SABADELL</desc>
-    <category lang="es">Natación</category>
-  </programme>
-  <programme start="20261219115500 +0100" stop="20261219135500 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO FÚTBOL SALA PRIMERA DIVISIÓN MASCULINA 13ª JORNADA JIMBEE CARTAGENA COSTA CÁLIDA – ILLES BALEARS PALMA FUTSAL DESDE CARTAGENA</title>
-    <desc lang="es">DIRECTO FÚTBOL SALA PRIMERA DIVISIÓN MASCULINA 13ª JORNADA JIMBEE CARTAGENA COSTA CÁLIDA – ILLES BALEARS PALMA FUTSAL DESDE CARTAGENA</desc>
-    <category lang="es">Fútbol sala</category>
-  </programme>
-  <programme start="20261219135500 +0100" stop="20261219150000 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO CICLISMO CICLO CROSS COPA DEL MUNDO PRUEBA ELITE FEMENINA DESDE AMBERES (BÉLGICA)</title>
-    <desc lang="es">DIRECTO CICLISMO CICLO CROSS COPA DEL MUNDO PRUEBA ELITE FEMENINA DESDE AMBERES (BÉLGICA)</desc>
-    <category lang="es">Ciclismo</category>
-  </programme>
-  <programme start="20261219150000 +0100" stop="20261219162500 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO CICLISMO CICLO CROSS COPA DEL MUNDO PRUEBA ELITE MASCULINA DESDE AMBERES (BÉLGICA)</title>
-    <desc lang="es">DIRECTO CICLISMO CICLO CROSS COPA DEL MUNDO PRUEBA ELITE MASCULINA DESDE AMBERES (BÉLGICA)</desc>
-    <category lang="es">Ciclismo</category>
-  </programme>
-  <programme start="20261219162500 +0100" stop="20261219163000 +0100" channel="teledepo.es">
+  <programme start="20261224161500 +0100" stop="20261224162000 +0100" channel="teledepo">
     <title lang="es">INFORMATIVO BLOQUE DEPORTES TD-1</title>
-    <desc lang="es">INFORMATIVO BLOQUE DEPORTES TD-1</desc>
-    <category lang="es">Deportes</category>
   </programme>
-  <programme start="20261219163000 +0100" stop="20261219164000 +0100" channel="teledepo.es">
-    <title lang="es">BALONMANO CAMPEONATO EUROPEO FEMENINO NORUEGA - ESPAÑA DESDE CLUJ-NAPOCA (RUMANÍA) RESUMEN</title>
-    <desc lang="es">BALONMANO CAMPEONATO EUROPEO FEMENINO NORUEGA - ESPAÑA DESDE CLUJ-NAPOCA (RUMANÍA) RESUMEN</desc>
-    <category lang="es">Balonmano</category>
+  <programme start="20261224162000 +0100" stop="20261224172000 +0100" channel="teledepo">
+    <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/4 DE FINAL FRANCIA – MARRUECOS RESUMEN</title>
   </programme>
-  <programme start="20261219164000 +0100" stop="20261219182000 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO BALONMANO LIGA ASOBAL 14ª JORNADA CAJASOL ÁNGEL XIMÉNEZ P.GENIL – BM CASERÍO CIUDAD REAL DESDE PUENTE GENIL (CÓRDOBA)</title>
-    <desc lang="es">DIRECTO BALONMANO LIGA ASOBAL 14ª JORNADA CAJASOL ÁNGEL XIMÉNEZ P.GENIL – BM CASERÍO CIUDAD REAL DESDE PUENTE GENIL (CÓRDOBA)</desc>
-    <category lang="es">Balonmano</category>
+  <programme start="20261224172000 +0100" stop="20261224182000 +0100" channel="teledepo">
+    <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/4 DE FINAL ESPAÑA – BÉLGICA RESUMEN</title>
   </programme>
-  <programme start="20261219182000 +0100" stop="20261219185500 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO HOCKEY HIERBA PRO LEAGUE FEMENINA ESPAÑA – ALEMANIA DESDE VALENCIA</title>
-    <desc lang="es">DIRECTO HOCKEY HIERBA PRO LEAGUE FEMENINA ESPAÑA – ALEMANIA DESDE VALENCIA</desc>
-    <category lang="es">Hockey hierba</category>
+  <programme start="20261224182000 +0100" stop="20261224192000 +0100" channel="teledepo">
+    <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1ª SEMIFINAL FRANCIA – ESPAÑA RESUMEN</title>
   </programme>
-  <programme start="20261219185500 +0100" stop="20261219205500 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO FÚTBOL COPA DE LA REINA OCTAVOS DE FINAL CD ARGUAL – REAL MADRID DESDE SANTA CRUZ DE TENERIFE</title>
-    <desc lang="es">DIRECTO FÚTBOL COPA DE LA REINA OCTAVOS DE FINAL CD ARGUAL – REAL MADRID DESDE SANTA CRUZ DE TENERIFE</desc>
-    <category lang="es">Fútbol</category>
+  <programme start="20261224192000 +0100" stop="20261224202000 +0100" channel="teledepo">
+    <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 2ª SEMIFINAL INGLATERRA – ARGENTINA RESUMEN</title>
   </programme>
-  <programme start="20261219205500 +0100" stop="20261219224500 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO BALONCESTO LIGA FEMENINA ENDESA 13ª JORNADA CASADEMONT ZARAGOZA - BAXI FERROL DESDE ZARAGOZA</title>
-    <desc lang="es">DIRECTO BALONCESTO LIGA FEMENINA ENDESA 13ª JORNADA CASADEMONT ZARAGOZA - BAXI FERROL DESDE ZARAGOZA</desc>
-    <category lang="es">Baloncesto</category>
+  <programme start="20261224202000 +0100" stop="20261224212000 +0100" channel="teledepo">
+    <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 POR EL 3º PUESTO FRANCIA – INGLATERRA RESUMEN</title>
   </programme>
-  <programme start="20261219224500 +0100" stop="20261219230000 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO PROGRAMA ‘ESTUDIO ESTADIO CHAMPIONS LA JORNADA’</title>
-    <desc lang="es">DIRECTO PROGRAMA ‘ESTUDIO ESTADIO CHAMPIONS LA JORNADA’</desc>
-    <category lang="es">Deportes</category>
+  <programme start="20261224212000 +0100" stop="20261225000000 +0100" channel="teledepo">
+    <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 FINAL ESPAÑA – ARGENTINA</title>
   </programme>
-  <programme start="20261219230000 +0100" stop="20261220000000 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO PROGRAMA ‘ESTUDIO ESTADIO’</title>
-    <desc lang="es">DIRECTO PROGRAMA ‘ESTUDIO ESTADIO’</desc>
-    <category lang="es">Deportes</category>
+  <programme start="20261225000000 +0100" stop="20261225000500 +0100" channel="teledepo">
+    <title lang="es">INFORMATIVO BLOQUE DEPORTES TD-2</title>
   </programme>
-  <programme start="20261220000000 +0100" stop="20261220012500 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO PROGRAMA ‘ESTUDIO ESTADIO TIEMPO EXTRA’</title>
-    <desc lang="es">DIRECTO PROGRAMA ‘ESTUDIO ESTADIO TIEMPO EXTRA’</desc>
-    <category lang="es">Deportes</category>
+  <programme start="20261225000500 +0100" stop="20261225030000 +0100" channel="teledepo">
+    <title lang="es">JJOO INVIERNO PATINAJE ARTÍSTICO DANZA RÍTMICA</title>
   </programme>
-  <programme start="20261220012500 +0100" stop="20261220030000 +0100" channel="teledepo.es">
-    <title lang="es">HOCKEY HIERBA PRO LEAGUE MASCULINA ESPAÑA – ALEMANIA DESDE VALENCIA</title>
-    <desc lang="es">HOCKEY HIERBA PRO LEAGUE MASCULINA ESPAÑA – ALEMANIA DESDE VALENCIA</desc>
-    <category lang="es">Hockey hierba</category>
+  <programme start="20261225030000 +0100" stop="20261225040000 +0100" channel="teledepo">
+    <title lang="es">JJOO MILNO-CORTINA ESQUÍ DE FONDO SKIATLON FINAL 10 KM CLÁSICOS Y 10 KM LIBRES</title>
   </programme>
-  <programme start="20261220030000 +0100" stop="20261220044000 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL COPA DE LA REINA OCTAVOS DE FINAL CD ARGUAL – REAL MADRID DESDE SANTA CRUZ DE TENERIFE</title>
-    <desc lang="es">FÚTBOL COPA DE LA REINA OCTAVOS DE FINAL CD ARGUAL – REAL MADRID DESDE SANTA CRUZ DE TENERIFE</desc>
-    <category lang="es">Fútbol</category>
+  <programme start="20261225040000 +0100" stop="20261225064500 +0100" channel="teledepo">
+    <title lang="es">JJOO INVIERNO CURLING FINAL FEMENINA SUECIA – SUIZA</title>
   </programme>
-  <programme start="20261220044000 +0100" stop="20261220060000 +0100" channel="teledepo.es">
-    <title lang="es">BALONCESTO LIGA FEMENINA ENDESA 13ª JORNADA CASADEMONT ZARAGOZA - BAXI FERROL DESDE ZARAGOZA</title>
-    <desc lang="es">BALONCESTO LIGA FEMENINA ENDESA 13ª JORNADA CASADEMONT ZARAGOZA - BAXI FERROL DESDE ZARAGOZA</desc>
-    <category lang="es">Baloncesto</category>
+  <programme start="20261225064500 +0100" stop="20261225084500 +0100" channel="teledepo">
+    <title lang="es">JJOO INVIERNO SNOWBOARD HALFPIPE FEMENINA</title>
   </programme>
-  <programme start="20261220061000 +0100" stop="20261220080000 +0100" channel="teledepo.es">
-    <title lang="es">CICLISMO CICLO CROSS COPA DEL MUNDO PRUEBA ELITE FEMENINA Y PRUEBA ELITE MASCULINA DESDE AMBERES (BÉLGICA)</title>
-    <desc lang="es">CICLISMO CICLO CROSS COPA DEL MUNDO PRUEBA ELITE FEMENINA Y PRUEBA ELITE MASCULINA DESDE AMBERES (BÉLGICA)</desc>
-    <category lang="es">Ciclismo</category>
+  <programme start="20261225084500 +0100" stop="20261225093500 +0100" channel="teledepo">
+    <title lang="es">JJOO INVIERNO MILANO-CORTINA PATINAJE VELOCIDAD FINAL 550M</title>
   </programme>
-  <programme start="20261220080000 +0100" stop="20261220094000 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL COPA DE LA REINA OCTAVOS DE FINAL CD ARGUAL – REAL MADRID DESDE SANTA CRUZ DE TENERIFE</title>
-    <desc lang="es">FÚTBOL COPA DE LA REINA OCTAVOS DE FINAL CD ARGUAL – REAL MADRID DESDE SANTA CRUZ DE TENERIFE</desc>
-    <category lang="es">Fútbol</category>
+  <programme start="20261225093500 +0100" stop="20261225105500 +0100" channel="teledepo">
+    <title lang="es">JJOO INVIERNO MILANO-CORTINA DESCENSO ESQUÍ ALPINO FEMENNO</title>
   </programme>
-  <programme start="20261220094000 +0100" stop="20261220105000 +0100" channel="teledepo.es">
-    <title lang="es">BALONMANO LIGA ASOBAL 14ª JORNADA CAJASOL ÁNGEL XIMÉNEZ P.GENIL – BM CASERÍO CIUDAD REAL DESDE PUENTE GENIL (CÓRDOBA)</title>
-    <desc lang="es">BALONMANO LIGA ASOBAL 14ª JORNADA CAJASOL ÁNGEL XIMÉNEZ P.GENIL – BM CASERÍO CIUDAD REAL DESDE PUENTE GENIL (CÓRDOBA)</desc>
-    <category lang="es">Balonmano</category>
+  <programme start="20261225105500 +0100" stop="20261225120000 +0100" channel="teledepo">
+    <title lang="es">JJOO INVIERNO ESQUÍ DE MONTAÑA SPRINT SEMIFINALES Y FINALES FEMENINAS Y MASCULINAS</title>
   </programme>
-  <programme start="20261220105000 +0100" stop="20261220114500 +0100" channel="teledepo.es">
-    <title lang="es">PROGRAMA ‘ESTUDIO ESTADIO’</title>
-    <desc lang="es">PROGRAMA ‘ESTUDIO ESTADIO’</desc>
-    <category lang="es">Deportes</category>
+  <programme start="20261225120000 +0100" stop="20261225131500 +0100" channel="teledepo">
+    <title lang="es">ATLETISMO LO MEJOR DEL EUROPEO DE BIRMINGHAM</title>
   </programme>
-  <programme start="20261220114500 +0100" stop="20261220122500 +0100" channel="teledepo.es">
-    <title lang="es">PROGRAMA ‘ESTUDIO ESTADIO TIEMPO EXTRA’</title>
-    <desc lang="es">PROGRAMA ‘ESTUDIO ESTADIO TIEMPO EXTRA’</desc>
-    <category lang="es">Deportes</category>
+  <programme start="20261225131500 +0100" stop="20261225153000 +0100" channel="teledepo">
+    <title lang="es">GIMNASIA RÍTMICA CAMPEONATO DEL MUNDO ALL ROUND EQUIPOS GRUPO B</title>
   </programme>
-  <programme start="20261220122500 +0100" stop="20261220135500 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO ATLETISMO CROSS INTERNACIONAL DE VENTA DE BAÑOS DESDE VENTA DE BAÑOS (PALENCIA)</title>
-    <desc lang="es">DIRECTO ATLETISMO CROSS INTERNACIONAL DE VENTA DE BAÑOS DESDE VENTA DE BAÑOS (PALENCIA)</desc>
-    <category lang="es">Atletismo</category>
+  <programme start="20261225153000 +0100" stop="20261225155000 +0100" channel="teledepo">
+    <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 GOLES 1/16 DE FINAL</title>
   </programme>
-  <programme start="20261220135500 +0100" stop="20261220145000 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO CICLISMO CICLO CROSS COPA DEL MUNDO PRUEBA ELITE FEMENINA DESDE KOSIJDE (BÉLGICA)</title>
-    <desc lang="es">DIRECTO CICLISMO CICLO CROSS COPA DEL MUNDO PRUEBA ELITE FEMENINA DESDE KOSIJDE (BÉLGICA)</desc>
-    <category lang="es">Ciclismo</category>
+  <programme start="20261225155000 +0100" stop="20261225160000 +0100" channel="teledepo">
+    <title lang="es">INFORME SEMANAL ‘DE LEO A MESSI’</title>
   </programme>
-  <programme start="20261220145000 +0100" stop="20261220151000 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL LALIGA EA SPORTS J17 RESÚMENES</title>
-    <desc lang="es">FÚTBOL LALIGA EA SPORTS J17 RESÚMENES</desc>
-    <category lang="es">Fútbol</category>
+  <programme start="20261225160000 +0100" stop="20261225184000 +0100" channel="teledepo">
+    <title lang="es">PROGRAMA ‘EL DEBATE DE LAS 2 ESTRELLAS’</title>
   </programme>
-  <programme start="20261220151000 +0100" stop="20261220165000 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO BALONMANO CAMPEONATO EUROPEO FEMENINO POR EL 3º PUESTO DESDE KATOWICE (POLONIA)</title>
-    <desc lang="es">DIRECTO BALONMANO CAMPEONATO EUROPEO FEMENINO POR EL 3º PUESTO DESDE KATOWICE (POLONIA)</desc>
-    <category lang="es">Balonmano</category>
+  <programme start="20261225184000 +0100" stop="20261225210000 +0100" channel="teledepo">
+    <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 FINAL ESPAÑA – ARGENTINA</title>
   </programme>
-  <programme start="20261220165000 +0100" stop="20261220175500 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO CICLISMO CICLO CROSS COPA DEL MUNDO PRUEBA ELITE MASCULINA DESDE KOSIJDE (BÉLGICA)</title>
-    <desc lang="es">DIRECTO CICLISMO CICLO CROSS COPA DEL MUNDO PRUEBA ELITE MASCULINA DESDE KOSIJDE (BÉLGICA)</desc>
-    <category lang="es">Ciclismo</category>
+  <programme start="20261225210000 +0100" stop="20261225223000 +0100" channel="teledepo">
+    <title lang="es">PROGRAMA ‘2026, UN AÑO CON ESTRELLA’</title>
   </programme>
-  <programme start="20261220175500 +0100" stop="20261220195500 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO BALONMANO CAMPEONATO EUROPEO FEMENINO FINAL DESDE KATOWICE (POLONIA)</title>
-    <desc lang="es">DIRECTO BALONMANO CAMPEONATO EUROPEO FEMENINO FINAL DESDE KATOWICE (POLONIA)</desc>
-    <category lang="es">Balonmano</category>
+  <programme start="20261225223000 +0100" stop="20261226010500 +0100" channel="teledepo">
+    <title lang="es">PROGRAMA ‘EL DEBATE DE LAS 2 ESTRELLAS’</title>
   </programme>
-  <programme start="20261220195500 +0100" stop="20261220220000 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO FÚTBOL COPA DE LA REINA OCTAVOS DE FINAL LOGROÑO UNITED – FC BARCELONA DESDE LOGROÑO</title>
-    <desc lang="es">DIRECTO FÚTBOL COPA DE LA REINA OCTAVOS DE FINAL LOGROÑO UNITED – FC BARCELONA DESDE LOGROÑO</desc>
-    <category lang="es">Fútbol</category>
+  <programme start="20261226010500 +0100" stop="20261226013500 +0100" channel="teledepo">
+    <title lang="es">FÚTBOL UEFA NATIONS LEAGUE INGLATERRA – ESPAÑA RESUMEN</title>
   </programme>
-  <programme start="20261220220000 +0100" stop="20261220230500 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO PROGRAMA ‘ESTUDIO ESTADIO CHAMPIONS LA JORNADA’</title>
-    <desc lang="es">DIRECTO PROGRAMA ‘ESTUDIO ESTADIO CHAMPIONS LA JORNADA’</desc>
-    <category lang="es">Deportes</category>
+  <programme start="20261226013500 +0100" stop="20261226021000 +0100" channel="teledepo">
+    <title lang="es">FÚTBOL UEFA NATIONS LEAGUE ESPAÑA - INGLATERRA RESUMEN</title>
   </programme>
-  <programme start="20261220230500 +0100" stop="20261221000000 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO PROGRAMA ‘ESTUDIO ESTADIO’</title>
-    <desc lang="es">DIRECTO PROGRAMA ‘ESTUDIO ESTADIO’</desc>
-    <category lang="es">Deportes</category>
+  <programme start="20261226021000 +0100" stop="20261226023000 +0100" channel="teledepo">
+    <title lang="es">JJPP INVIERNO PARAESQUÍ ALPINO SUPERGIGANTE FEMENINO Y MASCULINO</title>
   </programme>
-  <programme start="20261221000000 +0100" stop="20261221012500 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO PROGRAMA ‘ESTUDIO ESTADIO TIEMPO EXTRA’</title>
-    <desc lang="es">DIRECTO PROGRAMA ‘ESTUDIO ESTADIO TIEMPO EXTRA’</desc>
-    <category lang="es">Deportes</category>
+  <programme start="20261226023000 +0100" stop="20261226043000 +0100" channel="teledepo">
+    <title lang="es">JJPP INVIERNO ESQUÍ ALPINO 2ª MANGA FEMENINA Y MASCULINA</title>
   </programme>
-  <programme start="20261221012500 +0100" stop="20261221025000 +0100" channel="teledepo.es">
-    <title lang="es">HOCKEY HIERBA PRO LEAGUE FEMENINA ESPAÑA – PAÍSES BAJOS DESDE VALENCIA</title>
-    <desc lang="es">HOCKEY HIERBA PRO LEAGUE FEMENINA ESPAÑA – PAÍSES BAJOS DESDE VALENCIA</desc>
-    <category lang="es">Hockey hierba</category>
+  <programme start="20261226043000 +0100" stop="20261226054500 +0100" channel="teledepo">
+    <title lang="es">JJPP INVIERNO PARAESQUÍ ALPINO SLALOM FEMENINO</title>
   </programme>
-  <programme start="20261221025000 +0100" stop="20261221041500 +0100" channel="teledepo.es">
-    <title lang="es">HOCKEY HIERBA PRO LEAGUE MASCULINA ESPAÑA – PAÍSES BAJOS DESDE VALENCIA</title>
-    <desc lang="es">HOCKEY HIERBA PRO LEAGUE MASCULINA ESPAÑA – PAÍSES BAJOS DESDE VALENCIA</desc>
-    <category lang="es">Hockey hierba</category>
+  <programme start="20261226054500 +0100" stop="20261226063500 +0100" channel="teledepo">
+    <title lang="es">NATACIÓN MUNDIAL PISCINA CORTA LO MEJOR DE LA 1ª SESIÓN RESUMEN</title>
   </programme>
-  <programme start="20261221041500 +0100" stop="20261221060000 +0100" channel="teledepo.es">
-    <title lang="es">CICLISMO CICLO CROSS COPA DEL MUNDO PRUEBA ELITE FEMENINA Y ELITE MASCULINA DESDE KOSIJDE (BÉLGICA)</title>
-    <desc lang="es">CICLISMO CICLO CROSS COPA DEL MUNDO PRUEBA ELITE FEMENINA Y ELITE MASCULINA DESDE KOSIJDE (BÉLGICA)</desc>
-    <category lang="es">Ciclismo</category>
+  <programme start="20261226063500 +0100" stop="20261226072000 +0100" channel="teledepo">
+    <title lang="es">NATACIÓN MUNDIAL PISCINA CORTA LO MEJOR DE LA 2ª SESIÓN RESUMEN</title>
   </programme>
-  <programme start="20261221060000 +0100" stop="20261221074000 +0100" channel="teledepo.es">
-    <title lang="es">NATACIÓN COPA DE ESPAÑA DE CLUBES DIVISIÓN DE HONOR SESIÓN MATINAL DESDE SABADELL</title>
-    <desc lang="es">NATACIÓN COPA DE ESPAÑA DE CLUBES DIVISIÓN DE HONOR SESIÓN MATINAL DESDE SABADELL</desc>
-    <category lang="es">Natación</category>
+  <programme start="20261226072000 +0100" stop="20261226081000 +0100" channel="teledepo">
+    <title lang="es">NATACIÓN MUNDIAL PISCINA CORTA LO MEJOR DE LA 4ª SESIÓN RESUMEN</title>
   </programme>
-  <programme start="20261221074000 +0100" stop="20261221085500 +0100" channel="teledepo.es">
-    <title lang="es">BALONMANO CAMPEONATO EUROPEO FEMENINO FINAL DESDE KATOWICE (POLONIA)</title>
-    <desc lang="es">BALONMANO CAMPEONATO EUROPEO FEMENINO FINAL DESDE KATOWICE (POLONIA)</desc>
-    <category lang="es">Balonmano</category>
+  <programme start="20261226081000 +0100" stop="20261226090000 +0100" channel="teledepo">
+    <title lang="es">NATACIÓN MUNDIAL PISCINA CORTA LO MEJOR DE LA 6ª SESIÓN RESUMEN</title>
   </programme>
-  <programme start="20261221085500 +0100" stop="20261221090000 +0100" channel="teledepo.es">
-    <title lang="es">INFORMATIVO BLOQUE DEPORTES TD-MATINAL</title>
-    <desc lang="es">INFORMATIVO BLOQUE DEPORTES TD-MATINAL</desc>
-    <category lang="es">Deportes</category>
+  <programme start="20261226090000 +0100" stop="20261226102500 +0100" channel="teledepo">
+    <title lang="es">NATACIÓN ARTÍSTICA CAMPEONATO DE EUROPA FINAL SOLO TÉCNICO FEMENINO</title>
   </programme>
-  <programme start="20261221090000 +0100" stop="20261221093000 +0100" channel="teledepo.es">
-    <title lang="es">ATLETISMO CROSS INTERNACIONAL DE VENTA DE BAÑOS DESDE VENTA DE BAÑOS (PALENCIA)</title>
-    <desc lang="es">ATLETISMO CROSS INTERNACIONAL DE VENTA DE BAÑOS DESDE VENTA DE BAÑOS (PALENCIA)</desc>
-    <category lang="es">Atletismo</category>
+  <programme start="20261226102500 +0100" stop="20261226114000 +0100" channel="teledepo">
+    <title lang="es">NATACIÓN CAMPEONATO DE EUROPA FINAL RUTINA ACROBÁTICA</title>
   </programme>
-  <programme start="20261221093000 +0100" stop="20261221100000 +0100" channel="teledepo.es">
-    <title lang="es">RUGBY DOCUMENTAL ‘UN PROYECTO PARA CAMBIAR EL MUNDO’</title>
-    <desc lang="es">RUGBY DOCUMENTAL ‘UN PROYECTO PARA CAMBIAR EL MUNDO’</desc>
-    <category lang="es">Rugby</category>
+  <programme start="20261226114000 +0100" stop="20261226132500 +0100" channel="teledepo">
+    <title lang="es">ATLETISMO CAMPEONATO DE EUROPA MARCHA MEDIO MARATÓN AL AIE LIBRE SESIÓN MATINAL DESDE BIRMINGHAM</title>
   </programme>
-  <programme start="20261221100000 +0100" stop="20261221111500 +0100" channel="teledepo.es">
-    <title lang="es">DOCUMENTA ‘LA HISTORIA DEL MOUNTAIN BIKE EN ESPAÑA’</title>
-    <desc lang="es">DOCUMENTA ‘LA HISTORIA DEL MOUNTAIN BIKE EN ESPAÑA’</desc>
-    <category lang="es">Deportes</category>
+  <programme start="20261226132500 +0100" stop="20261226145500 +0100" channel="teledepo">
+    <title lang="es">DIRECTO CICLISMO CICLOCROSS COPA DEL MUNDO PRUEBA ELITE FEMENINA DESDE GAVERE (BÉLGICA)</title>
   </programme>
-  <programme start="20261221111500 +0100" stop="20261221125000 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL COPA DE LA REINA OCTAVOS DE FINAL LOGROÑO UNITED – FC BARCELONA DESDE LOGROÑO</title>
-    <desc lang="es">FÚTBOL COPA DE LA REINA OCTAVOS DE FINAL LOGROÑO UNITED – FC BARCELONA DESDE LOGROÑO</desc>
-    <category lang="es">Fútbol</category>
+  <programme start="20261226145500 +0100" stop="20261226163000 +0100" channel="teledepo">
+    <title lang="es">DIRECTO CICLISMO CICLOCROSS COPA DEL MUNDO PRUEBA ELITE MASCULINA DESDE GAVERE (BÉLGICA)</title>
   </programme>
-  <programme start="20261221125000 +0100" stop="20261221135000 +0100" channel="teledepo.es">
-    <title lang="es">PROGRAMA ‘ESTUDIO ESTADIO’</title>
-    <desc lang="es">PROGRAMA ‘ESTUDIO ESTADIO’</desc>
-    <category lang="es">Deportes</category>
+  <programme start="20261226163000 +0100" stop="20261226173000 +0100" channel="teledepo">
+    <title lang="es">CICLISMO TOUR DE FRANCIA 2026 6ª ETAPA PAU-GAVARNIE-GEDRE RESUMEN</title>
   </programme>
-  <programme start="20261221135000 +0100" stop="20261221142000 +0100" channel="teledepo.es">
-    <title lang="es">PROGRAMA ‘ESTUDIO ESTADIO TIEMPO EXTRA’</title>
-    <desc lang="es">PROGRAMA ‘ESTUDIO ESTADIO TIEMPO EXTRA’</desc>
-    <category lang="es">Deportes</category>
+  <programme start="20261226173000 +0100" stop="20261226183000 +0100" channel="teledepo">
+    <title lang="es">CICLISMO TOUR DE FRANCIA 2026 19ª ETAPA RESUMEN</title>
   </programme>
-  <programme start="20261221142000 +0100" stop="20261221150000 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO PROGRAMA ‘ESTADIO 2’</title>
-    <desc lang="es">DIRECTO PROGRAMA ‘ESTADIO 2’</desc>
-    <category lang="es">Deportes</category>
+  <programme start="20261226183000 +0100" stop="20261226185500 +0100" channel="teledepo">
+    <title lang="es">CICLISMO VUELTA A ESPAÑA 2026 9ª TAPA VILAJOYOSA-ALTO DE AITANA RESUMEN</title>
   </programme>
-  <programme start="20261221150000 +0100" stop="20261221160000 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL LALIGA EA SPORTS J17 RESÚMENES</title>
-    <desc lang="es">FÚTBOL LALIGA EA SPORTS J17 RESÚMENES</desc>
-    <category lang="es">Fútbol</category>
+  <programme start="20261226185500 +0100" stop="20261226193000 +0100" channel="teledepo">
+    <title lang="es">CICLISMO VUELTA A ESPAÑA 2026 14ª TAPA JAÉN-SIERRA DE LA PANDERA RESUMEN</title>
   </programme>
-  <programme start="20261221160000 +0100" stop="20261221160500 +0100" channel="teledepo.es">
-    <title lang="es">INFORMATIVO BLOQUE DEPORTES TD-1</title>
-    <desc lang="es">INFORMATIVO BLOQUE DEPORTES TD-1</desc>
-    <category lang="es">Deportes</category>
+  <programme start="20261226193000 +0100" stop="20261226200000 +0100" channel="teledepo">
+    <title lang="es">CICLISMO LA VUELTA A ESPAÑA FEMENINA 7ª ETAPA RESUMEN</title>
   </programme>
-  <programme start="20261221160500 +0100" stop="20261221170500 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL LALIGA HYPERMOTION J19 RESÚMENES</title>
-    <desc lang="es">FÚTBOL LALIGA HYPERMOTION J19 RESÚMENES</desc>
-    <category lang="es">Fútbol</category>
+  <programme start="20261226200000 +0100" stop="20261226230000 +0100" channel="teledepo">
+    <title lang="es">FUTBOL CHAMPIONS LEAGUE RESÚMENES 6 JORNADAS</title>
   </programme>
-  <programme start="20261221170500 +0100" stop="20261221185000 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL PARTIDO HISTÓRICO FINAL COPA 80-81 FC BARCELONA – SPORTING GIJÓN</title>
-    <desc lang="es">FÚTBOL PARTIDO HISTÓRICO FINAL COPA 80-81 FC BARCELONA – SPORTING GIJÓN</desc>
-    <category lang="es">Fútbol</category>
+  <programme start="20261226230000 +0100" stop="20261227000000 +0100" channel="teledepo">
+    <title lang="es">VINTAGE A LO GRANDE ‘HUGO SÁNCHEZ EN CASA’</title>
   </programme>
-  <programme start="20261221185000 +0100" stop="20261221185500 +0100" channel="teledepo.es">
-    <title lang="es">INFORMATIVO BLOQUE DEPORTES 24H TARDE</title>
-    <desc lang="es">INFORMATIVO BLOQUE DEPORTES 24H TARDE</desc>
-    <category lang="es">Deportes</category>
+  <programme start="20261227000000 +0100" stop="20261227040500 +0100" channel="teledepo">
+    <title lang="es">JJOO INVIERNO PATINAJE ARTÍSTICO FINAL INDIVIDUAL FEMENINA</title>
   </programme>
-  <programme start="20261221185500 +0100" stop="20261221195500 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL LALIGA HYPERMOTION J19 RESÚMENES</title>
-    <desc lang="es">FÚTBOL LALIGA HYPERMOTION J19 RESÚMENES</desc>
-    <category lang="es">Fútbol</category>
+  <programme start="20261227040500 +0100" stop="20261227054000 +0100" channel="teledepo">
+    <title lang="es">JJOO INVIERNO ESQUÍ DE FONDO 10KM MASCULINO</title>
   </programme>
-  <programme start="20261221195500 +0100" stop="20261221210000 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL LALIGA EA SPORTS J17 RESÚMENES</title>
-    <desc lang="es">FÚTBOL LALIGA EA SPORTS J17 RESÚMENES</desc>
-    <category lang="es">Fútbol</category>
-  </programme>
-  <programme start="20261221210000 +0100" stop="20261221220000 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO PROGRAMA ‘FÚTBOL DE CALLE’</title>
-    <desc lang="es">DIRECTO PROGRAMA ‘FÚTBOL DE CALLE’</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261221220000 +0100" stop="20261221230000 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL LALIGA HYPERMOTION J18 RESÚMENES</title>
-    <desc lang="es">FÚTBOL LALIGA HYPERMOTION J18 RESÚMENES</desc>
-    <category lang="es">Fútbol</category>
-  </programme>
-  <programme start="20261221230000 +0100" stop="20261222003000 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO PROGRAMA ‘ESTUDIO ESTADIO EL DEBATE’</title>
-    <desc lang="es">DIRECTO PROGRAMA ‘ESTUDIO ESTADIO EL DEBATE’</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261222003000 +0100" stop="20261222004000 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL COPA DE LA REINA OCTAVOS DE FINAL LOGROÑO UNITED – FC BARCELONA DESDE LOGROÑO RESUMEN</title>
-    <desc lang="es">FÚTBOL COPA DE LA REINA OCTAVOS DE FINAL LOGROÑO UNITED – FC BARCELONA DESDE LOGROÑO RESUMEN</desc>
-    <category lang="es">Fútbol</category>
-  </programme>
-  <programme start="20261222004000 +0100" stop="20261222022000 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL COPA DE LA REINA OCTAVOS DE FINAL CD ARGUAL – REAL MADRID DESDE SANTA CRUZ DE TENERIFE</title>
-    <desc lang="es">FÚTBOL COPA DE LA REINA OCTAVOS DE FINAL CD ARGUAL – REAL MADRID DESDE SANTA CRUZ DE TENERIFE</desc>
-    <category lang="es">Fútbol</category>
-  </programme>
-  <programme start="20261222022000 +0100" stop="20261222034500 +0100" channel="teledepo.es">
-    <title lang="es">HOCKEY HIERBA PRO LEAGUE MASCULINA ESPAÑA – PAÍSES BAJOS DESDE VALENCIA</title>
-    <desc lang="es">HOCKEY HIERBA PRO LEAGUE MASCULINA ESPAÑA – PAÍSES BAJOS DESDE VALENCIA</desc>
-    <category lang="es">Hockey hierba</category>
-  </programme>
-  <programme start="20261222034500 +0100" stop="20261222044500 +0100" channel="teledepo.es">
-    <title lang="es">PROGRAMA ‘FÚTBOL DE CALLE’</title>
-    <desc lang="es">PROGRAMA ‘FÚTBOL DE CALLE’</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261222044500 +0100" stop="20261222060000 +0100" channel="teledepo.es">
-    <title lang="es">DOCUMENTA ‘LA HISTORIA DEL MOUNTAIN BIKE EN ESPAÑA’</title>
-    <desc lang="es">DOCUMENTA ‘LA HISTORIA DEL MOUNTAIN BIKE EN ESPAÑA’</desc>
-    <category lang="es">Deportes</category>
+  <programme start="20261227054000 +0100" stop="20261227063500 +0100" channel="teledepo">
+    <title lang="es">JJOO INVIERNO MILANO CORTINA ESQUÍ DE FONDO FINAL RELEVOS MASCULINOS</title>
   </programme>
 </tv>
