@@ -1,207 +1,341 @@
-<?xml version="1.0" encoding="utf-8"?>
-<tv generator-info-name="teledepo-epg">
-  <channel id="teledepo">
+<?xml version="1.0" encoding="UTF-8"?>
+<tv generator-info-name="teledeporte-pdf">
+  <channel id="teledepo.es">
     <display-name lang="es">Teledeporte</display-name>
   </channel>
-  <programme start="20261224063500 +0100" stop="20261224070500 +0100" channel="teledepo">
+  <programme start="20261224063500 +0100" stop="20261224070500 +0100" channel="teledepo.es">
     <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/16 DE FINAL FRANCIA – SUECIA RESUMEN</title>
+    <desc lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/16 DE FINAL FRANCIA – SUECIA RESUMEN</desc>
+    <category lang="es">Fútbol</category>
   </programme>
-  <programme start="20261224070500 +0100" stop="20261224073500 +0100" channel="teledepo">
+  <programme start="20261224070500 +0100" stop="20261224073500 +0100" channel="teledepo.es">
     <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/16 DE FINAL COSTA DE MARFIL - NORUEGA RESUMEN</title>
+    <desc lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/16 DE FINAL COSTA DE MARFIL - NORUEGA RESUMEN</desc>
+    <category lang="es">Fútbol</category>
   </programme>
-  <programme start="20261224073500 +0100" stop="20261224080500 +0100" channel="teledepo">
+  <programme start="20261224073500 +0100" stop="20261224080500 +0100" channel="teledepo.es">
     <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/16 DE FINAL INGLATERRA – RD DEL CONGO RESUMEN</title>
+    <desc lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/16 DE FINAL INGLATERRA – RD DEL CONGO RESUMEN</desc>
+    <category lang="es">Fútbol</category>
   </programme>
-  <programme start="20261224080500 +0100" stop="20261224083500 +0100" channel="teledepo">
+  <programme start="20261224080500 +0100" stop="20261224083500 +0100" channel="teledepo.es">
     <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/16 DE FINAL BÉLGICA – SENEGAL RESUMEN</title>
+    <desc lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/16 DE FINAL BÉLGICA – SENEGAL RESUMEN</desc>
+    <category lang="es">Fútbol</category>
   </programme>
-  <programme start="20261224083500 +0100" stop="20261224090500 +0100" channel="teledepo">
+  <programme start="20261224083500 +0100" stop="20261224090500 +0100" channel="teledepo.es">
     <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/16 DE FINAL ESTADOS UNIDOS – BOSNIA Y HERZEGOVINA RESUMEN</title>
+    <desc lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/16 DE FINAL ESTADOS UNIDOS – BOSNIA Y HERZEGOVINA RESUMEN</desc>
+    <category lang="es">Fútbol</category>
   </programme>
-  <programme start="20261224090500 +0100" stop="20261224091000 +0100" channel="teledepo">
+  <programme start="20261224090500 +0100" stop="20261224091000 +0100" channel="teledepo.es">
     <title lang="es">INFORMATIVO BLOQUE DEPORTES TD-MATINAL</title>
+    <desc lang="es">INFORMATIVO BLOQUE DEPORTES TD-MATINAL</desc>
+    <category lang="es">Deportes</category>
   </programme>
-  <programme start="20261224091000 +0100" stop="20261224094000 +0100" channel="teledepo">
+  <programme start="20261224091000 +0100" stop="20261224094000 +0100" channel="teledepo.es">
     <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/16 DE FINAL ESPAÑA – AUSTRIA RESUMEN</title>
+    <desc lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/16 DE FINAL ESPAÑA – AUSTRIA RESUMEN</desc>
+    <category lang="es">Fútbol</category>
   </programme>
-  <programme start="20261224094000 +0100" stop="20261224101000 +0100" channel="teledepo">
+  <programme start="20261224094000 +0100" stop="20261224101000 +0100" channel="teledepo.es">
     <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/16 DE FINAL PORTUGAL – CROACIA</title>
+    <desc lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/16 DE FINAL PORTUGAL – CROACIA</desc>
+    <category lang="es">Fútbol</category>
   </programme>
-  <programme start="20261224101000 +0100" stop="20261224104000 +0100" channel="teledepo">
+  <programme start="20261224101000 +0100" stop="20261224104000 +0100" channel="teledepo.es">
     <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/16 DE FINAL SUIZA – ARGELIA RESUMEN</title>
+    <desc lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/16 DE FINAL SUIZA – ARGELIA RESUMEN</desc>
+    <category lang="es">Fútbol</category>
   </programme>
-  <programme start="20261224104000 +0100" stop="20261224111000 +0100" channel="teledepo">
+  <programme start="20261224104000 +0100" stop="20261224111000 +0100" channel="teledepo.es">
     <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/16 DE FINAL ARGENTINA – CABO VERDE RESUMEN</title>
+    <desc lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/16 DE FINAL ARGENTINA – CABO VERDE RESUMEN</desc>
+    <category lang="es">Fútbol</category>
   </programme>
-  <programme start="20261224111000 +0100" stop="20261224114000 +0100" channel="teledepo">
+  <programme start="20261224111000 +0100" stop="20261224114000 +0100" channel="teledepo.es">
     <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/16 DE FINAL COLOMBIA – GHANA RESUMEN</title>
+    <desc lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/16 DE FINAL COLOMBIA – GHANA RESUMEN</desc>
+    <category lang="es">Fútbol</category>
   </programme>
-  <programme start="20261224114000 +0100" stop="20261224121000 +0100" channel="teledepo">
+  <programme start="20261224114000 +0100" stop="20261224121000 +0100" channel="teledepo.es">
     <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/16 DE FINAL AUSTRALIA – EGIPTO RESUMEN</title>
+    <desc lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/16 DE FINAL AUSTRALIA – EGIPTO RESUMEN</desc>
+    <category lang="es">Fútbol</category>
   </programme>
-  <programme start="20261224121000 +0100" stop="20261224124000 +0100" channel="teledepo">
+  <programme start="20261224121000 +0100" stop="20261224124000 +0100" channel="teledepo.es">
     <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/8 DE FINAL PARAGUAY – FRANCIA RESUMEN</title>
+    <desc lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/8 DE FINAL PARAGUAY – FRANCIA RESUMEN</desc>
+    <category lang="es">Fútbol</category>
   </programme>
-  <programme start="20261224124000 +0100" stop="20261224131000 +0100" channel="teledepo">
+  <programme start="20261224124000 +0100" stop="20261224131000 +0100" channel="teledepo.es">
     <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/8 DE FINAL CANADÁ – MARRUECOS RESUMEN</title>
+    <desc lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/8 DE FINAL CANADÁ – MARRUECOS RESUMEN</desc>
+    <category lang="es">Fútbol</category>
   </programme>
-  <programme start="20261224131000 +0100" stop="20261224134000 +0100" channel="teledepo">
+  <programme start="20261224131000 +0100" stop="20261224134000 +0100" channel="teledepo.es">
     <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/8 DE FINAL BRASIL – NORUEGA RESUMEN</title>
+    <desc lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/8 DE FINAL BRASIL – NORUEGA RESUMEN</desc>
+    <category lang="es">Fútbol</category>
   </programme>
-  <programme start="20261224134000 +0100" stop="20261224141000 +0100" channel="teledepo">
+  <programme start="20261224134000 +0100" stop="20261224141000 +0100" channel="teledepo.es">
     <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/8 DE FINAL MÉXICO – INGLATERRA RESUMEN</title>
+    <desc lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/8 DE FINAL MÉXICO – INGLATERRA RESUMEN</desc>
+    <category lang="es">Fútbol</category>
   </programme>
-  <programme start="20261224141000 +0100" stop="20261224144000 +0100" channel="teledepo">
+  <programme start="20261224141000 +0100" stop="20261224144000 +0100" channel="teledepo.es">
     <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/8 DE FINAL PORTUGAL – ESPAÑA RESUMEN</title>
+    <desc lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/8 DE FINAL PORTUGAL – ESPAÑA RESUMEN</desc>
+    <category lang="es">Fútbol</category>
   </programme>
-  <programme start="20261224144000 +0100" stop="20261224151000 +0100" channel="teledepo">
+  <programme start="20261224144000 +0100" stop="20261224151000 +0100" channel="teledepo.es">
     <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/8 DE FINAL ESTADOS UNIDOS – BÉLGICA RESUMEN</title>
+    <desc lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/8 DE FINAL ESTADOS UNIDOS – BÉLGICA RESUMEN</desc>
+    <category lang="es">Fútbol</category>
   </programme>
-  <programme start="20261224151000 +0100" stop="20261224154500 +0100" channel="teledepo">
+  <programme start="20261224151000 +0100" stop="20261224154500 +0100" channel="teledepo.es">
     <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/8 DE FINAL ARGENTINA – EGIPTO RESUMEN</title>
+    <desc lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/8 DE FINAL ARGENTINA – EGIPTO RESUMEN</desc>
+    <category lang="es">Fútbol</category>
   </programme>
-  <programme start="20261224154500 +0100" stop="20261224161500 +0100" channel="teledepo">
+  <programme start="20261224154500 +0100" stop="20261224161500 +0100" channel="teledepo.es">
     <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/8 DE FINAL SUIZA – COLOMBIA RESUMEN</title>
+    <desc lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/8 DE FINAL SUIZA – COLOMBIA RESUMEN</desc>
+    <category lang="es">Fútbol</category>
   </programme>
-  <programme start="20261224161500 +0100" stop="20261224162000 +0100" channel="teledepo">
+  <programme start="20261224161500 +0100" stop="20261224162000 +0100" channel="teledepo.es">
     <title lang="es">INFORMATIVO BLOQUE DEPORTES TD-1</title>
+    <desc lang="es">INFORMATIVO BLOQUE DEPORTES TD-1</desc>
+    <category lang="es">Deportes</category>
   </programme>
-  <programme start="20261224162000 +0100" stop="20261224172000 +0100" channel="teledepo">
+  <programme start="20261224162000 +0100" stop="20261224172000 +0100" channel="teledepo.es">
     <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/4 DE FINAL FRANCIA – MARRUECOS RESUMEN</title>
+    <desc lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/4 DE FINAL FRANCIA – MARRUECOS RESUMEN</desc>
+    <category lang="es">Fútbol</category>
   </programme>
-  <programme start="20261224172000 +0100" stop="20261224182000 +0100" channel="teledepo">
+  <programme start="20261224172000 +0100" stop="20261224182000 +0100" channel="teledepo.es">
     <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/4 DE FINAL ESPAÑA – BÉLGICA RESUMEN</title>
+    <desc lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/4 DE FINAL ESPAÑA – BÉLGICA RESUMEN</desc>
+    <category lang="es">Fútbol</category>
   </programme>
-  <programme start="20261224182000 +0100" stop="20261224192000 +0100" channel="teledepo">
+  <programme start="20261224182000 +0100" stop="20261224192000 +0100" channel="teledepo.es">
     <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1ª SEMIFINAL FRANCIA – ESPAÑA RESUMEN</title>
+    <desc lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1ª SEMIFINAL FRANCIA – ESPAÑA RESUMEN</desc>
+    <category lang="es">Fútbol</category>
   </programme>
-  <programme start="20261224192000 +0100" stop="20261224202000 +0100" channel="teledepo">
+  <programme start="20261224192000 +0100" stop="20261224202000 +0100" channel="teledepo.es">
     <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 2ª SEMIFINAL INGLATERRA – ARGENTINA RESUMEN</title>
+    <desc lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 2ª SEMIFINAL INGLATERRA – ARGENTINA RESUMEN</desc>
+    <category lang="es">Fútbol</category>
   </programme>
-  <programme start="20261224202000 +0100" stop="20261224212000 +0100" channel="teledepo">
+  <programme start="20261224202000 +0100" stop="20261224212000 +0100" channel="teledepo.es">
     <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 POR EL 3º PUESTO FRANCIA – INGLATERRA RESUMEN</title>
+    <desc lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 POR EL 3º PUESTO FRANCIA – INGLATERRA RESUMEN</desc>
+    <category lang="es">Fútbol</category>
   </programme>
-  <programme start="20261224212000 +0100" stop="20261225000000 +0100" channel="teledepo">
+  <programme start="20261224212000 +0100" stop="20261225000000 +0100" channel="teledepo.es">
     <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 FINAL ESPAÑA – ARGENTINA</title>
+    <desc lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 FINAL ESPAÑA – ARGENTINA</desc>
+    <category lang="es">Fútbol</category>
   </programme>
-  <programme start="20261225000000 +0100" stop="20261225000500 +0100" channel="teledepo">
+  <programme start="20261225000000 +0100" stop="20261225000500 +0100" channel="teledepo.es">
     <title lang="es">INFORMATIVO BLOQUE DEPORTES TD-2</title>
+    <desc lang="es">INFORMATIVO BLOQUE DEPORTES TD-2</desc>
+    <category lang="es">Deportes</category>
   </programme>
-  <programme start="20261225000500 +0100" stop="20261225030000 +0100" channel="teledepo">
+  <programme start="20261225000500 +0100" stop="20261225030000 +0100" channel="teledepo.es">
     <title lang="es">JJOO INVIERNO PATINAJE ARTÍSTICO DANZA RÍTMICA</title>
+    <desc lang="es">JJOO INVIERNO PATINAJE ARTÍSTICO DANZA RÍTMICA</desc>
+    <category lang="es">Deportes de invierno</category>
   </programme>
-  <programme start="20261225030000 +0100" stop="20261225040000 +0100" channel="teledepo">
-    <title lang="es">JJOO MILNO-CORTINA ESQUÍ DE FONDO SKIATLON FINAL 10 KM CLÁSICOS Y 10 KM LIBRES</title>
+  <programme start="20261225030000 +0100" stop="20261225040000 +0100" channel="teledepo.es">
+    <title lang="es">JJOO MILANO-CORTINA ESQUÍ DE FONDO SKIATLON FINAL 10 KM CLÁSICOS Y 10 KM LIBRES</title>
+    <desc lang="es">JJOO MILANO-CORTINA ESQUÍ DE FONDO SKIATLON FINAL 10 KM CLÁSICOS Y 10 KM LIBRES</desc>
+    <category lang="es">Deportes de invierno</category>
   </programme>
-  <programme start="20261225040000 +0100" stop="20261225064500 +0100" channel="teledepo">
+  <programme start="20261225040000 +0100" stop="20261225060000 +0100" channel="teledepo.es">
     <title lang="es">JJOO INVIERNO CURLING FINAL FEMENINA SUECIA – SUIZA</title>
+    <desc lang="es">JJOO INVIERNO CURLING FINAL FEMENINA SUECIA – SUIZA</desc>
+    <category lang="es">Deportes de invierno</category>
   </programme>
-  <programme start="20261225064500 +0100" stop="20261225084500 +0100" channel="teledepo">
+  <programme start="20261225064500 +0100" stop="20261225084500 +0100" channel="teledepo.es">
     <title lang="es">JJOO INVIERNO SNOWBOARD HALFPIPE FEMENINA</title>
+    <desc lang="es">JJOO INVIERNO SNOWBOARD HALFPIPE FEMENINA</desc>
+    <category lang="es">Deportes de invierno</category>
   </programme>
-  <programme start="20261225084500 +0100" stop="20261225093500 +0100" channel="teledepo">
+  <programme start="20261225084500 +0100" stop="20261225093500 +0100" channel="teledepo.es">
     <title lang="es">JJOO INVIERNO MILANO-CORTINA PATINAJE VELOCIDAD FINAL 550M</title>
+    <desc lang="es">JJOO INVIERNO MILANO-CORTINA PATINAJE VELOCIDAD FINAL 550M</desc>
+    <category lang="es">Deportes de invierno</category>
   </programme>
-  <programme start="20261225093500 +0100" stop="20261225105500 +0100" channel="teledepo">
-    <title lang="es">JJOO INVIERNO MILANO-CORTINA DESCENSO ESQUÍ ALPINO FEMENNO</title>
+  <programme start="20261225093500 +0100" stop="20261225105500 +0100" channel="teledepo.es">
+    <title lang="es">JJOO INVIERNO MILANO-CORTINA DESCENSO ESQUÍ ALPINO FEMENINO</title>
+    <desc lang="es">JJOO INVIERNO MILANO-CORTINA DESCENSO ESQUÍ ALPINO FEMENINO</desc>
+    <category lang="es">Deportes de invierno</category>
   </programme>
-  <programme start="20261225105500 +0100" stop="20261225120000 +0100" channel="teledepo">
+  <programme start="20261225105500 +0100" stop="20261225120000 +0100" channel="teledepo.es">
     <title lang="es">JJOO INVIERNO ESQUÍ DE MONTAÑA SPRINT SEMIFINALES Y FINALES FEMENINAS Y MASCULINAS</title>
+    <desc lang="es">JJOO INVIERNO ESQUÍ DE MONTAÑA SPRINT SEMIFINALES Y FINALES FEMENINAS Y MASCULINAS</desc>
+    <category lang="es">Deportes de invierno</category>
   </programme>
-  <programme start="20261225120000 +0100" stop="20261225131500 +0100" channel="teledepo">
+  <programme start="20261225120000 +0100" stop="20261225131500 +0100" channel="teledepo.es">
     <title lang="es">ATLETISMO LO MEJOR DEL EUROPEO DE BIRMINGHAM</title>
+    <desc lang="es">ATLETISMO LO MEJOR DEL EUROPEO DE BIRMINGHAM</desc>
+    <category lang="es">Atletismo</category>
   </programme>
-  <programme start="20261225131500 +0100" stop="20261225153000 +0100" channel="teledepo">
+  <programme start="20261225131500 +0100" stop="20261225153000 +0100" channel="teledepo.es">
     <title lang="es">GIMNASIA RÍTMICA CAMPEONATO DEL MUNDO ALL ROUND EQUIPOS GRUPO B</title>
+    <desc lang="es">GIMNASIA RÍTMICA CAMPEONATO DEL MUNDO ALL ROUND EQUIPOS GRUPO B</desc>
+    <category lang="es">Gimnasia rítmica</category>
   </programme>
-  <programme start="20261225153000 +0100" stop="20261225155000 +0100" channel="teledepo">
+  <programme start="20261225153000 +0100" stop="20261225155000 +0100" channel="teledepo.es">
     <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 GOLES 1/16 DE FINAL</title>
+    <desc lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 GOLES 1/16 DE FINAL</desc>
+    <category lang="es">Fútbol</category>
   </programme>
-  <programme start="20261225155000 +0100" stop="20261225160000 +0100" channel="teledepo">
+  <programme start="20261225155000 +0100" stop="20261225160000 +0100" channel="teledepo.es">
     <title lang="es">INFORME SEMANAL ‘DE LEO A MESSI’</title>
+    <desc lang="es">INFORME SEMANAL ‘DE LEO A MESSI’</desc>
+    <category lang="es">Deportes</category>
   </programme>
-  <programme start="20261225160000 +0100" stop="20261225184000 +0100" channel="teledepo">
+  <programme start="20261225160000 +0100" stop="20261225184000 +0100" channel="teledepo.es">
     <title lang="es">PROGRAMA ‘EL DEBATE DE LAS 2 ESTRELLAS’</title>
+    <desc lang="es">PROGRAMA ‘EL DEBATE DE LAS 2 ESTRELLAS’</desc>
+    <category lang="es">Deportes</category>
   </programme>
-  <programme start="20261225184000 +0100" stop="20261225210000 +0100" channel="teledepo">
+  <programme start="20261225184000 +0100" stop="20261225210000 +0100" channel="teledepo.es">
     <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 FINAL ESPAÑA – ARGENTINA</title>
+    <desc lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 FINAL ESPAÑA – ARGENTINA</desc>
+    <category lang="es">Fútbol</category>
   </programme>
-  <programme start="20261225210000 +0100" stop="20261225223000 +0100" channel="teledepo">
+  <programme start="20261225210000 +0100" stop="20261225223000 +0100" channel="teledepo.es">
     <title lang="es">PROGRAMA ‘2026, UN AÑO CON ESTRELLA’</title>
+    <desc lang="es">PROGRAMA ‘2026, UN AÑO CON ESTRELLA’</desc>
+    <category lang="es">Deportes</category>
   </programme>
-  <programme start="20261225223000 +0100" stop="20261226010500 +0100" channel="teledepo">
+  <programme start="20261225223000 +0100" stop="20261226010500 +0100" channel="teledepo.es">
     <title lang="es">PROGRAMA ‘EL DEBATE DE LAS 2 ESTRELLAS’</title>
+    <desc lang="es">PROGRAMA ‘EL DEBATE DE LAS 2 ESTRELLAS’</desc>
+    <category lang="es">Deportes</category>
   </programme>
-  <programme start="20261226010500 +0100" stop="20261226013500 +0100" channel="teledepo">
+  <programme start="20261226010500 +0100" stop="20261226013500 +0100" channel="teledepo.es">
     <title lang="es">FÚTBOL UEFA NATIONS LEAGUE INGLATERRA – ESPAÑA RESUMEN</title>
+    <desc lang="es">FÚTBOL UEFA NATIONS LEAGUE INGLATERRA – ESPAÑA RESUMEN</desc>
+    <category lang="es">Fútbol</category>
   </programme>
-  <programme start="20261226013500 +0100" stop="20261226021000 +0100" channel="teledepo">
+  <programme start="20261226013500 +0100" stop="20261226021000 +0100" channel="teledepo.es">
     <title lang="es">FÚTBOL UEFA NATIONS LEAGUE ESPAÑA - INGLATERRA RESUMEN</title>
+    <desc lang="es">FÚTBOL UEFA NATIONS LEAGUE ESPAÑA - INGLATERRA RESUMEN</desc>
+    <category lang="es">Fútbol</category>
   </programme>
-  <programme start="20261226021000 +0100" stop="20261226023000 +0100" channel="teledepo">
+  <programme start="20261226021000 +0100" stop="20261226023000 +0100" channel="teledepo.es">
     <title lang="es">JJPP INVIERNO PARAESQUÍ ALPINO SUPERGIGANTE FEMENINO Y MASCULINO</title>
+    <desc lang="es">JJPP INVIERNO PARAESQUÍ ALPINO SUPERGIGANTE FEMENINO Y MASCULINO</desc>
+    <category lang="es">Deportes de invierno</category>
   </programme>
-  <programme start="20261226023000 +0100" stop="20261226043000 +0100" channel="teledepo">
+  <programme start="20261226023000 +0100" stop="20261226043000 +0100" channel="teledepo.es">
     <title lang="es">JJPP INVIERNO ESQUÍ ALPINO 2ª MANGA FEMENINA Y MASCULINA</title>
+    <desc lang="es">JJPP INVIERNO ESQUÍ ALPINO 2ª MANGA FEMENINA Y MASCULINA</desc>
+    <category lang="es">Deportes de invierno</category>
   </programme>
-  <programme start="20261226043000 +0100" stop="20261226054500 +0100" channel="teledepo">
+  <programme start="20261226043000 +0100" stop="20261226054500 +0100" channel="teledepo.es">
     <title lang="es">JJPP INVIERNO PARAESQUÍ ALPINO SLALOM FEMENINO</title>
+    <desc lang="es">JJPP INVIERNO PARAESQUÍ ALPINO SLALOM FEMENINO</desc>
+    <category lang="es">Deportes de invierno</category>
   </programme>
-  <programme start="20261226054500 +0100" stop="20261226063500 +0100" channel="teledepo">
+  <programme start="20261226054500 +0100" stop="20261226060000 +0100" channel="teledepo.es">
     <title lang="es">NATACIÓN MUNDIAL PISCINA CORTA LO MEJOR DE LA 1ª SESIÓN RESUMEN</title>
+    <desc lang="es">NATACIÓN MUNDIAL PISCINA CORTA LO MEJOR DE LA 1ª SESIÓN RESUMEN</desc>
+    <category lang="es">Natación</category>
   </programme>
-  <programme start="20261226063500 +0100" stop="20261226072000 +0100" channel="teledepo">
+  <programme start="20261226063500 +0100" stop="20261226072000 +0100" channel="teledepo.es">
     <title lang="es">NATACIÓN MUNDIAL PISCINA CORTA LO MEJOR DE LA 2ª SESIÓN RESUMEN</title>
+    <desc lang="es">NATACIÓN MUNDIAL PISCINA CORTA LO MEJOR DE LA 2ª SESIÓN RESUMEN</desc>
+    <category lang="es">Natación</category>
   </programme>
-  <programme start="20261226072000 +0100" stop="20261226081000 +0100" channel="teledepo">
+  <programme start="20261226072000 +0100" stop="20261226081000 +0100" channel="teledepo.es">
     <title lang="es">NATACIÓN MUNDIAL PISCINA CORTA LO MEJOR DE LA 4ª SESIÓN RESUMEN</title>
+    <desc lang="es">NATACIÓN MUNDIAL PISCINA CORTA LO MEJOR DE LA 4ª SESIÓN RESUMEN</desc>
+    <category lang="es">Natación</category>
   </programme>
-  <programme start="20261226081000 +0100" stop="20261226090000 +0100" channel="teledepo">
+  <programme start="20261226081000 +0100" stop="20261226090000 +0100" channel="teledepo.es">
     <title lang="es">NATACIÓN MUNDIAL PISCINA CORTA LO MEJOR DE LA 6ª SESIÓN RESUMEN</title>
+    <desc lang="es">NATACIÓN MUNDIAL PISCINA CORTA LO MEJOR DE LA 6ª SESIÓN RESUMEN</desc>
+    <category lang="es">Natación</category>
   </programme>
-  <programme start="20261226090000 +0100" stop="20261226102500 +0100" channel="teledepo">
+  <programme start="20261226090000 +0100" stop="20261226102500 +0100" channel="teledepo.es">
     <title lang="es">NATACIÓN ARTÍSTICA CAMPEONATO DE EUROPA FINAL SOLO TÉCNICO FEMENINO</title>
+    <desc lang="es">NATACIÓN ARTÍSTICA CAMPEONATO DE EUROPA FINAL SOLO TÉCNICO FEMENINO</desc>
+    <category lang="es">Natación</category>
   </programme>
-  <programme start="20261226102500 +0100" stop="20261226114000 +0100" channel="teledepo">
+  <programme start="20261226102500 +0100" stop="20261226114000 +0100" channel="teledepo.es">
     <title lang="es">NATACIÓN CAMPEONATO DE EUROPA FINAL RUTINA ACROBÁTICA</title>
+    <desc lang="es">NATACIÓN CAMPEONATO DE EUROPA FINAL RUTINA ACROBÁTICA</desc>
+    <category lang="es">Natación</category>
   </programme>
-  <programme start="20261226114000 +0100" stop="20261226132500 +0100" channel="teledepo">
-    <title lang="es">ATLETISMO CAMPEONATO DE EUROPA MARCHA MEDIO MARATÓN AL AIE LIBRE SESIÓN MATINAL DESDE BIRMINGHAM</title>
+  <programme start="20261226114000 +0100" stop="20261226132500 +0100" channel="teledepo.es">
+    <title lang="es">ATLETISMO CAMPEONATO DE EUROPA MARCHA MEDIO MARATÓN AL AIRE LIBRE SESIÓN MATINAL DESDE BIRMINGHAM</title>
+    <desc lang="es">ATLETISMO CAMPEONATO DE EUROPA MARCHA MEDIO MARATÓN AL AIRE LIBRE SESIÓN MATINAL DESDE BIRMINGHAM</desc>
+    <category lang="es">Atletismo</category>
   </programme>
-  <programme start="20261226132500 +0100" stop="20261226145500 +0100" channel="teledepo">
+  <programme start="20261226132500 +0100" stop="20261226145500 +0100" channel="teledepo.es">
     <title lang="es">DIRECTO CICLISMO CICLOCROSS COPA DEL MUNDO PRUEBA ELITE FEMENINA DESDE GAVERE (BÉLGICA)</title>
+    <desc lang="es">DIRECTO CICLISMO CICLOCROSS COPA DEL MUNDO PRUEBA ELITE FEMENINA DESDE GAVERE (BÉLGICA)</desc>
+    <category lang="es">Ciclismo</category>
   </programme>
-  <programme start="20261226145500 +0100" stop="20261226163000 +0100" channel="teledepo">
+  <programme start="20261226145500 +0100" stop="20261226163000 +0100" channel="teledepo.es">
     <title lang="es">DIRECTO CICLISMO CICLOCROSS COPA DEL MUNDO PRUEBA ELITE MASCULINA DESDE GAVERE (BÉLGICA)</title>
+    <desc lang="es">DIRECTO CICLISMO CICLOCROSS COPA DEL MUNDO PRUEBA ELITE MASCULINA DESDE GAVERE (BÉLGICA)</desc>
+    <category lang="es">Ciclismo</category>
   </programme>
-  <programme start="20261226163000 +0100" stop="20261226173000 +0100" channel="teledepo">
+  <programme start="20261226163000 +0100" stop="20261226173000 +0100" channel="teledepo.es">
     <title lang="es">CICLISMO TOUR DE FRANCIA 2026 6ª ETAPA PAU-GAVARNIE-GEDRE RESUMEN</title>
+    <desc lang="es">CICLISMO TOUR DE FRANCIA 2026 6ª ETAPA PAU-GAVARNIE-GEDRE RESUMEN</desc>
+    <category lang="es">Ciclismo</category>
   </programme>
-  <programme start="20261226173000 +0100" stop="20261226183000 +0100" channel="teledepo">
+  <programme start="20261226173000 +0100" stop="20261226183000 +0100" channel="teledepo.es">
     <title lang="es">CICLISMO TOUR DE FRANCIA 2026 19ª ETAPA RESUMEN</title>
+    <desc lang="es">CICLISMO TOUR DE FRANCIA 2026 19ª ETAPA RESUMEN</desc>
+    <category lang="es">Ciclismo</category>
   </programme>
-  <programme start="20261226183000 +0100" stop="20261226185500 +0100" channel="teledepo">
-    <title lang="es">CICLISMO VUELTA A ESPAÑA 2026 9ª TAPA VILAJOYOSA-ALTO DE AITANA RESUMEN</title>
+  <programme start="20261226183000 +0100" stop="20261226185500 +0100" channel="teledepo.es">
+    <title lang="es">CICLISMO VUELTA A ESPAÑA 2026 9ª ETAPA VILAJOYOSA-ALTO DE AITANA RESUMEN</title>
+    <desc lang="es">CICLISMO VUELTA A ESPAÑA 2026 9ª ETAPA VILAJOYOSA-ALTO DE AITANA RESUMEN</desc>
+    <category lang="es">Ciclismo</category>
   </programme>
-  <programme start="20261226185500 +0100" stop="20261226193000 +0100" channel="teledepo">
-    <title lang="es">CICLISMO VUELTA A ESPAÑA 2026 14ª TAPA JAÉN-SIERRA DE LA PANDERA RESUMEN</title>
+  <programme start="20261226185500 +0100" stop="20261226193000 +0100" channel="teledepo.es">
+    <title lang="es">CICLISMO VUELTA A ESPAÑA 2026 14ª ETAPA JAÉN-SIERRA DE LA PANDERA RESUMEN</title>
+    <desc lang="es">CICLISMO VUELTA A ESPAÑA 2026 14ª ETAPA JAÉN-SIERRA DE LA PANDERA RESUMEN</desc>
+    <category lang="es">Ciclismo</category>
   </programme>
-  <programme start="20261226193000 +0100" stop="20261226200000 +0100" channel="teledepo">
+  <programme start="20261226193000 +0100" stop="20261226200000 +0100" channel="teledepo.es">
     <title lang="es">CICLISMO LA VUELTA A ESPAÑA FEMENINA 7ª ETAPA RESUMEN</title>
+    <desc lang="es">CICLISMO LA VUELTA A ESPAÑA FEMENINA 7ª ETAPA RESUMEN</desc>
+    <category lang="es">Ciclismo</category>
   </programme>
-  <programme start="20261226200000 +0100" stop="20261226230000 +0100" channel="teledepo">
+  <programme start="20261226200000 +0100" stop="20261226230000 +0100" channel="teledepo.es">
     <title lang="es">FUTBOL CHAMPIONS LEAGUE RESÚMENES 6 JORNADAS</title>
+    <desc lang="es">FUTBOL CHAMPIONS LEAGUE RESÚMENES 6 JORNADAS</desc>
+    <category lang="es">Fútbol</category>
   </programme>
-  <programme start="20261226230000 +0100" stop="20261227000000 +0100" channel="teledepo">
+  <programme start="20261226230000 +0100" stop="20261227000000 +0100" channel="teledepo.es">
     <title lang="es">VINTAGE A LO GRANDE ‘HUGO SÁNCHEZ EN CASA’</title>
+    <desc lang="es">VINTAGE A LO GRANDE ‘HUGO SÁNCHEZ EN CASA’</desc>
+    <category lang="es">Deportes</category>
   </programme>
-  <programme start="20261227000000 +0100" stop="20261227040500 +0100" channel="teledepo">
+  <programme start="20261227000000 +0100" stop="20261227040500 +0100" channel="teledepo.es">
     <title lang="es">JJOO INVIERNO PATINAJE ARTÍSTICO FINAL INDIVIDUAL FEMENINA</title>
+    <desc lang="es">JJOO INVIERNO PATINAJE ARTÍSTICO FINAL INDIVIDUAL FEMENINA</desc>
+    <category lang="es">Deportes de invierno</category>
   </programme>
-  <programme start="20261227040500 +0100" stop="20261227054000 +0100" channel="teledepo">
+  <programme start="20261227040500 +0100" stop="20261227054000 +0100" channel="teledepo.es">
     <title lang="es">JJOO INVIERNO ESQUÍ DE FONDO 10KM MASCULINO</title>
+    <desc lang="es">JJOO INVIERNO ESQUÍ DE FONDO 10KM MASCULINO</desc>
+    <category lang="es">Deportes de invierno</category>
   </programme>
-  <programme start="20261227054000 +0100" stop="20261227063500 +0100" channel="teledepo">
+  <programme start="20261227054000 +0100" stop="20261227060000 +0100" channel="teledepo.es">
     <title lang="es">JJOO INVIERNO MILANO CORTINA ESQUÍ DE FONDO FINAL RELEVOS MASCULINOS</title>
+    <desc lang="es">JJOO INVIERNO MILANO CORTINA ESQUÍ DE FONDO FINAL RELEVOS MASCULINOS</desc>
+    <category lang="es">Deportes de invierno</category>
   </programme>
 </tv>
