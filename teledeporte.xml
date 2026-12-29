@@ -3,149 +3,259 @@
   <channel id="teledepo.es">
     <display-name lang="es">Teledeporte</display-name>
   </channel>
-  <programme start="20261227070000 +0100" stop="20261227080500 +0100" channel="teledepo.es">
-    <title lang="es">JJOO INVIERNO MILANO-CORTINA FREESTYLE AERIALS FINAL FEMENINA</title>
-    <desc lang="es">JJOO INVIERNO MILANO-CORTINA FREESTYLE AERIALS FINAL FEMENINA</desc>
+  <programme start="20261229063000 +0100" stop="20261229065000 +0100" channel="teledepo.es">
+    <title lang="es">JJOO MILANO LUGE FINAL INDIVIDUAL MASCULINA</title>
+    <desc lang="es">JJOO MILANO LUGE FINAL INDIVIDUAL MASCULINA</desc>
     <category lang="es">Deportes de invierno</category>
   </programme>
-  <programme start="20261227080500 +0100" stop="20261227091500 +0100" channel="teledepo.es">
-    <title lang="es">JJOO INVIERNO MILANO-CORTINA PATINAJE DE VELOCIDAD FINAL 3000 MT FEMENINOS</title>
-    <desc lang="es">JJOO INVIERNO MILANO-CORTINA PATINAJE DE VELOCIDAD FINAL 3000 MT FEMENINOS</desc>
+  <programme start="20261229065000 +0100" stop="20261229083000 +0100" channel="teledepo.es">
+    <title lang="es">JJOO MILANO ESQUÍ ALPINO SUPERGIGANTE FEMENINO</title>
+    <desc lang="es">JJOO MILANO ESQUÍ ALPINO SUPERGIGANTE FEMENINO</desc>
     <category lang="es">Deportes de invierno</category>
   </programme>
-  <programme start="20261227091500 +0100" stop="20261227102500 +0100" channel="teledepo.es">
-    <title lang="es">JJOO INVIERNO MILANO-CORTINA ESQUÍ ALPINO SLALOM MASCULINO 2ª MANGA</title>
-    <desc lang="es">JJOO INVIERNO MILANO-CORTINA ESQUÍ ALPINO SLALOM MASCULINO 2ª MANGA</desc>
+  <programme start="20261229083000 +0100" stop="20261229101000 +0100" channel="teledepo.es">
+    <title lang="es">JJOO MILANO ESQUÍ ALPINO DESCENSO MASCULINO</title>
+    <desc lang="es">JJOO MILANO ESQUÍ ALPINO DESCENSO MASCULINO</desc>
     <category lang="es">Deportes de invierno</category>
   </programme>
-  <programme start="20261227102500 +0100" stop="20261227132500 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES 1ª RONDA DESDE LAS PALMAS DE GRAN CANARIA</title>
-    <desc lang="es">DIRECTO FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES 1ª RONDA DESDE LAS PALMAS DE GRAN CANARIA</desc>
-    <category lang="es">Fútbol</category>
-  </programme>
-  <programme start="20261227132500 +0100" stop="20261227145500 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO CICLISMO CICLOCROSS COPA DEL MUNDO PRUEBA ELITE FEMENINA DESDE NAMUR (BÉLGICA)</title>
-    <desc lang="es">DIRECTO CICLISMO CICLOCROSS COPA DEL MUNDO PRUEBA ELITE FEMENINA DESDE NAMUR (BÉLGICA)</desc>
-    <category lang="es">Ciclismo</category>
-  </programme>
-  <programme start="20261227145500 +0100" stop="20261227163000 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO CICLISMO CICLOCROSS COPA DEL MUNDO PRUEBA ELITE MASCULINA DESDE NAMUR (BÉLGICA)</title>
-    <desc lang="es">DIRECTO CICLISMO CICLOCROSS COPA DEL MUNDO PRUEBA ELITE MASCULINA DESDE NAMUR (BÉLGICA)</desc>
-    <category lang="es">Ciclismo</category>
-  </programme>
-  <programme start="20261227163000 +0100" stop="20261227172500 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES 1ª RONDA DESDE LAS PALMAS DE GRAN CANARIA</title>
-    <desc lang="es">FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES 1ª RONDA DESDE LAS PALMAS DE GRAN CANARIA</desc>
-    <category lang="es">Fútbol</category>
-  </programme>
-  <programme start="20261227172500 +0100" stop="20261227180000 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES 1ª RONDA JUVENTUS FC – VILLARREAL CF DESDE LAS PALMAS DE GRAN CANARIA</title>
-    <desc lang="es">DIRECTO FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES 1ª RONDA JUVENTUS FC – VILLARREAL CF DESDE LAS PALMAS DE GRAN CANARIA</desc>
-    <category lang="es">Fútbol</category>
-  </programme>
-  <programme start="20261227180000 +0100" stop="20261227195500 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO FÚTBOL SALA PRIMERA DIVISIÓN DE FÚTBOL SALA MASCULINO 14ª JORNADA BARÇA – INTER JP FINANCIAL DESDE SANTA COLOMA DE GRAMANET (BARCELONA)</title>
-    <desc lang="es">DIRECTO FÚTBOL SALA PRIMERA DIVISIÓN DE FÚTBOL SALA MASCULINO 14ª JORNADA BARÇA – INTER JP FINANCIAL DESDE SANTA COLOMA DE GRAMANET (BARCELONA)</desc>
-    <category lang="es">Fútbol sala</category>
-  </programme>
-  <programme start="20261227195500 +0100" stop="20261227210000 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES 1ª RONDA DESDE LAS PALMAS DE GRAN CANARIA</title>
-    <desc lang="es">DIRECTO FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES 1ª RONDA DESDE LAS PALMAS DE GRAN CANARIA</desc>
-    <category lang="es">Fútbol</category>
-  </programme>
-  <programme start="20261227210000 +0100" stop="20261228000000 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES 1ª RONDA DESDE LAS PALMAS DE GRAN CANARIA</title>
-    <desc lang="es">FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES 1ª RONDA DESDE LAS PALMAS DE GRAN CANARIA</desc>
-    <category lang="es">Fútbol</category>
-  </programme>
-  <programme start="20261228000000 +0100" stop="20261228030000 +0100" channel="teledepo.es">
-    <title lang="es">ATLETISMO CAMPEONATO DE EUROPA AL AIRE LIBRE SESIÓN MATINAL PRUEBA MARATÓN FEMENINO Y MASCULINO DESDE BIRMINGHAM</title>
-    <desc lang="es">ATLETISMO CAMPEONATO DE EUROPA AL AIRE LIBRE SESIÓN MATINAL PRUEBA MARATÓN FEMENINO Y MASCULINO DESDE BIRMINGHAM</desc>
-    <category lang="es">Atletismo</category>
-  </programme>
-  <programme start="20261228030000 +0100" stop="20261228050000 +0100" channel="teledepo.es">
-    <title lang="es">GIMNASIA ARTÍSTICA CAMPEONATO DE EUROPA DE ZAGREB FINAL FEMENINA POR EQUIPOS</title>
-    <desc lang="es">GIMNASIA ARTÍSTICA CAMPEONATO DE EUROPA DE ZAGREB FINAL FEMENINA POR EQUIPOS</desc>
-    <category lang="es">Gimnasia artística</category>
-  </programme>
-  <programme start="20261228050000 +0100" stop="20261228055000 +0100" channel="teledepo.es">
-    <title lang="es">VOLEY PLAYA CAMPEONATO DE EUROPA FINAL FEMENINA ESPAÑA – PAÍSES BAJOS</title>
-    <desc lang="es">VOLEY PLAYA CAMPEONATO DE EUROPA FINAL FEMENINA ESPAÑA – PAÍSES BAJOS</desc>
-    <category lang="es">Voley playa</category>
-  </programme>
-  <programme start="20261228055000 +0100" stop="20261228060000 +0100" channel="teledepo.es">
-    <title lang="es">CICLISMO CICLOCROSS COPA DEL MUNDO PRUEBA ELITE MASCULINA DESDE NAMUR (BÉLGICA)</title>
-    <desc lang="es">CICLISMO CICLOCROSS COPA DEL MUNDO PRUEBA ELITE MASCULINA DESDE NAMUR (BÉLGICA)</desc>
-    <category lang="es">Ciclismo</category>
-  </programme>
-  <programme start="20261228070500 +0100" stop="20261228075500 +0100" channel="teledepo.es">
-    <title lang="es">SALTOS CAMPEONATO DE EUROPA FINAL 10 METROS SINCRONIZADOS MIXTOS DESDE PARÍS</title>
-    <desc lang="es">SALTOS CAMPEONATO DE EUROPA FINAL 10 METROS SINCRONIZADOS MIXTOS DESDE PARÍS</desc>
-    <category lang="es">Saltos</category>
-  </programme>
-  <programme start="20261228075500 +0100" stop="20261228090000 +0100" channel="teledepo.es">
-    <title lang="es">NATACIÓN ARTÍSTICA CAMPEONATO DE EUROPA FINAL LIBRE EQUIPOS DESDE PARÍS</title>
-    <desc lang="es">NATACIÓN ARTÍSTICA CAMPEONATO DE EUROPA FINAL LIBRE EQUIPOS DESDE PARÍS</desc>
-    <category lang="es">Natación</category>
-  </programme>
-  <programme start="20261228090000 +0100" stop="20261228103000 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL SALA PRIMERA DIVISIÓN DE FÚTBOL SALA MASCULINO 14ª JORNADA BARÇA – INTER JP FINANCIAL DESDE SANTA COLOMA DE GRAMANET (BARCELONA)</title>
-    <desc lang="es">FÚTBOL SALA PRIMERA DIVISIÓN DE FÚTBOL SALA MASCULINO 14ª JORNADA BARÇA – INTER JP FINANCIAL DESDE SANTA COLOMA DE GRAMANET (BARCELONA)</desc>
-    <category lang="es">Fútbol sala</category>
-  </programme>
-  <programme start="20261228103000 +0100" stop="20261228150000 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES 1ª RONDA DESDE LAS PALMAS DE GRAN CANARIA</title>
-    <desc lang="es">DIRECTO FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES 1ª RONDA DESDE LAS PALMAS DE GRAN CANARIA</desc>
-    <category lang="es">Fútbol</category>
-  </programme>
-  <programme start="20261228150000 +0100" stop="20261228163000 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL COPA MUNDIAL 2026 DE LA FIFA SUB 20 FEMENINA ¼ DE FINAL BRASIL – ESPAÑA RESUMEN</title>
-    <desc lang="es">FÚTBOL COPA MUNDIAL 2026 DE LA FIFA SUB 20 FEMENINA ¼ DE FINAL BRASIL – ESPAÑA RESUMEN; FÚTBOL COPA MUNDIAL 2026 DE LA FIFA SUB 20 FEMENINA 1ª SEMIFINAL ITALIA – ESPAÑA RESUMEN; FÚTBOL COPA MUNDIAL 2026 DE LA FIFA SUB 20 FEMENINA FINAL ESPAÑA – COREA RESUMEN</desc>
-    <category lang="es">Fútbol</category>
-  </programme>
-  <programme start="20261228163000 +0100" stop="20261228180000 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL COPA MUNDIAL 2026 DE LA FIFA SUB 17 MASCULINA ¼ DE FINAL ESPAÑA – ARGENTINA RESUMEN</title>
-    <desc lang="es">FÚTBOL COPA MUNDIAL 2026 DE LA FIFA SUB 17 MASCULINA ¼ DE FINAL ESPAÑA – ARGENTINA RESUMEN; FÚTBOL COPA MUNDIAL 2026 DE LA FIFA SUB 17 MASCULINA 1ª SEMIFINAL ESPAÑA – SENEGAL RESUMEN; FÚTBOL COPA MUNDIAL 2026 DE LA FIFA SUB 17 MASCULINA FINAL ESPAÑA – ITALIA RESUMEN</desc>
-    <category lang="es">Fútbol</category>
-  </programme>
-  <programme start="20261228180000 +0100" stop="20261228183000 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES 1ª RONDA REAL MADRID CF – CLUB ATLÉTICO DE MADRID DESDE LAS PALMAS DE GRAN CANARIA</title>
-    <desc lang="es">FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES 1ª RONDA REAL MADRID CF – CLUB ATLÉTICO DE MADRID DESDE LAS PALMAS DE GRAN CANARIA</desc>
-    <category lang="es">Fútbol</category>
-  </programme>
-  <programme start="20261228183000 +0100" stop="20261228185500 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES PRIMER ENCUENTRO DE ¼ FINAL DESDE LAS PALMAS DE GRAN CANARIA</title>
-    <desc lang="es">DIRECTO FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES PRIMER ENCUENTRO DE ¼ FINAL DESDE LAS PALMAS DE GRAN CANARIA</desc>
-    <category lang="es">Fútbol</category>
-  </programme>
-  <programme start="20261228185500 +0100" stop="20261228213000 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO VOLEIBOL SUPERCOPA MASCULINA CV GUAGUAS – CONECTABALEAR CV MANACOR DESDE GUADALAJARA</title>
-    <desc lang="es">DIRECTO VOLEIBOL SUPERCOPA MASCULINA CV GUAGUAS – CONECTABALEAR CV MANACOR DESDE GUADALAJARA</desc>
-    <category lang="es">Voleibol</category>
-  </programme>
-  <programme start="20261228213000 +0100" stop="20261228230000 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES ENCUENTROS DE ¼ FINAL DESDE LAS PALMAS DE GRAN CANARIA</title>
-    <desc lang="es">FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES ENCUENTROS DE ¼ FINAL DESDE LAS PALMAS DE GRAN CANARIA</desc>
-    <category lang="es">Fútbol</category>
-  </programme>
-  <programme start="20261228230000 +0100" stop="20261229000500 +0100" channel="teledepo.es">
-    <title lang="es">VINTAGE A LO GRANDE ‘HUGO SÁNCHEZ EN CASA’</title>
-    <desc lang="es">VINTAGE A LO GRANDE ‘HUGO SÁNCHEZ EN CASA’</desc>
+  <programme start="20261229101000 +0100" stop="20261229101500 +0100" channel="teledepo.es">
+    <title lang="es">INFORMATIVO BLOQUE DEPORTES TD-MATINAL</title>
+    <desc lang="es">INFORMATIVO BLOQUE DEPORTES TD-MATINAL</desc>
     <category lang="es">Deportes</category>
   </programme>
-  <programme start="20261229000500 +0100" stop="20261229032000 +0100" channel="teledepo.es">
-    <title lang="es">JJOO INVIERNO PATINAJE ARTÍSTICO DANZA LIBRE</title>
-    <desc lang="es">JJOO INVIERNO PATINAJE ARTÍSTICO DANZA LIBRE</desc>
+  <programme start="20261229101500 +0100" stop="20261229111000 +0100" channel="teledepo.es">
+    <title lang="es">JJOO MILANO PATINAJE ARTÍSTICO EQUIPOS DANZA LIBRE</title>
+    <desc lang="es">JJOO MILANO PATINAJE ARTÍSTICO EQUIPOS DANZA LIBRE</desc>
     <category lang="es">Deportes de invierno</category>
   </programme>
-  <programme start="20261229032000 +0100" stop="20261229053000 +0100" channel="teledepo.es">
-    <title lang="es">JJOO INVIERNO MILANO-CORTINA HOCKEY HIELO FINAL MASCULINA EE.UU. – CANADÁ</title>
-    <desc lang="es">JJOO INVIERNO MILANO-CORTINA HOCKEY HIELO FINAL MASCULINA EE.UU. – CANADÁ</desc>
+  <programme start="20261229111000 +0100" stop="20261229115500 +0100" channel="teledepo.es">
+    <title lang="es">ATLETISMO XXIX SAN SILVESTRE DE LEÓN DESDE LEÓN</title>
+    <desc lang="es">ATLETISMO XXIX SAN SILVESTRE DE LEÓN DESDE LEÓN</desc>
+    <category lang="es">Atletismo</category>
+  </programme>
+  <programme start="20261229115500 +0100" stop="20261229124000 +0100" channel="teledepo.es">
+    <title lang="es">DIRECTO FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES 1ª SEMIFINAL DE GRAN CANARIA</title>
+    <desc lang="es">DIRECTO FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES 1ª SEMIFINAL DE GRAN CANARIA</desc>
+    <category lang="es">Fútbol</category>
+  </programme>
+  <programme start="20261229124000 +0100" stop="20261229132500 +0100" channel="teledepo.es">
+    <title lang="es">DIRECTO FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES 2ª SEMIFINAL DE GRAN CANARIA</title>
+    <desc lang="es">DIRECTO FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES 2ª SEMIFINAL DE GRAN CANARIA</desc>
+    <category lang="es">Fútbol</category>
+  </programme>
+  <programme start="20261229132500 +0100" stop="20261229145500 +0100" channel="teledepo.es">
+    <title lang="es">DIRECTO CICLISMO CICLOCROSS COPA DEL MUNDO PRUEBA ELITE FEMENINA DESDE BESANÇÓN (FRANCIA)</title>
+    <desc lang="es">DIRECTO CICLISMO CICLOCROSS COPA DEL MUNDO PRUEBA ELITE FEMENINA DESDE BESANÇÓN (FRANCIA)</desc>
+    <category lang="es">Ciclismo</category>
+  </programme>
+  <programme start="20261229145500 +0100" stop="20261229162500 +0100" channel="teledepo.es">
+    <title lang="es">DIRECTO CICLISMO CICLOCROSS COPA DEL MUNDO PRUEBA ELITE MASCULINA DESDE BESANÇÓN (FRANCIA)</title>
+    <desc lang="es">DIRECTO CICLISMO CICLOCROSS COPA DEL MUNDO PRUEBA ELITE MASCULINA DESDE BESANÇÓN (FRANCIA)</desc>
+    <category lang="es">Ciclismo</category>
+  </programme>
+  <programme start="20261229162500 +0100" stop="20261229163000 +0100" channel="teledepo.es">
+    <title lang="es">INFORMATIVO BLOQUE DEPORTES TD-1</title>
+    <desc lang="es">INFORMATIVO BLOQUE DEPORTES TD-1</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261229163000 +0100" stop="20261229170000 +0100" channel="teledepo.es">
+    <title lang="es">FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES ENCUENTRO DE ¼ FINAL DESDE LAS PALMAS DE GRAN CANARIA</title>
+    <desc lang="es">FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES ENCUENTRO DE ¼ FINAL DESDE LAS PALMAS DE GRAN CANARIA</desc>
+    <category lang="es">Fútbol</category>
+  </programme>
+  <programme start="20261229170000 +0100" stop="20261229173000 +0100" channel="teledepo.es">
+    <title lang="es">FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES ENCUENTRO DE ¼ FINAL DESDE LAS PALMAS DE GRAN CANARIA</title>
+    <desc lang="es">FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES ENCUENTRO DE ¼ FINAL DESDE LAS PALMAS DE GRAN CANARIA</desc>
+    <category lang="es">Fútbol</category>
+  </programme>
+  <programme start="20261229173000 +0100" stop="20261229180000 +0100" channel="teledepo.es">
+    <title lang="es">FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES 1ª SEMIFINAL DE GRAN CANARIA</title>
+    <desc lang="es">FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES 1ª SEMIFINAL DE GRAN CANARIA</desc>
+    <category lang="es">Fútbol</category>
+  </programme>
+  <programme start="20261229180000 +0100" stop="20261229182500 +0100" channel="teledepo.es">
+    <title lang="es">FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES 2ª SEMIFINAL DE GRAN CANARIA</title>
+    <desc lang="es">FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES 2ª SEMIFINAL DE GRAN CANARIA</desc>
+    <category lang="es">Fútbol</category>
+  </programme>
+  <programme start="20261229182500 +0100" stop="20261229195500 +0100" channel="teledepo.es">
+    <title lang="es">DIRECTO BALONMANO LIGA GUERRERAS IBERDROLA 11ª JORNADA BM. ELCHE – COSTA DEL SOL MÁLAGA DESDE ELCHE</title>
+    <desc lang="es">DIRECTO BALONMANO LIGA GUERRERAS IBERDROLA 11ª JORNADA BM. ELCHE – COSTA DEL SOL MÁLAGA DESDE ELCHE</desc>
+    <category lang="es">Balonmano</category>
+  </programme>
+  <programme start="20261229195500 +0100" stop="20261229215000 +0100" channel="teledepo.es">
+    <title lang="es">DIRECTO BALONCESTO LIGA FEMENINA ENDESA 15ª JORNADA SPAR GIRONA – BAXI FERROL DESDE GIRONA</title>
+    <desc lang="es">DIRECTO BALONCESTO LIGA FEMENINA ENDESA 15ª JORNADA SPAR GIRONA – BAXI FERROL DESDE GIRONA</desc>
+    <category lang="es">Baloncesto</category>
+  </programme>
+  <programme start="20261229215000 +0100" stop="20261229223000 +0100" channel="teledepo.es">
+    <title lang="es">FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES POR EL 3º PUESTO DE GRAN CANARIA</title>
+    <desc lang="es">FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES POR EL 3º PUESTO DE GRAN CANARIA</desc>
+    <category lang="es">Fútbol</category>
+  </programme>
+  <programme start="20261229223000 +0100" stop="20261229230000 +0100" channel="teledepo.es">
+    <title lang="es">FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES FINAL DE GRAN CANARIA</title>
+    <desc lang="es">FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES FINAL DE GRAN CANARIA</desc>
+    <category lang="es">Fútbol</category>
+  </programme>
+  <programme start="20261229230000 +0100" stop="20261230000500 +0100" channel="teledepo.es">
+    <title lang="es">PROGRAMA ‘VINTAGE A LO GRANDE DREAM TEAM’ CAPÍTULO 1</title>
+    <desc lang="es">PROGRAMA ‘VINTAGE A LO GRANDE DREAM TEAM’ CAPÍTULO 1</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261230000500 +0100" stop="20261230012000 +0100" channel="teledepo.es">
+    <title lang="es">PROGRAMA ‘VINTAGE A LO GRANDE DREAM TEAM’ CAPÍTULO 2</title>
+    <desc lang="es">PROGRAMA ‘VINTAGE A LO GRANDE DREAM TEAM’ CAPÍTULO 2</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261230012000 +0100" stop="20261230022500 +0100" channel="teledepo.es">
+    <title lang="es">PROGRAMA ‘VINTAGE A LO GRANDE DREAM TEAM’ CAPÍTULO 3</title>
+    <desc lang="es">PROGRAMA ‘VINTAGE A LO GRANDE DREAM TEAM’ CAPÍTULO 3</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261230022500 +0100" stop="20261230043000 +0100" channel="teledepo.es">
+    <title lang="es">VOLEIBOL SUPERCOPA FEMENINA FUNDACIÓN CAJASOL ANDALUCÍA – HEIDELBERG-VOLKSWAGEN DESDE ALMERÍA</title>
+    <desc lang="es">VOLEIBOL SUPERCOPA FEMENINA FUNDACIÓN CAJASOL ANDALUCÍA – HEIDELBERG-VOLKSWAGEN DESDE ALMERÍA</desc>
+    <category lang="es">Voleibol</category>
+  </programme>
+  <programme start="20261230043000 +0100" stop="20261230054500 +0100" channel="teledepo.es">
+    <title lang="es">BALONMANO LIGA GUERRERAS IBERDROLA 11ª JORNADA BM. ELCHE – COSTA DEL SOL MÁLAGA DESDE ELCHE</title>
+    <desc lang="es">BALONMANO LIGA GUERRERAS IBERDROLA 11ª JORNADA BM. ELCHE – COSTA DEL SOL MÁLAGA DESDE ELCHE</desc>
+    <category lang="es">Balonmano</category>
+  </programme>
+  <programme start="20261230054500 +0100" stop="20261230064500 +0100" channel="teledepo.es">
+    <title lang="es">CICLISMO CICLOCROSS COPA DEL MUNDO PRUEBA ELITE FEMENINA DESDE BESANÇÓN (FRANCIA)</title>
+    <desc lang="es">CICLISMO CICLOCROSS COPA DEL MUNDO PRUEBA ELITE FEMENINA DESDE BESANÇÓN (FRANCIA)</desc>
+    <category lang="es">Ciclismo</category>
+  </programme>
+  <programme start="20261230065500 +0100" stop="20261230070000 +0100" channel="teledepo.es">
+    <title lang="es">BALONCESTO EN SILLA DE RUEDAS FASE DE CRUCES SUPERLIGA RESUMEN</title>
+    <desc lang="es">BALONCESTO EN SILLA DE RUEDAS FASE DE CRUCES SUPERLIGA RESUMEN</desc>
+    <category lang="es">Baloncesto</category>
+  </programme>
+  <programme start="20261230070000 +0100" stop="20261230071000 +0100" channel="teledepo.es">
+    <title lang="es">KARATE FINAL LIGA NACIONAL Y FINAL LIGA IBERDROLA</title>
+    <desc lang="es">KARATE FINAL LIGA NACIONAL Y FINAL LIGA IBERDROLA</desc>
+    <category lang="es">Kárate</category>
+  </programme>
+  <programme start="20261230071000 +0100" stop="20261230072500 +0100" channel="teledepo.es">
+    <title lang="es">JUDO CAMPEONATO DE ESPAÑA DE KATA</title>
+    <desc lang="es">JUDO CAMPEONATO DE ESPAÑA DE KATA</desc>
+    <category lang="es">Judo</category>
+  </programme>
+  <programme start="20261230072500 +0100" stop="20261230074000 +0100" channel="teledepo.es">
+    <title lang="es">REPORTAJE ‘CHAMBA ULTRAMAR HAWÁI’</title>
+    <desc lang="es">REPORTAJE ‘CHAMBA ULTRAMAR HAWÁI’</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261230074000 +0100" stop="20261230083500 +0100" channel="teledepo.es">
+    <title lang="es">PROGRAMA ‘EL PEBETERO’</title>
+    <desc lang="es">PROGRAMA ‘EL PEBETERO’</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261230083500 +0100" stop="20261230090000 +0100" channel="teledepo.es">
+    <title lang="es">INFORMATIVO BLOQUE DEPORTES TD-MATINAL</title>
+    <desc lang="es">INFORMATIVO BLOQUE DEPORTES TD-MATINAL</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261230090000 +0100" stop="20261230095500 +0100" channel="teledepo.es">
+    <title lang="es">JJOO MILÁN ESQUÍ ALPINO SLALOM GIGANTE MASCULINO 2ª MANGA</title>
+    <desc lang="es">JJOO MILÁN ESQUÍ ALPINO SLALOM GIGANTE MASCULINO 2ª MANGA</desc>
     <category lang="es">Deportes de invierno</category>
   </programme>
-  <programme start="20261229053000 +0100" stop="20261229060000 +0100" channel="teledepo.es">
-    <title lang="es">JJOO INVIERNO ESQUÍ DE FONDO FINAL SPRINT EQUIPOS</title>
-    <desc lang="es">JJOO INVIERNO ESQUÍ DE FONDO FINAL SPRINT EQUIPOS</desc>
+  <programme start="20261230095500 +0100" stop="20261230125000 +0100" channel="teledepo.es">
+    <title lang="es">JJOO MILANO PATINAJE ARTÍSTICO DANZA RÍTMICA</title>
+    <desc lang="es">JJOO MILANO PATINAJE ARTÍSTICO DANZA RÍTMICA</desc>
     <category lang="es">Deportes de invierno</category>
+  </programme>
+  <programme start="20261230125000 +0100" stop="20261230134000 +0100" channel="teledepo.es">
+    <title lang="es">JJOO PATINAJE ARTÍSTICO EQUIPOS LIBRE MASCULINO</title>
+    <desc lang="es">JJOO PATINAJE ARTÍSTICO EQUIPOS LIBRE MASCULINO</desc>
+    <category lang="es">Deportes de invierno</category>
+  </programme>
+  <programme start="20261230134000 +0100" stop="20261230144500 +0100" channel="teledepo.es">
+    <title lang="es">JJOO INVIERNO PATINAJE DE VELOCIDAD FINAL 1000 METROS MASCULINO</title>
+    <desc lang="es">JJOO INVIERNO PATINAJE DE VELOCIDAD FINAL 1000 METROS MASCULINO</desc>
+    <category lang="es">Deportes de invierno</category>
+  </programme>
+  <programme start="20261230144500 +0100" stop="20261230161500 +0100" channel="teledepo.es">
+    <title lang="es">ATLETISMO COMPACTADO MUNDIAL DE TORUN</title>
+    <desc lang="es">ATLETISMO COMPACTADO MUNDIAL DE TORUN</desc>
+    <category lang="es">Atletismo</category>
+  </programme>
+  <programme start="20261230161500 +0100" stop="20261230162000 +0100" channel="teledepo.es">
+    <title lang="es">INFORMATIVO BLOQUE DEPORTES TD-1</title>
+    <desc lang="es">INFORMATIVO BLOQUE DEPORTES TD-1</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261230162000 +0100" stop="20261230185500 +0100" channel="teledepo.es">
+    <title lang="es">FINAL COPA DEL REY 2025 FC BARCELONA – REAL MADRID</title>
+    <desc lang="es">FINAL COPA DEL REY 2025 FC BARCELONA – REAL MADRID</desc>
+    <category lang="es">Fútbol</category>
+  </programme>
+  <programme start="20261230185500 +0100" stop="20261230192500 +0100" channel="teledepo.es">
+    <title lang="es">FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES 1ª SEMIFINAL DE GRAN CANARIA</title>
+    <desc lang="es">FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES 1ª SEMIFINAL DE GRAN CANARIA</desc>
+    <category lang="es">Fútbol</category>
+  </programme>
+  <programme start="20261230192500 +0100" stop="20261230195500 +0100" channel="teledepo.es">
+    <title lang="es">FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES 2ª SEMIFINAL DE GRAN CANARIA</title>
+    <desc lang="es">FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES 2ª SEMIFINAL DE GRAN CANARIA</desc>
+    <category lang="es">Fútbol</category>
+  </programme>
+  <programme start="20261230195500 +0100" stop="20261230202500 +0100" channel="teledepo.es">
+    <title lang="es">FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES FINAL DE GRAN CANARIA</title>
+    <desc lang="es">FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES FINAL DE GRAN CANARIA</desc>
+    <category lang="es">Fútbol</category>
+  </programme>
+  <programme start="20261230202500 +0100" stop="20261230221500 +0100" channel="teledepo.es">
+    <title lang="es">DIRECTO FÚTBOL SALA PRIMERA DIVISIÓN DE FÚTBOL SALA MASCULINO 15ª JORNADA ELPOZO MURCIA COSTA CÁLIDA – O’PARRULO FERROL DESDE MURCIA</title>
+    <desc lang="es">DIRECTO FÚTBOL SALA PRIMERA DIVISIÓN DE FÚTBOL SALA MASCULINO 15ª JORNADA ELPOZO MURCIA COSTA CÁLIDA – O’PARRULO FERROL DESDE MURCIA</desc>
+    <category lang="es">Fútbol sala</category>
+  </programme>
+  <programme start="20261230221500 +0100" stop="20261230222500 +0100" channel="teledepo.es">
+    <title lang="es">INFORMATIVO BLOQUE DEPORTES TD-2</title>
+    <desc lang="es">INFORMATIVO BLOQUE DEPORTES TD-2</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261230222500 +0100" stop="20261230224000 +0100" channel="teledepo.es">
+    <title lang="es">INFORME SEMANAL ‘DE LEO A MESSI’</title>
+    <desc lang="es">INFORME SEMANAL ‘DE LEO A MESSI’</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261230224000 +0100" stop="20261230234000 +0100" channel="teledepo.es">
+    <title lang="es">VINTAGE A LO GRANDE ‘HUGO SÁNCHEZ EN CASA’ CAPÍTULO 1</title>
+    <desc lang="es">VINTAGE A LO GRANDE ‘HUGO SÁNCHEZ EN CASA’ CAPÍTULO 1</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261230234000 +0100" stop="20261231001500 +0100" channel="teledepo.es">
+    <title lang="es">DIRECTO PROGRAMA ‘PRE-UVAS’</title>
+    <desc lang="es">DIRECTO PROGRAMA ‘PRE-UVAS’</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261231001500 +0100" stop="20261231012000 +0100" channel="teledepo.es">
+    <title lang="es">VINTAGE A LO GRANDE ‘HUGO SÁNCHEZ EN CASA’ CAPÍTULO 2</title>
+    <desc lang="es">VINTAGE A LO GRANDE ‘HUGO SÁNCHEZ EN CASA’ CAPÍTULO 2</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261231012000 +0100" stop="20261231035000 +0100" channel="teledepo.es">
+    <title lang="es">PROGRAMA ‘DEBATE DE LAS 2 ESTRELLAS’</title>
+    <desc lang="es">PROGRAMA ‘DEBATE DE LAS 2 ESTRELLAS’</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261231035000 +0100" stop="20261231062000 +0100" channel="teledepo.es">
+    <title lang="es">FINAL COPA DEL REY 2025 FC BARCELONA – REAL MADRID</title>
+    <desc lang="es">FINAL COPA DEL REY 2025 FC BARCELONA – REAL MADRID</desc>
+    <category lang="es">Fútbol</category>
+  </programme>
+  <programme start="20261231062000 +0100" stop="20261231070500 +0100" channel="teledepo.es">
+    <title lang="es">PROGRAMA ‘EL PEBETERO’</title>
+    <desc lang="es">PROGRAMA ‘EL PEBETERO’</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261231070500 +0100" stop="20261231080500 +0100" channel="teledepo.es">
+    <title lang="es">RESUMEN DEL AÑO PARALÍMPICOS 2026</title>
+    <desc lang="es">RESUMEN DEL AÑO PARALÍMPICOS 2026</desc>
+    <category lang="es">Deportes</category>
   </programme>
 </tv>
