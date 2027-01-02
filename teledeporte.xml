@@ -3,259 +3,284 @@
   <channel id="teledepo.es">
     <display-name lang="es">Teledeporte</display-name>
   </channel>
-  <programme start="20261229063000 +0100" stop="20261229065000 +0100" channel="teledepo.es">
-    <title lang="es">JJOO MILANO LUGE FINAL INDIVIDUAL MASCULINA</title>
-    <desc lang="es">JJOO MILANO LUGE FINAL INDIVIDUAL MASCULINA</desc>
-    <category lang="es">Deportes de invierno</category>
+  <programme start="20270102070000 +0100" stop="20270102072500 +0100" channel="teledepo.es">
+    <title lang="es">CICLISMO VUELTA A ESPAÑA 2026 4ª ETAPA RESUMEN</title>
+    <desc lang="es">CICLISMO VUELTA A ESPAÑA 2026 4ª ETAPA RESUMEN</desc>
+    <category lang="es">Ciclismo</category>
   </programme>
-  <programme start="20261229065000 +0100" stop="20261229083000 +0100" channel="teledepo.es">
-    <title lang="es">JJOO MILANO ESQUÍ ALPINO SUPERGIGANTE FEMENINO</title>
-    <desc lang="es">JJOO MILANO ESQUÍ ALPINO SUPERGIGANTE FEMENINO</desc>
-    <category lang="es">Deportes de invierno</category>
+  <programme start="20270102072500 +0100" stop="20270102075000 +0100" channel="teledepo.es">
+    <title lang="es">CICLISMO VUELTA A ESPAÑA 2026 6ª ETAPA RESUMEN</title>
+    <desc lang="es">CICLISMO VUELTA A ESPAÑA 2026 6ª ETAPA RESUMEN</desc>
+    <category lang="es">Ciclismo</category>
   </programme>
-  <programme start="20261229083000 +0100" stop="20261229101000 +0100" channel="teledepo.es">
-    <title lang="es">JJOO MILANO ESQUÍ ALPINO DESCENSO MASCULINO</title>
-    <desc lang="es">JJOO MILANO ESQUÍ ALPINO DESCENSO MASCULINO</desc>
-    <category lang="es">Deportes de invierno</category>
+  <programme start="20270102075000 +0100" stop="20270102081500 +0100" channel="teledepo.es">
+    <title lang="es">CICLISMO VUELTA A ESPAÑA 2026 8ª ETAPA RESUMEN</title>
+    <desc lang="es">CICLISMO VUELTA A ESPAÑA 2026 8ª ETAPA RESUMEN</desc>
+    <category lang="es">Ciclismo</category>
   </programme>
-  <programme start="20261229101000 +0100" stop="20261229101500 +0100" channel="teledepo.es">
-    <title lang="es">INFORMATIVO BLOQUE DEPORTES TD-MATINAL</title>
-    <desc lang="es">INFORMATIVO BLOQUE DEPORTES TD-MATINAL</desc>
+  <programme start="20270102081500 +0100" stop="20270102084000 +0100" channel="teledepo.es">
+    <title lang="es">CICLISMO VUELTA A ESPAÑA 2026 9ª ETAPA RESUMEN</title>
+    <desc lang="es">CICLISMO VUELTA A ESPAÑA 2026 9ª ETAPA RESUMEN</desc>
+    <category lang="es">Ciclismo</category>
+  </programme>
+  <programme start="20270102084000 +0100" stop="20270102091000 +0100" channel="teledepo.es">
+    <title lang="es">CICLISMO VUELTA A ESPAÑA 2026 14ª ETAPA RESUMEN</title>
+    <desc lang="es">CICLISMO VUELTA A ESPAÑA 2026 14ª ETAPA RESUMEN</desc>
+    <category lang="es">Ciclismo</category>
+  </programme>
+  <programme start="20270102091000 +0100" stop="20270102093000 +0100" channel="teledepo.es">
+    <title lang="es">CICLISMO VUELTA A ESPAÑA 2026 18ª ETAPA RESUMEN</title>
+    <desc lang="es">CICLISMO VUELTA A ESPAÑA 2026 18ª ETAPA RESUMEN</desc>
+    <category lang="es">Ciclismo</category>
+  </programme>
+  <programme start="20270102093000 +0100" stop="20270102094500 +0100" channel="teledepo.es">
+    <title lang="es">REPORTAJE ‘MOTONAUTICA A PROGRAMA ESTELAS’</title>
+    <desc lang="es">REPORTAJE ‘MOTONAUTICA A PROGRAMA ESTELAS’</desc>
     <category lang="es">Deportes</category>
   </programme>
-  <programme start="20261229101500 +0100" stop="20261229111000 +0100" channel="teledepo.es">
-    <title lang="es">JJOO MILANO PATINAJE ARTÍSTICO EQUIPOS DANZA LIBRE</title>
-    <desc lang="es">JJOO MILANO PATINAJE ARTÍSTICO EQUIPOS DANZA LIBRE</desc>
-    <category lang="es">Deportes de invierno</category>
-  </programme>
-  <programme start="20261229111000 +0100" stop="20261229115500 +0100" channel="teledepo.es">
-    <title lang="es">ATLETISMO XXIX SAN SILVESTRE DE LEÓN DESDE LEÓN</title>
-    <desc lang="es">ATLETISMO XXIX SAN SILVESTRE DE LEÓN DESDE LEÓN</desc>
-    <category lang="es">Atletismo</category>
-  </programme>
-  <programme start="20261229115500 +0100" stop="20261229124000 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES 1ª SEMIFINAL DE GRAN CANARIA</title>
-    <desc lang="es">DIRECTO FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES 1ª SEMIFINAL DE GRAN CANARIA</desc>
+  <programme start="20270102094500 +0100" stop="20270102110500 +0100" channel="teledepo.es">
+    <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 GOLES</title>
+    <desc lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 GOLES</desc>
     <category lang="es">Fútbol</category>
   </programme>
-  <programme start="20261229124000 +0100" stop="20261229132500 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES 2ª SEMIFINAL DE GRAN CANARIA</title>
-    <desc lang="es">DIRECTO FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES 2ª SEMIFINAL DE GRAN CANARIA</desc>
+  <programme start="20270102110500 +0100" stop="20270102132000 +0100" channel="teledepo.es">
+    <title lang="es">FÚTBOL LALIGA HYPERMOTION J19 RESÚMENES</title>
+    <desc lang="es">FÚTBOL LALIGA HYPERMOTION J19 RESÚMENES</desc>
     <category lang="es">Fútbol</category>
   </programme>
-  <programme start="20261229132500 +0100" stop="20261229145500 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO CICLISMO CICLOCROSS COPA DEL MUNDO PRUEBA ELITE FEMENINA DESDE BESANÇÓN (FRANCIA)</title>
-    <desc lang="es">DIRECTO CICLISMO CICLOCROSS COPA DEL MUNDO PRUEBA ELITE FEMENINA DESDE BESANÇÓN (FRANCIA)</desc>
-    <category lang="es">Ciclismo</category>
+  <programme start="20270102132000 +0100" stop="20270102150000 +0100" channel="teledepo.es">
+    <title lang="es">FÚTBOL LALIGA EA SPORTS J17 RESÚMENES</title>
+    <desc lang="es">FÚTBOL LALIGA EA SPORTS J17 RESÚMENES</desc>
+    <category lang="es">Fútbol</category>
   </programme>
-  <programme start="20261229145500 +0100" stop="20261229162500 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO CICLISMO CICLOCROSS COPA DEL MUNDO PRUEBA ELITE MASCULINA DESDE BESANÇÓN (FRANCIA)</title>
-    <desc lang="es">DIRECTO CICLISMO CICLOCROSS COPA DEL MUNDO PRUEBA ELITE MASCULINA DESDE BESANÇÓN (FRANCIA)</desc>
-    <category lang="es">Ciclismo</category>
+  <programme start="20270102150000 +0100" stop="20270102160000 +0100" channel="teledepo.es">
+    <title lang="es">FÚTBOL HISTÓRICOS RCD ESPANYOL – FC BARCELONA RESÚMENES</title>
+    <desc lang="es">FÚTBOL HISTÓRICOS RCD ESPANYOL – FC BARCELONA RESÚMENES</desc>
+    <category lang="es">Fútbol</category>
   </programme>
-  <programme start="20261229162500 +0100" stop="20261229163000 +0100" channel="teledepo.es">
+  <programme start="20270102160000 +0100" stop="20270102160500 +0100" channel="teledepo.es">
     <title lang="es">INFORMATIVO BLOQUE DEPORTES TD-1</title>
     <desc lang="es">INFORMATIVO BLOQUE DEPORTES TD-1</desc>
     <category lang="es">Deportes</category>
   </programme>
-  <programme start="20261229163000 +0100" stop="20261229170000 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES ENCUENTRO DE ¼ FINAL DESDE LAS PALMAS DE GRAN CANARIA</title>
-    <desc lang="es">FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES ENCUENTRO DE ¼ FINAL DESDE LAS PALMAS DE GRAN CANARIA</desc>
-    <category lang="es">Fútbol</category>
-  </programme>
-  <programme start="20261229170000 +0100" stop="20261229173000 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES ENCUENTRO DE ¼ FINAL DESDE LAS PALMAS DE GRAN CANARIA</title>
-    <desc lang="es">FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES ENCUENTRO DE ¼ FINAL DESDE LAS PALMAS DE GRAN CANARIA</desc>
-    <category lang="es">Fútbol</category>
-  </programme>
-  <programme start="20261229173000 +0100" stop="20261229180000 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES 1ª SEMIFINAL DE GRAN CANARIA</title>
-    <desc lang="es">FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES 1ª SEMIFINAL DE GRAN CANARIA</desc>
-    <category lang="es">Fútbol</category>
-  </programme>
-  <programme start="20261229180000 +0100" stop="20261229182500 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES 2ª SEMIFINAL DE GRAN CANARIA</title>
-    <desc lang="es">FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES 2ª SEMIFINAL DE GRAN CANARIA</desc>
-    <category lang="es">Fútbol</category>
-  </programme>
-  <programme start="20261229182500 +0100" stop="20261229195500 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO BALONMANO LIGA GUERRERAS IBERDROLA 11ª JORNADA BM. ELCHE – COSTA DEL SOL MÁLAGA DESDE ELCHE</title>
-    <desc lang="es">DIRECTO BALONMANO LIGA GUERRERAS IBERDROLA 11ª JORNADA BM. ELCHE – COSTA DEL SOL MÁLAGA DESDE ELCHE</desc>
-    <category lang="es">Balonmano</category>
-  </programme>
-  <programme start="20261229195500 +0100" stop="20261229215000 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO BALONCESTO LIGA FEMENINA ENDESA 15ª JORNADA SPAR GIRONA – BAXI FERROL DESDE GIRONA</title>
-    <desc lang="es">DIRECTO BALONCESTO LIGA FEMENINA ENDESA 15ª JORNADA SPAR GIRONA – BAXI FERROL DESDE GIRONA</desc>
-    <category lang="es">Baloncesto</category>
-  </programme>
-  <programme start="20261229215000 +0100" stop="20261229223000 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES POR EL 3º PUESTO DE GRAN CANARIA</title>
-    <desc lang="es">FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES POR EL 3º PUESTO DE GRAN CANARIA</desc>
-    <category lang="es">Fútbol</category>
-  </programme>
-  <programme start="20261229223000 +0100" stop="20261229230000 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES FINAL DE GRAN CANARIA</title>
-    <desc lang="es">FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES FINAL DE GRAN CANARIA</desc>
-    <category lang="es">Fútbol</category>
-  </programme>
-  <programme start="20261229230000 +0100" stop="20261230000500 +0100" channel="teledepo.es">
-    <title lang="es">PROGRAMA ‘VINTAGE A LO GRANDE DREAM TEAM’ CAPÍTULO 1</title>
-    <desc lang="es">PROGRAMA ‘VINTAGE A LO GRANDE DREAM TEAM’ CAPÍTULO 1</desc>
+  <programme start="20270102160500 +0100" stop="20270102173000 +0100" channel="teledepo.es">
+    <title lang="es">PROGRAMA ‘2026, UN AÑO CON ESTRELLA’</title>
+    <desc lang="es">PROGRAMA ‘2026, UN AÑO CON ESTRELLA’</desc>
     <category lang="es">Deportes</category>
   </programme>
-  <programme start="20261230000500 +0100" stop="20261230012000 +0100" channel="teledepo.es">
-    <title lang="es">PROGRAMA ‘VINTAGE A LO GRANDE DREAM TEAM’ CAPÍTULO 2</title>
-    <desc lang="es">PROGRAMA ‘VINTAGE A LO GRANDE DREAM TEAM’ CAPÍTULO 2</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261230012000 +0100" stop="20261230022500 +0100" channel="teledepo.es">
-    <title lang="es">PROGRAMA ‘VINTAGE A LO GRANDE DREAM TEAM’ CAPÍTULO 3</title>
-    <desc lang="es">PROGRAMA ‘VINTAGE A LO GRANDE DREAM TEAM’ CAPÍTULO 3</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261230022500 +0100" stop="20261230043000 +0100" channel="teledepo.es">
-    <title lang="es">VOLEIBOL SUPERCOPA FEMENINA FUNDACIÓN CAJASOL ANDALUCÍA – HEIDELBERG-VOLKSWAGEN DESDE ALMERÍA</title>
-    <desc lang="es">VOLEIBOL SUPERCOPA FEMENINA FUNDACIÓN CAJASOL ANDALUCÍA – HEIDELBERG-VOLKSWAGEN DESDE ALMERÍA</desc>
-    <category lang="es">Voleibol</category>
-  </programme>
-  <programme start="20261230043000 +0100" stop="20261230054500 +0100" channel="teledepo.es">
-    <title lang="es">BALONMANO LIGA GUERRERAS IBERDROLA 11ª JORNADA BM. ELCHE – COSTA DEL SOL MÁLAGA DESDE ELCHE</title>
-    <desc lang="es">BALONMANO LIGA GUERRERAS IBERDROLA 11ª JORNADA BM. ELCHE – COSTA DEL SOL MÁLAGA DESDE ELCHE</desc>
-    <category lang="es">Balonmano</category>
-  </programme>
-  <programme start="20261230054500 +0100" stop="20261230064500 +0100" channel="teledepo.es">
-    <title lang="es">CICLISMO CICLOCROSS COPA DEL MUNDO PRUEBA ELITE FEMENINA DESDE BESANÇÓN (FRANCIA)</title>
-    <desc lang="es">CICLISMO CICLOCROSS COPA DEL MUNDO PRUEBA ELITE FEMENINA DESDE BESANÇÓN (FRANCIA)</desc>
-    <category lang="es">Ciclismo</category>
-  </programme>
-  <programme start="20261230065500 +0100" stop="20261230070000 +0100" channel="teledepo.es">
-    <title lang="es">BALONCESTO EN SILLA DE RUEDAS FASE DE CRUCES SUPERLIGA RESUMEN</title>
-    <desc lang="es">BALONCESTO EN SILLA DE RUEDAS FASE DE CRUCES SUPERLIGA RESUMEN</desc>
-    <category lang="es">Baloncesto</category>
-  </programme>
-  <programme start="20261230070000 +0100" stop="20261230071000 +0100" channel="teledepo.es">
-    <title lang="es">KARATE FINAL LIGA NACIONAL Y FINAL LIGA IBERDROLA</title>
-    <desc lang="es">KARATE FINAL LIGA NACIONAL Y FINAL LIGA IBERDROLA</desc>
-    <category lang="es">Kárate</category>
-  </programme>
-  <programme start="20261230071000 +0100" stop="20261230072500 +0100" channel="teledepo.es">
-    <title lang="es">JUDO CAMPEONATO DE ESPAÑA DE KATA</title>
-    <desc lang="es">JUDO CAMPEONATO DE ESPAÑA DE KATA</desc>
-    <category lang="es">Judo</category>
-  </programme>
-  <programme start="20261230072500 +0100" stop="20261230074000 +0100" channel="teledepo.es">
-    <title lang="es">REPORTAJE ‘CHAMBA ULTRAMAR HAWÁI’</title>
-    <desc lang="es">REPORTAJE ‘CHAMBA ULTRAMAR HAWÁI’</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261230074000 +0100" stop="20261230083500 +0100" channel="teledepo.es">
-    <title lang="es">PROGRAMA ‘EL PEBETERO’</title>
-    <desc lang="es">PROGRAMA ‘EL PEBETERO’</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261230083500 +0100" stop="20261230090000 +0100" channel="teledepo.es">
-    <title lang="es">INFORMATIVO BLOQUE DEPORTES TD-MATINAL</title>
-    <desc lang="es">INFORMATIVO BLOQUE DEPORTES TD-MATINAL</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261230090000 +0100" stop="20261230095500 +0100" channel="teledepo.es">
-    <title lang="es">JJOO MILÁN ESQUÍ ALPINO SLALOM GIGANTE MASCULINO 2ª MANGA</title>
-    <desc lang="es">JJOO MILÁN ESQUÍ ALPINO SLALOM GIGANTE MASCULINO 2ª MANGA</desc>
-    <category lang="es">Deportes de invierno</category>
-  </programme>
-  <programme start="20261230095500 +0100" stop="20261230125000 +0100" channel="teledepo.es">
-    <title lang="es">JJOO MILANO PATINAJE ARTÍSTICO DANZA RÍTMICA</title>
-    <desc lang="es">JJOO MILANO PATINAJE ARTÍSTICO DANZA RÍTMICA</desc>
-    <category lang="es">Deportes de invierno</category>
-  </programme>
-  <programme start="20261230125000 +0100" stop="20261230134000 +0100" channel="teledepo.es">
-    <title lang="es">JJOO PATINAJE ARTÍSTICO EQUIPOS LIBRE MASCULINO</title>
-    <desc lang="es">JJOO PATINAJE ARTÍSTICO EQUIPOS LIBRE MASCULINO</desc>
-    <category lang="es">Deportes de invierno</category>
-  </programme>
-  <programme start="20261230134000 +0100" stop="20261230144500 +0100" channel="teledepo.es">
-    <title lang="es">JJOO INVIERNO PATINAJE DE VELOCIDAD FINAL 1000 METROS MASCULINO</title>
-    <desc lang="es">JJOO INVIERNO PATINAJE DE VELOCIDAD FINAL 1000 METROS MASCULINO</desc>
-    <category lang="es">Deportes de invierno</category>
-  </programme>
-  <programme start="20261230144500 +0100" stop="20261230161500 +0100" channel="teledepo.es">
-    <title lang="es">ATLETISMO COMPACTADO MUNDIAL DE TORUN</title>
-    <desc lang="es">ATLETISMO COMPACTADO MUNDIAL DE TORUN</desc>
-    <category lang="es">Atletismo</category>
-  </programme>
-  <programme start="20261230161500 +0100" stop="20261230162000 +0100" channel="teledepo.es">
-    <title lang="es">INFORMATIVO BLOQUE DEPORTES TD-1</title>
-    <desc lang="es">INFORMATIVO BLOQUE DEPORTES TD-1</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261230162000 +0100" stop="20261230185500 +0100" channel="teledepo.es">
-    <title lang="es">FINAL COPA DEL REY 2025 FC BARCELONA – REAL MADRID</title>
-    <desc lang="es">FINAL COPA DEL REY 2025 FC BARCELONA – REAL MADRID</desc>
-    <category lang="es">Fútbol</category>
-  </programme>
-  <programme start="20261230185500 +0100" stop="20261230192500 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES 1ª SEMIFINAL DE GRAN CANARIA</title>
-    <desc lang="es">FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES 1ª SEMIFINAL DE GRAN CANARIA</desc>
-    <category lang="es">Fútbol</category>
-  </programme>
-  <programme start="20261230192500 +0100" stop="20261230195500 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES 2ª SEMIFINAL DE GRAN CANARIA</title>
-    <desc lang="es">FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES 2ª SEMIFINAL DE GRAN CANARIA</desc>
-    <category lang="es">Fútbol</category>
-  </programme>
-  <programme start="20261230195500 +0100" stop="20261230202500 +0100" channel="teledepo.es">
-    <title lang="es">FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES FINAL DE GRAN CANARIA</title>
-    <desc lang="es">FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES FINAL DE GRAN CANARIA</desc>
-    <category lang="es">Fútbol</category>
-  </programme>
-  <programme start="20261230202500 +0100" stop="20261230221500 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO FÚTBOL SALA PRIMERA DIVISIÓN DE FÚTBOL SALA MASCULINO 15ª JORNADA ELPOZO MURCIA COSTA CÁLIDA – O’PARRULO FERROL DESDE MURCIA</title>
-    <desc lang="es">DIRECTO FÚTBOL SALA PRIMERA DIVISIÓN DE FÚTBOL SALA MASCULINO 15ª JORNADA ELPOZO MURCIA COSTA CÁLIDA – O’PARRULO FERROL DESDE MURCIA</desc>
-    <category lang="es">Fútbol sala</category>
-  </programme>
-  <programme start="20261230221500 +0100" stop="20261230222500 +0100" channel="teledepo.es">
-    <title lang="es">INFORMATIVO BLOQUE DEPORTES TD-2</title>
-    <desc lang="es">INFORMATIVO BLOQUE DEPORTES TD-2</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261230222500 +0100" stop="20261230224000 +0100" channel="teledepo.es">
+  <programme start="20270102173000 +0100" stop="20270102174500 +0100" channel="teledepo.es">
     <title lang="es">INFORME SEMANAL ‘DE LEO A MESSI’</title>
     <desc lang="es">INFORME SEMANAL ‘DE LEO A MESSI’</desc>
     <category lang="es">Deportes</category>
   </programme>
-  <programme start="20261230224000 +0100" stop="20261230234000 +0100" channel="teledepo.es">
-    <title lang="es">VINTAGE A LO GRANDE ‘HUGO SÁNCHEZ EN CASA’ CAPÍTULO 1</title>
-    <desc lang="es">VINTAGE A LO GRANDE ‘HUGO SÁNCHEZ EN CASA’ CAPÍTULO 1</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261230234000 +0100" stop="20261231001500 +0100" channel="teledepo.es">
-    <title lang="es">DIRECTO PROGRAMA ‘PRE-UVAS’</title>
-    <desc lang="es">DIRECTO PROGRAMA ‘PRE-UVAS’</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261231001500 +0100" stop="20261231012000 +0100" channel="teledepo.es">
-    <title lang="es">VINTAGE A LO GRANDE ‘HUGO SÁNCHEZ EN CASA’ CAPÍTULO 2</title>
-    <desc lang="es">VINTAGE A LO GRANDE ‘HUGO SÁNCHEZ EN CASA’ CAPÍTULO 2</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261231012000 +0100" stop="20261231035000 +0100" channel="teledepo.es">
-    <title lang="es">PROGRAMA ‘DEBATE DE LAS 2 ESTRELLAS’</title>
-    <desc lang="es">PROGRAMA ‘DEBATE DE LAS 2 ESTRELLAS’</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261231035000 +0100" stop="20261231062000 +0100" channel="teledepo.es">
-    <title lang="es">FINAL COPA DEL REY 2025 FC BARCELONA – REAL MADRID</title>
-    <desc lang="es">FINAL COPA DEL REY 2025 FC BARCELONA – REAL MADRID</desc>
+  <programme start="20270102174500 +0100" stop="20270102190000 +0100" channel="teledepo.es">
+    <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 GOLES</title>
+    <desc lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 GOLES</desc>
     <category lang="es">Fútbol</category>
   </programme>
-  <programme start="20261231062000 +0100" stop="20261231070500 +0100" channel="teledepo.es">
-    <title lang="es">PROGRAMA ‘EL PEBETERO’</title>
-    <desc lang="es">PROGRAMA ‘EL PEBETERO’</desc>
+  <programme start="20270102190000 +0100" stop="20270102200000 +0100" channel="teledepo.es">
+    <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 FINAL ESPAÑA – ARGENTINA RESUMEN</title>
+    <desc lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 FINAL ESPAÑA – ARGENTINA RESUMEN</desc>
+    <category lang="es">Fútbol</category>
+  </programme>
+  <programme start="20270102200000 +0100" stop="20270102210000 +0100" channel="teledepo.es">
+    <title lang="es">FÚTBOL HISTÓRICOS RCD ESPANYOL – FC BARCELONA RESÚMENES</title>
+    <desc lang="es">FÚTBOL HISTÓRICOS RCD ESPANYOL – FC BARCELONA RESÚMENES</desc>
+    <category lang="es">Fútbol</category>
+  </programme>
+  <programme start="20270102210000 +0100" stop="20270103003500 +0100" channel="teledepo.es">
+    <title lang="es">DIRECTO PROGRAMA ‘ESTUDIO ESTADIO’</title>
+    <desc lang="es">DIRECTO PROGRAMA ‘ESTUDIO ESTADIO’</desc>
     <category lang="es">Deportes</category>
   </programme>
-  <programme start="20261231070500 +0100" stop="20261231080500 +0100" channel="teledepo.es">
-    <title lang="es">RESUMEN DEL AÑO PARALÍMPICOS 2026</title>
-    <desc lang="es">RESUMEN DEL AÑO PARALÍMPICOS 2026</desc>
+  <programme start="20270103003500 +0100" stop="20270103011500 +0100" channel="teledepo.es">
+    <title lang="es">FÚTBOL LALIGA HYPERMOTION RESÚMENES</title>
+    <desc lang="es">FÚTBOL LALIGA HYPERMOTION RESÚMENES</desc>
+    <category lang="es">Fútbol</category>
+  </programme>
+  <programme start="20270103011500 +0100" stop="20270103025000 +0100" channel="teledepo.es">
+    <title lang="es">RETRO ESTUDIO ESTADIO JORNADA 6 1989</title>
+    <desc lang="es">RETRO ESTUDIO ESTADIO JORNADA 6 1989</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20270103025000 +0100" stop="20270103035500 +0100" channel="teledepo.es">
+    <title lang="es">PROGRAMA ‘VINTAGE A LO GRANDE DREAM TEAM’ CAPÍTULO 1</title>
+    <desc lang="es">PROGRAMA ‘VINTAGE A LO GRANDE DREAM TEAM’ CAPÍTULO 1</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20270103035500 +0100" stop="20270103051000 +0100" channel="teledepo.es">
+    <title lang="es">PROGRAMA ‘VINTAGE A LO GRANDE DREAM TEAM’ CAPÍTULO 2</title>
+    <desc lang="es">PROGRAMA ‘VINTAGE A LO GRANDE DREAM TEAM’ CAPÍTULO 2</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20270103051000 +0100" stop="20270103061000 +0100" channel="teledepo.es">
+    <title lang="es">PROGRAMA ‘VINTAGE A LO GRANDE DREAM TEAM’ CAPÍTULO 3</title>
+    <desc lang="es">PROGRAMA ‘VINTAGE A LO GRANDE DREAM TEAM’ CAPÍTULO 3</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20270103061500 +0100" stop="20270103070000 +0100" channel="teledepo.es">
+    <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 GOLES</title>
+    <desc lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 GOLES</desc>
+    <category lang="es">Fútbol</category>
+  </programme>
+  <programme start="20270103070000 +0100" stop="20270103080000 +0100" channel="teledepo.es">
+    <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/4 DE FINAL ESPAÑA – BÉLGICA RESUMEN</title>
+    <desc lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1/4 DE FINAL ESPAÑA – BÉLGICA RESUMEN</desc>
+    <category lang="es">Fútbol</category>
+  </programme>
+  <programme start="20270103080000 +0100" stop="20270103090000 +0100" channel="teledepo.es">
+    <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1ª SEMIFINAL FRANCIA – ESPAÑA RESUMEN</title>
+    <desc lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 1ª SEMIFINAL FRANCIA – ESPAÑA RESUMEN</desc>
+    <category lang="es">Fútbol</category>
+  </programme>
+  <programme start="20270103090000 +0100" stop="20270103100000 +0100" channel="teledepo.es">
+    <title lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 FINAL ESPAÑA – ARGENTINA RESUMEN</title>
+    <desc lang="es">FÚTBOL COPA MUNDIAL DE LA FIFA 2026 FINAL ESPAÑA – ARGENTINA RESUMEN</desc>
+    <category lang="es">Fútbol</category>
+  </programme>
+  <programme start="20270103100000 +0100" stop="20270103115500 +0100" channel="teledepo.es">
+    <title lang="es">PROGRAMA ‘ESTUDIO ESTADIO’</title>
+    <desc lang="es">PROGRAMA ‘ESTUDIO ESTADIO’</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20270103115500 +0100" stop="20270103132500 +0100" channel="teledepo.es">
+    <title lang="es">DIRECTO BALONMANO LIGA GUERRERAS IBERDROLA 12ª JORNADA ELDA PRESTIGIO – C. BM. MORVEDRE DESDE ELDA (ALICANTE)</title>
+    <desc lang="es">DIRECTO BALONMANO LIGA GUERRERAS IBERDROLA 12ª JORNADA ELDA PRESTIGIO – C. BM. MORVEDRE DESDE ELDA (ALICANTE)</desc>
+    <category lang="es">Balonmano</category>
+  </programme>
+  <programme start="20270103132500 +0100" stop="20270103145500 +0100" channel="teledepo.es">
+    <title lang="es">DIRECTO CICLISMO CICLOCROSS COPA DEL MUNDO PRUEBA ELITE FEMENINA DESDE ZONHOVEN (BÉLGICA)</title>
+    <desc lang="es">DIRECTO CICLISMO CICLOCROSS COPA DEL MUNDO PRUEBA ELITE FEMENINA DESDE ZONHOVEN (BÉLGICA)</desc>
+    <category lang="es">Ciclismo</category>
+  </programme>
+  <programme start="20270103145500 +0100" stop="20270103162500 +0100" channel="teledepo.es">
+    <title lang="es">DIRECTO CICLISMO CICLOCROSS COPA DEL MUNDO PRUEBA ELITE MASCULINA DESDE ZONHOVEN (BÉLGICA)</title>
+    <desc lang="es">DIRECTO CICLISMO CICLOCROSS COPA DEL MUNDO PRUEBA ELITE MASCULINA DESDE ZONHOVEN (BÉLGICA)</desc>
+    <category lang="es">Ciclismo</category>
+  </programme>
+  <programme start="20270103162500 +0100" stop="20270103163000 +0100" channel="teledepo.es">
+    <title lang="es">INFORMATIVO BLOQUE DEPORTES TD-1</title>
+    <desc lang="es">INFORMATIVO BLOQUE DEPORTES TD-1</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20270103163000 +0100" stop="20270103174500 +0100" channel="teledepo.es">
+    <title lang="es">WATERPOLO CHRISTMAS CHALLENGE CUP MASCULINA ESPAÑA – HUNGRÍA DESDE BARCELONA</title>
+    <desc lang="es">WATERPOLO CHRISTMAS CHALLENGE CUP MASCULINA ESPAÑA – HUNGRÍA DESDE BARCELONA</desc>
+    <category lang="es">Waterpolo</category>
+  </programme>
+  <programme start="20270103174500 +0100" stop="20270103182500 +0100" channel="teledepo.es">
+    <title lang="es">FÚTBOL LALIGA EA SPORTS J18 RESÚMENES</title>
+    <desc lang="es">FÚTBOL LALIGA EA SPORTS J18 RESÚMENES</desc>
+    <category lang="es">Fútbol</category>
+  </programme>
+  <programme start="20270103182500 +0100" stop="20270103203000 +0100" channel="teledepo.es">
+    <title lang="es">DIRECTO BALONCESTO LIGA FEMENINA 16ª JORNADA MOVISTAR ESTUDIANTES – HOZONO GLOBAL JAIRIS DESDE MADRID</title>
+    <desc lang="es">DIRECTO BALONCESTO LIGA FEMENINA 16ª JORNADA MOVISTAR ESTUDIANTES – HOZONO GLOBAL JAIRIS DESDE MADRID</desc>
+    <category lang="es">Baloncesto</category>
+  </programme>
+  <programme start="20270103203000 +0100" stop="20270103205500 +0100" channel="teledepo.es">
+    <title lang="es">FÚTBOL LALIGA EA SPORTS RESÚMENES</title>
+    <desc lang="es">FÚTBOL LALIGA EA SPORTS RESÚMENES</desc>
+    <category lang="es">Fútbol</category>
+  </programme>
+  <programme start="20270103205500 +0100" stop="20270103214500 +0100" channel="teledepo.es">
+    <title lang="es">FÚTBOL LALIGA HYPERMOTION J20 RESÚMENES</title>
+    <desc lang="es">FÚTBOL LALIGA HYPERMOTION J20 RESÚMENES</desc>
+    <category lang="es">Fútbol</category>
+  </programme>
+  <programme start="20270103214500 +0100" stop="20270104003500 +0100" channel="teledepo.es">
+    <title lang="es">DIRECTO PROGRAMA ‘ESTUDIO ESTADIO’</title>
+    <desc lang="es">DIRECTO PROGRAMA ‘ESTUDIO ESTADIO’</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20270104003500 +0100" stop="20270104022500 +0100" channel="teledepo.es">
+    <title lang="es">FÚTBOL LALIGA HYPERMOTION RESÚMENES</title>
+    <desc lang="es">FÚTBOL LALIGA HYPERMOTION RESÚMENES</desc>
+    <category lang="es">Fútbol</category>
+  </programme>
+  <programme start="20270104022500 +0100" stop="20270104034000 +0100" channel="teledepo.es">
+    <title lang="es">CICLISMO CICLOCROSS COPA DEL MUNDO PRUEBA ELITE MASCULINA DESDE ZONHOVEN (BÉLGICA)</title>
+    <desc lang="es">CICLISMO CICLOCROSS COPA DEL MUNDO PRUEBA ELITE MASCULINA DESDE ZONHOVEN (BÉLGICA)</desc>
+    <category lang="es">Ciclismo</category>
+  </programme>
+  <programme start="20270104034000 +0100" stop="20270104051500 +0100" channel="teledepo.es">
+    <title lang="es">BALONCESTO LIGA FEMENINA 16ª JORNADA MOVISTAR ESTUDIANTES – HOZONO GLOBAL JAIRIS DESDE MADRID</title>
+    <desc lang="es">BALONCESTO LIGA FEMENINA 16ª JORNADA MOVISTAR ESTUDIANTES – HOZONO GLOBAL JAIRIS DESDE MADRID</desc>
+    <category lang="es">Baloncesto</category>
+  </programme>
+  <programme start="20270104051500 +0100" stop="20270104061500 +0100" channel="teledepo.es">
+    <title lang="es">PROGRAMA ‘ESTUDIO ESTADIO’</title>
+    <desc lang="es">PROGRAMA ‘ESTUDIO ESTADIO’</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20270104072500 +0100" stop="20270104133000 +0100" channel="teledepo.es">
+    <title lang="es">DIRECTO TENIS UNITED CUP GRUPO F ESPAÑA – ARGENTINA DESDE SIDNEY (AUSTRALIA)</title>
+    <desc lang="es">DIRECTO TENIS UNITED CUP GRUPO F ESPAÑA – ARGENTINA DESDE SIDNEY (AUSTRALIA)</desc>
+    <category lang="es">Tenis</category>
+  </programme>
+  <programme start="20270104133000 +0100" stop="20270104153000 +0100" channel="teledepo.es">
+    <title lang="es">PROGRAMA ‘ESTUDIO ESTADIO’</title>
+    <desc lang="es">PROGRAMA ‘ESTUDIO ESTADIO’</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20270104153000 +0100" stop="20270104163000 +0100" channel="teledepo.es">
+    <title lang="es">FÚTBOL LALIGA HYPERMOTION J20 RESÚMENES</title>
+    <desc lang="es">FÚTBOL LALIGA HYPERMOTION J20 RESÚMENES</desc>
+    <category lang="es">Fútbol</category>
+  </programme>
+  <programme start="20270104163000 +0100" stop="20270104181500 +0100" channel="teledepo.es">
+    <title lang="es">TENIS UNITED CUP GRUPO F PAULA BADOSA - SOLANA SIERRA DESDE SIDNEY (AUSTRALIA)</title>
+    <desc lang="es">TENIS UNITED CUP GRUPO F PAULA BADOSA - SOLANA SIERRA DESDE SIDNEY (AUSTRALIA)</desc>
+    <category lang="es">Tenis</category>
+  </programme>
+  <programme start="20270104181500 +0100" stop="20270104200000 +0100" channel="teledepo.es">
+    <title lang="es">TENIS UNITED CUP GRUPO F RAFAEL JODAR – TOMAS MARTIN ETCHEVERRY DESDE SIDNEY (AUSTRALIA)</title>
+    <desc lang="es">TENIS UNITED CUP GRUPO F RAFAEL JODAR – TOMAS MARTIN ETCHEVERRY DESDE SIDNEY (AUSTRALIA)</desc>
+    <category lang="es">Tenis</category>
+  </programme>
+  <programme start="20270104200000 +0100" stop="20270104210000 +0100" channel="teledepo.es">
+    <title lang="es">PROGRAMA ‘TDPEDALES’</title>
+    <desc lang="es">PROGRAMA ‘TDPEDALES’</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20270104210000 +0100" stop="20270104215500 +0100" channel="teledepo.es">
+    <title lang="es">DOCUMENTAL CICLISMO ‘MAILLOT VERDE OTRA FORMA DE GANAR’ CAPÍTULO 1</title>
+    <desc lang="es">DOCUMENTAL CICLISMO ‘MAILLOT VERDE OTRA FORMA DE GANAR’ CAPÍTULO 1</desc>
+    <category lang="es">Ciclismo</category>
+  </programme>
+  <programme start="20270104215500 +0100" stop="20270104220000 +0100" channel="teledepo.es">
+    <title lang="es">INFORMATIVO BLOQUE DEPORTES TD-2</title>
+    <desc lang="es">INFORMATIVO BLOQUE DEPORTES TD-2</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20270104220000 +0100" stop="20270104230000 +0100" channel="teledepo.es">
+    <title lang="es">DOCUMENTAL CICLISMO ‘MAILLOT VERDE OTRA FORMA DE GANAR’ CAPÍTULO 2</title>
+    <desc lang="es">DOCUMENTAL CICLISMO ‘MAILLOT VERDE OTRA FORMA DE GANAR’ CAPÍTULO 2</desc>
+    <category lang="es">Ciclismo</category>
+  </programme>
+  <programme start="20270104230000 +0100" stop="20270105003000 +0100" channel="teledepo.es">
+    <title lang="es">DIRECTO PROGRAMA ‘ESTUDIO ESTADIO EL DEBATE’</title>
+    <desc lang="es">DIRECTO PROGRAMA ‘ESTUDIO ESTADIO EL DEBATE’</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20270105003000 +0100" stop="20270105013000 +0100" channel="teledepo.es">
+    <title lang="es">FÚTBOL LALIGA EA SPORTS RESÚMENES</title>
+    <desc lang="es">FÚTBOL LALIGA EA SPORTS RESÚMENES</desc>
+    <category lang="es">Fútbol</category>
+  </programme>
+  <programme start="20270105013000 +0100" stop="20270105031500 +0100" channel="teledepo.es">
+    <title lang="es">TENIS UNITED CUP GRUPO F PAULA BADOSA - SOLANA SIERRA DESDE SIDNEY (AUSTRALIA)</title>
+    <desc lang="es">TENIS UNITED CUP GRUPO F PAULA BADOSA - SOLANA SIERRA DESDE SIDNEY (AUSTRALIA)</desc>
+    <category lang="es">Tenis</category>
+  </programme>
+  <programme start="20270105031500 +0100" stop="20270105050000 +0100" channel="teledepo.es">
+    <title lang="es">TENIS UNITED CUP GRUPO F RAFAEL JODAR – TOMAS MARTIN ETCHEVERRY DESDE SIDNEY (AUSTRALIA)</title>
+    <desc lang="es">TENIS UNITED CUP GRUPO F RAFAEL JODAR – TOMAS MARTIN ETCHEVERRY DESDE SIDNEY (AUSTRALIA)</desc>
+    <category lang="es">Tenis</category>
+  </programme>
+  <programme start="20270105050000 +0100" stop="20270105060000 +0100" channel="teledepo.es">
+    <title lang="es">PROGRAMA ‘ESTUDIO ESTADIO EL DEBATE’</title>
+    <desc lang="es">PROGRAMA ‘ESTUDIO ESTADIO EL DEBATE’</desc>
     <category lang="es">Deportes</category>
   </programme>
 </tv>
